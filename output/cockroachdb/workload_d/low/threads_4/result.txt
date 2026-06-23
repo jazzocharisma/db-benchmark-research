@@ -1,0 +1,258 @@
+Running: /opt/java/openjdk/bin/java -cp /ycsb/jdbc-binding/conf:/ycsb/jdbc-binding/lib/commons-pool-1.5.4.jar:/ycsb/jdbc-binding/lib/openjpa-kernel-2.1.1.jar:/ycsb/jdbc-binding/lib/geronimo-jta_1.1_spec-1.1.1.jar:/ycsb/jdbc-binding/lib/commons-collections-3.2.1.jar:/ycsb/jdbc-binding/lib/openjpa-lib-2.1.1.jar:/ycsb/jdbc-binding/lib/commons-lang-2.4.jar:/ycsb/jdbc-binding/lib/openjpa-jdbc-2.1.1.jar:/ycsb/jdbc-binding/lib/jdbc-binding-0.17.0.jar:/ycsb/jdbc-binding/lib/geronimo-jms_1.1_spec-1.1.1.jar:/ycsb/jdbc-binding/lib/serp-1.13.1.jar:/ycsb/jdbc-binding/lib/postgresql-42.7.1.jar:/ycsb/jdbc-binding/lib/mysql-connector-j-8.0.33.jar:/ycsb/conf:/ycsb/lib/jackson-mapper-asl-1.9.4.jar:/ycsb/lib/HdrHistogram-2.1.4.jar:/ycsb/lib/htrace-core4-4.1.0-incubating.jar:/ycsb/lib/core-0.17.0.jar:/ycsb/lib/jackson-core-asl-1.9.4.jar site.ycsb.Client -db site.ycsb.db.JdbcDBClient -t -P /tmp/workload_current -P /config/cockroachdb.properties -threads 4 -s
+Command line: -db site.ycsb.db.JdbcDBClient -t -P /tmp/workload_current -P /config/cockroachdb.properties -threads 4 -s
+YCSB Client 0.17.0
+
+Loading workload...
+Starting test.
+Adding shard node URL: jdbc:postgresql://cockroachdb:26257/ycsb?sslmode=disable
+Adding shard node URL: jdbc:postgresql://cockroachdb:26257/ycsb?sslmode=disable
+Adding shard node URL: jdbc:postgresql://cockroachdb:26257/ycsb?sslmode=disable
+Adding shard node URL: jdbc:postgresql://cockroachdb:26257/ycsb?sslmode=disable
+2026-04-14 18:14:28:224 0 sec: 0 operations; est completion in 0 second 
+Using shards: 1, batchSize:1000, fetchSize: 10
+Using shards: 1, batchSize:1000, fetchSize: 10
+Using shards: 1, batchSize:1000, fetchSize: 10
+Using shards: 1, batchSize:1000, fetchSize: 10
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+2026-04-14 18:14:38:194 10 sec: 32313 operations; 3230.98 current ops/sec; est completion in 21 seconds [READ: Count=30674, Max=26079, Min=540, Avg=1274.32, 90=1795, 99=4395, 99.9=11559, 99.99=17599] [INSERT: Count=1642, Max=1448, Min=3, Avg=29.72, 90=55, 99=167, 99.9=1053, 99.99=1448] 
+2026-04-14 18:14:50:005 21 sec: 65118 operations; 2777.5 current ops/sec; est completion in 12 seconds [READ: Count=31168, Max=29119, Min=532, Avg=1278.68, 90=1815, 99=4323, 99.9=11623, 99.99=20543] [INSERT: Count=1636, Max=1175, Min=2, Avg=12.27, 90=16, 99=41, 99.9=981, 99.99=1175] 
+Error in processing insert to table: usertablejava.sql.BatchUpdateException: Batch entry 0 INSERT INTO usertable (YCSB_KEY,field1,field0,field7,field6,field9,field8,field3,field2,field5,field4) VALUES('user2519703957519150924',':>l;!(6..):&39x"%`"78)>(,\/=7b+Zy.]+.#f#Jq)Ok>^m%S=,A=3U-150,@) ''b-Ye+\= ,213(3>,9.b ''&%[w1Vk"G''9X1-','"+v>Sm?V''8[s$+<5!t''W!1)`9!0)2$*C; -j,M793(8^o/)((^o2Pa;@)!=8''@55R?+Js>R}7)>)N/>W=4A14^''(B;-Uo:Y*#>!','4N{.D=<2>1O1)X?5/8%N?)?&*4r#%r/-6=.2 Gm3_k4049Rc;)4=^??])8\?"Q!46.7-41_37:p":~4I=!Qa>-4![a77j#Zq?<0(','(5$(Aw/R345x*[w?7(0_y''),4Z{''H%9)8<6:&7<-<(8\7%<x9A#-d-+`*Ba.6~6_-=9r23j-Lc/&d,M=,+ #-><,z0*z''102Im.',';)f3L#?F%8B1$];(.t01l6,00X.2d9Ey;J''!Rq+/(#Zu"3.-]94K):Ac3Y36$t; .,[''8"r37b7+<1H595l;Ho&B+;30!K/-K}:','8@c''>"/A%0Ca"7*!U%''Za6\1 _{?J+5\i?Oi:T-0"|%X'' %&3Y51N;A?8U?*7 =T7/)z6]a;$6<#t)<h*Pi<<2-F?''=b2''n1W1(','>\e#*d''#z''Fi"C7=%6>-|*4 <8p''+&%D?1]s''6n244% z:Xu2Gw2-420.!,:>=.5[5=-b?%"%C1-#n/L#)Vq''., Ss?_s/(j<Cu"',':R''I3,0t''_{9]? =d+!|&,2*5x.\/00d7&(*<"$Vs2^c+ |=6<%Wu>!z6N-<8`''Xm2I+0];)<2!@5))x+>z$#4%''*9Mu&Gy+3z*','$ 25[5,Q; 12 ;,!3,1@u."$-6 %2(=7")7 +:8=02?K#0Vg9#&,:x51:19t?!2%#t(,2=-497(,H}87z"E1?U9<[c+/t''7,+X+4','5"","~%:z7=4+,v>%(*Ck28f0N=="v;>88&2:J=!I#<@+80j7Jq?Z!)5l#E7(De7F94* -Ee8M!%X="*~''@w ($$_7W5,Yg>P%8') was aborted: ERROR: duplicate key value violates unique constraint "usertable_pkey"
+  Detail: Key (ycsb_key)=('user2519703957519150924') already exists.  Call getNextException to see other errors in the batch.
+Error in processing insert to table: usertablejava.sql.BatchUpdateException: Batch entry 0 INSERT INTO usertable (YCSB_KEY,field1,field0,field7,field6,field9,field8,field3,field2,field5,field4) VALUES('user4122320289331373064','1Ta6-h#)`?!0/E%8I9+@!1V);&n*%$8^}3(v=\k*M/0K19(,)K%9I19 f::z=/" Nk/Fw/K94h#H1/Wo+5d*Di3)p H38N=7#&5','?=|2!v?G''$O{?Pg:Lk8.(9%b!_m+1n*^a''Uu6G=<]u9K- ?0&Bk#96#.`:/l,3 1@u7Hk&@y#_)=*p''68)Q79%4%Ms=>(1(p3\a?','5Lu24|0N;<:*<5 <K=0^30U9"/p>T+7W==Dw+2&$Nu)6:0#0>Ws6Q?82.5@?16:,"n$N-=''<#F--&j:F?=1v>/ <=~+R{#8((+n*','7Hy#Xs"''v&3v:H/5 >''5j&*81T/-/"?@'')Zy:''|/Bm3Ye+2r."l+%x$X:">)''&((8*0$-*~9S?,]9$*68]{ =~>!44P;-M-1.()','%8<4T-40.-:.(Ri6>~(<65Cm8Tw:C;7My>;j*7$$7";[c6Sa?-41.x#Y/%32:<l?1:"$l2+$-&48-x#3h''!x9?$=Sw#;`&:l?(49','-R+-.<%?&0_a <.,9x7!,<To9V#9>l%)$!>t?8*$Ae Be6!v9Xm;Dq/4n7Xe##r7\!?!()>*+De/Bk$169 : $&9<>69h''Cg>)6-','<(:=F+5Ho??4-T# D6 2=Hq2Dw:B74<( ^m=K-$Au?+ 9I-!)p.Ks4He2Wm1+6-T?%7*,)|=Y!4Lk"Rw6/,1R; "z->*)Ey,&`''','1N3!H);L=<Xs:R-5<,?-x20*<L%%K;79"<)00Cq&]=&1x/@#%F;,Y92Z78Ie9880*l''Eg6K''A?!Ek21<%<|8E:P!* 0$*8>T}/','5!z"Fo>,v#(.,Me/,`2\g"]w0O#8_m5R9)) :9:1047_*Bm%''z25d,#~77`?\5,5".G;%Uw+"<8=v;Bi7Zm7(4<Ji=[+%Us-0v:',')Z;</6*_i2.<=?n36~3Oq:!$.5p+L/+#x/^5# "%C/ ?r...*>~&4658>='' %H9!\q:V2+h=]{.Tg+F9$*63Sg:O%4 %5~36l:') was aborted: ERROR: duplicate key value violates unique constraint "usertable_pkey"
+  Detail: Key (ycsb_key)=('user4122320289331373064') already exists.  Call getNextException to see other errors in the batch.
+Error in processing insert to table: usertablejava.sql.BatchUpdateException: Batch entry 0 INSERT INTO usertable (YCSB_KEY,field1,field0,field7,field6,field9,field8,field3,field2,field5,field4) VALUES('user2523993625564170759','+Q#9>&;30=5t6Sm+I=%Py*H%$<r#"t2+`2366+,))x< d*G/492%!l8<$=-6+$f",$5;`"Ok#>4<V=&]q*_u ,(-<>;G3(F/1:|#','$K1$G?!Ns7\1,J/%[?(.& J5$\9)1f2Pa"Ku*]w+\5=\w#B-#/,9H/1-h"5>.Qi6<~6;<9U#/=<!4d9H7-Zu?N!!Ic&5:5,d=?z;','*^>Rq''Lc7)|-Ew#M+<*: 4v9881Oa7- ( ~=J'' ;n#,"%;x3#f3,v9Ne#8|4.68F3*By7$>>D?([%/$f&Ma4Q-16$5]m>_-^-4','+\{") -Y%5/z-8"5U>A/0Oa;W- 0:&Dm2 "2M9 Q90Q?8Yo#Fg6Ua=L/,_y;Jy/%`;P{?5b0V) $,''\+%z>Tm>846Qa6#p>>x&',':D%,B-)9(<-2;,:4)$.?&)Y))\=-L''.V9$8p0Su;.</:n"Dq()j>887^15Y#0Ko'';b 7&)D)&- %''n+Ga:''6+<( Zc.\/4H9(B>','>T!4Uy:;f#.t7A955`%3f6V}''Fi;W{%B? 1j;2n*X{+*n+[))-p7\#1P#)Pk)8$$6~/Lm3(2''Vs2T9%-~>#`''X39[g>9p#3<=&&(','5/2(V;<Xg>,`;/4%''z>$z*Z#="p?#v"Z!5+*2B:^c&1b/,d&[/4Ks+6f+Nm%X71$ +6`/4v"(j2Vq->&(O!&1v+Q''''!t?Ne/Ho3','*]) P1Ng>Sw*.>(!d!60=<p-U#8Ui=#z/Lg4::$5t)N)-Vw<Mu/\k(J#)/f8Mi+$n+*n.Y%.O15H3$:<,$<5Cc#D?&Vw&>l%0,-','4&2<O%:<*(%h-7~?Dq4?:=Yk;G3)[5 Xk&L#1@c6K/2 x#G-''?8)1<>$f2Li<*.1%>&),0#b.4:90.%Is6 44K{?90#$|?Ia''6$(',')0p&@/#*89Oi>S708.>@74!2*_;))z!_q:L!"(f2/6<9657&6?r7M/+<48Z!2Fc''''4%Y# D-;"|;Y3<<b:[!0>~''+x Y}.U.+>=') was aborted: ERROR: duplicate key value violates unique constraint "usertable_pkey"
+  Detail: Key (ycsb_key)=('user2523993625564170759') already exists.  Call getNextException to see other errors in the batch.
+Error in processing insert to table: usertablejava.sql.BatchUpdateException: Batch entry 0 INSERT INTO usertable (YCSB_KEY,field1,field0,field7,field6,field9,field8,field3,field2,field5,field4) VALUES('user2382277743992889674','*@- Fg#2~"2j0(&!Ga0/4<I9<J;5\s2)l"L!=Zk?+n11(-7t!,b.]-;@g"Q+3L}>Ou<''$4K&Ws#)&;Ou7Di67f7Hk$W9!7`%^;8',' \70(*2Jm&/h0#&85n+64=(v8Sm:_!%":8Q;-Um2/`2Qg7Yk>By">x,**=Zy5I/9$("I?8Ny#Va&Z5:"z+52(\5 7(=Jw?T=''8 !',' 94<Rg+6$!Us#Nc>?h,X+1.j*)<4,p.^m".(9*t"V}$[;,Tw>N79A-(\6.z''40<Q-*/"<6~7Ok#3 8B+0Vk;!j3Ei56:(O!26z?','03"<(f6>~2=$6Lw''Yg3Mc&967 <%C1-H}>U1''"d2Yk13p&A9#989A562>!Rw312<,b-Q{+ <(!*(3v>9$ C;2Mc:Qa5K=06j% .!',':Bi/68,X-)_m>/&!(r,H9%Ws..~*[=(Nq>I{<Fw>/v6Q{&=<(2l/^m+P#%/ +":%323$b:;~(;j/X{<>,0K?>D19C/+/l*^{.?v"','26p7^952<-9>904%-0#5|&Fs=\95^+*$~6Qy1&p+Zo#Ry*8$:,f3Lc$)v& &:3,<&>+/<$)x:/4$^+2Ls"T{=V51$./E-4N3-1d#','#0&(429->=\c05*)P3!0b:*p6<|/Fa)Xc''^a&;b2La%?< =r=^7 >(>Kw''3*7 r#^#55z''Bw&Ok7S5)2$8Ai,-p''N/0Fo?&*=(~>',' @e#Pk&Z9!E-9$0,.&1- =Fa*Xq&$h;-b/W3(^%%@y''N)5(h*Io+$$7:|#="30 !Ac+Kg>W)"J-0#"0F9 Io)Ao25b*$x37>(,2%','/Ak+H}82*$?p!-8=Pm:M3(Dc"T%$:l#;|3E)*/8(N:Ew''"& -|6+$<*|#(><#|''/r:Wa;7z&T/,W;8:l>&">58 4f#E)9^i0\-)','7!l3K;4Am?@!(Aq/A+,K75X{==n''Fo''P''9,",26 6r7D=0Bi,G?%(.(K%,Jy++z75d*&`76z+%84^5_.Rm?3v?M-"^?<Ji?6.!') was aborted: ERROR: duplicate key value violates unique constraint "usertable_pkey"
+  Detail: Key (ycsb_key)=('user2382277743992889674') already exists.  Call getNextException to see other errors in the batch.
+2026-04-14 18:15:00:005 31 sec: 97753 operations; 3263.5 current ops/sec; est completion in 1 second [READ: Count=30957, Max=20287, Min=537, Avg=1287.96, 90=1824, 99=4283, 99.9=11479, 99.99=16223] [INSERT: Count=1673, Max=1073, Min=2, Avg=12.64, 90=21, 99=47, 99.9=127, 99.99=1073] [INSERT-FAILED: Count=4, Max=13103, Min=3308, Avg=6323.25, 90=13103, 99=13103, 99.9=13103, 99.99=13103] 
+Error in cleanup execution. java.sql.BatchUpdateException: Batch entry 0 INSERT INTO usertable (YCSB_KEY,field1,field0,field7,field6,field9,field8,field3,field2,field5,field4) VALUES('user3975344948706074502','98h.Nm(O7A!!2h*3`0,:5Wm&&d.M''$Fk>L5$"20I%;\342>4r*)81G! /<.Dy;]%*[q+S3=;v?)6%^#9)r $l3+`>)&$?j$^e.','8/h&F709>,.0 Bk.\s++p: f(A'')E; 6 1*6%@;8M791j/Ow=@18S3*Lm3/&=<&(Ay>5v&W-7_''! p?7*=5l2U''8B5>;`&!f07t3',' 9,46~+;$( " =&9(,+#8(7j:Hm.=0+[;,F;7184M''-1r''?4 <f/+>!,,0+ 9''p2F+2Y&P!?!,=K?!]o+Uw=G}#]c0$h+=08Q?%','.R-((6#*n#Du,58064 Ak*Ys>#x6-b?9>9Zi!Fe7As3_+)Q);0$%Mo6-f6La584!Y?1,28J7=G}&Ju4;x;J''7H!%Ws*A!= &('',<','&;$8T=*+p3Dg#5&<=$,5x*De74.,!z''^-16:$G;=''n:Fc/3,3) 4201Fo?-*#Km*%&.1j#D+>C343z/8 50x,La.[}/T/(C=>Iy6','<.n#0x.R)<1(>@i*5t+4`29j=Ia&7,<:z.Ye&"&0Kq!Du*C=4[3<\+:]%9[+%/:!6<,V!8Fo2/*9O%&F5-Da-\o37d/Is#Xk(Q5$','(8z:/&"9|?)t:S}:Fu+K74<b+,$5Oi4&t2J{1:v#^u66v75>1#f3\!)3,$%47P?0Q/!Fi>^a>Jw7''x48.$Q''*Fq*3|<Qk3?b+<`?',')Dc2Gw?8r/*|?9:=Z;5]=<=,&Ow6\3=#p#;.%R/%n,N50I#0S!%$d )*%O3&D9$#2(Jk7*v6U!$<p,Oi"_''=.x.S}& b.P/%!&,','64 -Lw7F#1?l"+&(%l/E-<I7=\u3F)&^q&Y5/C5(Mc&"l2Z''+Y5=G{3E=%Sa2?> ?v0Zy#Bi2 d?=v.+h#N1< x6Z{0(<<9j!]94','.G? 0.#/f"0,14 -2|/F{7N{(*d;3x.Q?8/8?+05;n:X14Uw(!>0=d4*l''"p"&<  h=\==1b<+48]e''U99)|6A3$986Es/9z/J34') was aborted: ERROR: duplicate key value violates unique constraint "usertable_pkey"
+  Detail: Key (ycsb_key)=('user3975344948706074502') already exists.  Call getNextException to see other errors in the batch.
+site.ycsb.DBException: java.sql.BatchUpdateException: Batch entry 0 INSERT INTO usertable (YCSB_KEY,field1,field0,field7,field6,field9,field8,field3,field2,field5,field4) VALUES('user3975344948706074502','98h.Nm(O7A!!2h*3`0,:5Wm&&d.M''$Fk>L5$"20I%;\342>4r*)81G! /<.Dy;]%*[q+S3=;v?)6%^#9)r $l3+`>)&$?j$^e.','8/h&F709>,.0 Bk.\s++p: f(A'')E; 6 1*6%@;8M791j/Ow=@18S3*Lm3/&=<&(Ay>5v&W-7_''! p?7*=5l2U''8B5>;`&!f07t3',' 9,46~+;$( " =&9(,+#8(7j:Hm.=0+[;,F;7184M''-1r''?4 <f/+>!,,0+ 9''p2F+2Y&P!?!,=K?!]o+Uw=G}#]c0$h+=08Q?%','.R-((6#*n#Du,58064 Ak*Ys>#x6-b?9>9Zi!Fe7As3_+)Q);0$%Mo6-f6La584!Y?1,28J7=G}&Ju4;x;J''7H!%Ws*A!= &('',<','&;$8T=*+p3Dg#5&<=$,5x*De74.,!z''^-16:$G;=''n:Fc/3,3) 4201Fo?-*#Km*%&.1j#D+>C343z/8 50x,La.[}/T/(C=>Iy6','<.n#0x.R)<1(>@i*5t+4`29j=Ia&7,<:z.Ye&"&0Kq!Du*C=4[3<\+:]%9[+%/:!6<,V!8Fo2/*9O%&F5-Da-\o37d/Is#Xk(Q5$','(8z:/&"9|?)t:S}:Fu+K74<b+,$5Oi4&t2J{1:v#^u66v75>1#f3\!)3,$%47P?0Q/!Fi>^a>Jw7''x48.$Q''*Fq*3|<Qk3?b+<`?',')Dc2Gw?8r/*|?9:=Z;5]=<=,&Ow6\3=#p#;.%R/%n,N50I#0S!%$d )*%O3&D9$#2(Jk7*v6U!$<p,Oi"_''=.x.S}& b.P/%!&,','64 -Lw7F#1?l"+&(%l/E-<I7=\u3F)&^q&Y5/C5(Mc&"l2Z''+Y5=G{3E=%Sa2?> ?v0Zy#Bi2 d?=v.+h#N1< x6Z{0(<<9j!]94','.G? 0.#/f"0,14 -2|/F{7N{(*d;3x.Q?8/8?+05;n:X14Uw(!>0=d4*l''"p"&<  h=\==1b<+48]e''U99)|6A3$986Es/9z/J34') was aborted: ERROR: duplicate key value violates unique constraint "usertable_pkey"
+  Detail: Key (ycsb_key)=('user3975344948706074502') already exists.  Call getNextException to see other errors in the batch.
+	at site.ycsb.db.JdbcDBClient.cleanup(JdbcDBClient.java:252)
+	at site.ycsb.DBWrapper.cleanup(DBWrapper.java:114)
+	at site.ycsb.ClientThread.run(ClientThread.java:152)
+	at java.base/java.lang.Thread.run(Unknown Source)
+Caused by: java.sql.BatchUpdateException: Batch entry 0 INSERT INTO usertable (YCSB_KEY,field1,field0,field7,field6,field9,field8,field3,field2,field5,field4) VALUES('user3975344948706074502','98h.Nm(O7A!!2h*3`0,:5Wm&&d.M''$Fk>L5$"20I%;\342>4r*)81G! /<.Dy;]%*[q+S3=;v?)6%^#9)r $l3+`>)&$?j$^e.','8/h&F709>,.0 Bk.\s++p: f(A'')E; 6 1*6%@;8M791j/Ow=@18S3*Lm3/&=<&(Ay>5v&W-7_''! p?7*=5l2U''8B5>;`&!f07t3',' 9,46~+;$( " =&9(,+#8(7j:Hm.=0+[;,F;7184M''-1r''?4 <f/+>!,,0+ 9''p2F+2Y&P!?!,=K?!]o+Uw=G}#]c0$h+=08Q?%','.R-((6#*n#Du,58064 Ak*Ys>#x6-b?9>9Zi!Fe7As3_+)Q);0$%Mo6-f6La584!Y?1,28J7=G}&Ju4;x;J''7H!%Ws*A!= &('',<','&;$8T=*+p3Dg#5&<=$,5x*De74.,!z''^-16:$G;=''n:Fc/3,3) 4201Fo?-*#Km*%&.1j#D+>C343z/8 50x,La.[}/T/(C=>Iy6','<.n#0x.R)<1(>@i*5t+4`29j=Ia&7,<:z.Ye&"&0Kq!Du*C=4[3<\+:]%9[+%/:!6<,V!8Fo2/*9O%&F5-Da-\o37d/Is#Xk(Q5$','(8z:/&"9|?)t:S}:Fu+K74<b+,$5Oi4&t2J{1:v#^u66v75>1#f3\!)3,$%47P?0Q/!Fi>^a>Jw7''x48.$Q''*Fq*3|<Qk3?b+<`?',')Dc2Gw?8r/*|?9:=Z;5]=<=,&Ow6\3=#p#;.%R/%n,N50I#0S!%$d )*%O3&D9$#2(Jk7*v6U!$<p,Oi"_''=.x.S}& b.P/%!&,','64 -Lw7F#1?l"+&(%l/E-<I7=\u3F)&^q&Y5/C5(Mc&"l2Z''+Y5=G{3E=%Sa2?> ?v0Zy#Bi2 d?=v.+h#N1< x6Z{0(<<9j!]94','.G? 0.#/f"0,14 -2|/F{7N{(*d;3x.Q?8/8?+05;n:X14Uw(!>0=d4*l''"p"&<  h=\==1b<+48]e''U99)|6A3$986Es/9z/J34') was aborted: ERROR: duplicate key value violates unique constraint "usertable_pkey"
+  Detail: Key (ycsb_key)=('user3975344948706074502') already exists.  Call getNextException to see other errors in the batch.
+	at org.postgresql.jdbc.BatchResultHandler.handleCompletion(BatchResultHandler.java:186)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:584)
+	at org.postgresql.jdbc.PgStatement.internalExecuteBatch(PgStatement.java:896)
+	at org.postgresql.jdbc.PgStatement.executeBatch(PgStatement.java:919)
+	at org.postgresql.jdbc.PgPreparedStatement.executeBatch(PgPreparedStatement.java:1677)
+	at site.ycsb.db.JdbcDBClient.cleanup(JdbcDBClient.java:247)
+	... 3 more
+Caused by: org.postgresql.util.PSQLException: ERROR: duplicate key value violates unique constraint "usertable_pkey"
+  Detail: Key (ycsb_key)=('user3975344948706074502') already exists.
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2712)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2400)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2133)
+	at org.postgresql.core.v3.QueryExecutorImpl.flushIfDeadlockRisk(QueryExecutorImpl.java:1490)
+	at org.postgresql.core.v3.QueryExecutorImpl.sendQuery(QueryExecutorImpl.java:1515)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:559)
+	... 7 more
+site.ycsb.DBException: java.sql.BatchUpdateException: Batch entry 0 INSERT INTO usertable (YCSB_KEY,field1,field0,field7,field6,field9,field8,field3,field2,field5,field4) VALUES('user3975344948706074502','98h.Nm(O7A!!2h*3`0,:5Wm&&d.M''$Fk>L5$"20I%;\342>4r*)81G! /<.Dy;]%*[q+S3=;v?)6%^#9)r $l3+`>)&$?j$^e.','8/h&F709>,.0 Bk.\s++p: f(A'')E; 6 1*6%@;8M791j/Ow=@18S3*Lm3/&=<&(Ay>5v&W-7_''! p?7*=5l2U''8B5>;`&!f07t3',' 9,46~+;$( " =&9(,+#8(7j:Hm.=0+[;,F;7184M''-1r''?4 <f/+>!,,0+ 9''p2F+2Y&P!?!,=K?!]o+Uw=G}#]c0$h+=08Q?%','.R-((6#*n#Du,58064 Ak*Ys>#x6-b?9>9Zi!Fe7As3_+)Q);0$%Mo6-f6La584!Y?1,28J7=G}&Ju4;x;J''7H!%Ws*A!= &('',<','&;$8T=*+p3Dg#5&<=$,5x*De74.,!z''^-16:$G;=''n:Fc/3,3) 4201Fo?-*#Km*%&.1j#D+>C343z/8 50x,La.[}/T/(C=>Iy6','<.n#0x.R)<1(>@i*5t+4`29j=Ia&7,<:z.Ye&"&0Kq!Du*C=4[3<\+:]%9[+%/:!6<,V!8Fo2/*9O%&F5-Da-\o37d/Is#Xk(Q5$','(8z:/&"9|?)t:S}:Fu+K74<b+,$5Oi4&t2J{1:v#^u66v75>1#f3\!)3,$%47P?0Q/!Fi>^a>Jw7''x48.$Q''*Fq*3|<Qk3?b+<`?',')Dc2Gw?8r/*|?9:=Z;5]=<=,&Ow6\3=#p#;.%R/%n,N50I#0S!%$d )*%O3&D9$#2(Jk7*v6U!$<p,Oi"_''=.x.S}& b.P/%!&,','64 -Lw7F#1?l"+&(%l/E-<I7=\u3F)&^q&Y5/C5(Mc&"l2Z''+Y5=G{3E=%Sa2?> ?v0Zy#Bi2 d?=v.+h#N1< x6Z{0(<<9j!]94','.G? 0.#/f"0,14 -2|/F{7N{(*d;3x.Q?8/8?+05;n:X14Uw(!>0=d4*l''"p"&<  h=\==1b<+48]e''U99)|6A3$986Es/9z/J34') was aborted: ERROR: duplicate key value violates unique constraint "usertable_pkey"
+  Detail: Key (ycsb_key)=('user3975344948706074502') already exists.  Call getNextException to see other errors in the batch.
+	at site.ycsb.db.JdbcDBClient.cleanup(JdbcDBClient.java:252)
+	at site.ycsb.DBWrapper.cleanup(DBWrapper.java:114)
+	at site.ycsb.ClientThread.run(ClientThread.java:152)
+	at java.base/java.lang.Thread.run(Unknown Source)
+Caused by: java.sql.BatchUpdateException: Batch entry 0 INSERT INTO usertable (YCSB_KEY,field1,field0,field7,field6,field9,field8,field3,field2,field5,field4) VALUES('user3975344948706074502','98h.Nm(O7A!!2h*3`0,:5Wm&&d.M''$Fk>L5$"20I%;\342>4r*)81G! /<.Dy;]%*[q+S3=;v?)6%^#9)r $l3+`>)&$?j$^e.','8/h&F709>,.0 Bk.\s++p: f(A'')E; 6 1*6%@;8M791j/Ow=@18S3*Lm3/&=<&(Ay>5v&W-7_''! p?7*=5l2U''8B5>;`&!f07t3',' 9,46~+;$( " =&9(,+#8(7j:Hm.=0+[;,F;7184M''-1r''?4 <f/+>!,,0+ 9''p2F+2Y&P!?!,=K?!]o+Uw=G}#]c0$h+=08Q?%','.R-((6#*n#Du,58064 Ak*Ys>#x6-b?9>9Zi!Fe7As3_+)Q);0$%Mo6-f6La584!Y?1,28J7=G}&Ju4;x;J''7H!%Ws*A!= &('',<','&;$8T=*+p3Dg#5&<=$,5x*De74.,!z''^-16:$G;=''n:Fc/3,3) 4201Fo?-*#Km*%&.1j#D+>C343z/8 50x,La.[}/T/(C=>Iy6','<.n#0x.R)<1(>@i*5t+4`29j=Ia&7,<:z.Ye&"&0Kq!Du*C=4[3<\+:]%9[+%/:!6<,V!8Fo2/*9O%&F5-Da-\o37d/Is#Xk(Q5$','(8z:/&"9|?)t:S}:Fu+K74<b+,$5Oi4&t2J{1:v#^u66v75>1#f3\!)3,$%47P?0Q/!Fi>^a>Jw7''x48.$Q''*Fq*3|<Qk3?b+<`?',')Dc2Gw?8r/*|?9:=Z;5]=<=,&Ow6\3=#p#;.%R/%n,N50I#0S!%$d )*%O3&D9$#2(Jk7*v6U!$<p,Oi"_''=.x.S}& b.P/%!&,','64 -Lw7F#1?l"+&(%l/E-<I7=\u3F)&^q&Y5/C5(Mc&"l2Z''+Y5=G{3E=%Sa2?> ?v0Zy#Bi2 d?=v.+h#N1< x6Z{0(<<9j!]94','.G? 0.#/f"0,14 -2|/F{7N{(*d;3x.Q?8/8?+05;n:X14Uw(!>0=d4*l''"p"&<  h=\==1b<+48]e''U99)|6A3$986Es/9z/J34') was aborted: ERROR: duplicate key value violates unique constraint "usertable_pkey"
+  Detail: Key (ycsb_key)=('user3975344948706074502') already exists.  Call getNextException to see other errors in the batch.
+	at org.postgresql.jdbc.BatchResultHandler.handleCompletion(BatchResultHandler.java:186)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:584)
+	at org.postgresql.jdbc.PgStatement.internalExecuteBatch(PgStatement.java:896)
+	at org.postgresql.jdbc.PgStatement.executeBatch(PgStatement.java:919)
+	at org.postgresql.jdbc.PgPreparedStatement.executeBatch(PgPreparedStatement.java:1677)
+	at site.ycsb.db.JdbcDBClient.cleanup(JdbcDBClient.java:247)
+	... 3 more
+Caused by: org.postgresql.util.PSQLException: ERROR: duplicate key value violates unique constraint "usertable_pkey"
+  Detail: Key (ycsb_key)=('user3975344948706074502') already exists.
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2712)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2400)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2133)
+	at org.postgresql.core.v3.QueryExecutorImpl.flushIfDeadlockRisk(QueryExecutorImpl.java:1490)
+	at org.postgresql.core.v3.QueryExecutorImpl.sendQuery(QueryExecutorImpl.java:1515)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:559)
+	... 7 more
+Error in cleanup execution. java.sql.BatchUpdateException: Batch entry 0 INSERT INTO usertable (YCSB_KEY,field1,field0,field7,field6,field9,field8,field3,field2,field5,field4) VALUES('user2577973877348540065','0"t?$j6>z&I1/[u#Zw9&8,Ei!Wm#Wo$V9$3r*9&%4"5Au:=h8F= Vy.90,Oy0Rm>L/7L}>@18:=%6?Nw+Fs2V3T8\-9F!%5"8','1J10Oq-:64^e3>l25v?L-!-(,L;0H92#l:,$17$!(r10d"9>=@s"@3%T!=64&V-1%t0Wg+(:5G#!_y?L74Ek<+l*%h*<4 )p6\1,','%[y*,t''60$Iw0%"=(*''+|*L? C1=0  9>8E=7Xk>S{2C78Ay/&28*n9!:,:>7Lk:/<''%l6>>7O#540.O/,>r9,()C}>6j7_!+:4!','8^=,/43I19T1$?<-8z8Q551d36"4#f*0d3=t4-b.&~"Ry?''d%<6%^+9X;8?r.Q''$_3)2(%Fq0,|*6j.\;Q+.]5(Z?>Ms>Bm%4x6','(7f#Um=B%,^i/$f3D9#(r+3b;P+19.17,,?,)=((U#2Rk&?v.56<2 :M''1''r)C{*Qq J?(F+#G! Zk7?" 0"$>2(,(-=&=&v=1*4','+-0$/n7M#8^%71|?-p13>$0r20"9\!<Km7((/@y>> /I?=V%##:%!4 Eg;H77\%,=j>Q391 )]k+!h+J=9Na+Ti*=z0Ce>0n8 x3','%M''%10/O51#l<$,4Pe<&|>^k6Hk+[+>#20 n(%:0-2=)*%B1''Xe#G}+R=11d)&n.Ii7I+9h''Qo?P!)#:=6v38b>5&,U/5X;*K}>','$]a6D}:$`#&t!?f6K+,&b"Qa=I)51< -.5,*%F+-#v-Ks>L;7Og+C)4R}.Ak$R+$Q5!4t''T1#\c/!&.Q}#>*.To;?<+*"<K3'':& ','2-f3Cs''0x*%t)''z*/|''!4)E7(L;,F/3Fe2Cw @3!9":I/4Yq>J}?;z =f34*21"1&&0Ke''+x%Lm>]1%,6$2 ;-4(Bu:Qe258>D3!','0Um&@;6;v&!j%5v&-f%E%)"v0B)8G%-Ck*?"9)r"""=@=$Om*Zy.B1<V58Ks4".$;8)$z&_-(Zy+$*56<(C%3= $.d!Iw;M%%Rk;') was aborted: ERROR: duplicate key value violates unique constraint "usertable_pkey"
+  Detail: Key (ycsb_key)=('user2577973877348540065') already exists.  Call getNextException to see other errors in the batch.
+site.ycsb.DBException: java.sql.BatchUpdateException: Batch entry 0 INSERT INTO usertable (YCSB_KEY,field1,field0,field7,field6,field9,field8,field3,field2,field5,field4) VALUES('user2577973877348540065','0"t?$j6>z&I1/[u#Zw9&8,Ei!Wm#Wo$V9$3r*9&%4"5Au:=h8F= Vy.90,Oy0Rm>L/7L}>@18:=%6?Nw+Fs2V3T8\-9F!%5"8','1J10Oq-:64^e3>l25v?L-!-(,L;0H92#l:,$17$!(r10d"9>=@s"@3%T!=64&V-1%t0Wg+(:5G#!_y?L74Ek<+l*%h*<4 )p6\1,','%[y*,t''60$Iw0%"=(*''+|*L? C1=0  9>8E=7Xk>S{2C78Ay/&28*n9!:,:>7Lk:/<''%l6>>7O#540.O/,>r9,()C}>6j7_!+:4!','8^=,/43I19T1$?<-8z8Q551d36"4#f*0d3=t4-b.&~"Ry?''d%<6%^+9X;8?r.Q''$_3)2(%Fq0,|*6j.\;Q+.]5(Z?>Ms>Bm%4x6','(7f#Um=B%,^i/$f3D9#(r+3b;P+19.17,,?,)=((U#2Rk&?v.56<2 :M''1''r)C{*Qq J?(F+#G! Zk7?" 0"$>2(,(-=&=&v=1*4','+-0$/n7M#8^%71|?-p13>$0r20"9\!<Km7((/@y>> /I?=V%##:%!4 Eg;H77\%,=j>Q391 )]k+!h+J=9Na+Ti*=z0Ce>0n8 x3','%M''%10/O51#l<$,4Pe<&|>^k6Hk+[+>#20 n(%:0-2=)*%B1''Xe#G}+R=11d)&n.Ii7I+9h''Qo?P!)#:=6v38b>5&,U/5X;*K}>','$]a6D}:$`#&t!?f6K+,&b"Qa=I)51< -.5,*%F+-#v-Ks>L;7Og+C)4R}.Ak$R+$Q5!4t''T1#\c/!&.Q}#>*.To;?<+*"<K3'':& ','2-f3Cs''0x*%t)''z*/|''!4)E7(L;,F/3Fe2Cw @3!9":I/4Yq>J}?;z =f34*21"1&&0Ke''+x%Lm>]1%,6$2 ;-4(Bu:Qe258>D3!','0Um&@;6;v&!j%5v&-f%E%)"v0B)8G%-Ck*?"9)r"""=@=$Om*Zy.B1<V58Ks4".$;8)$z&_-(Zy+$*56<(C%3= $.d!Iw;M%%Rk;') was aborted: ERROR: duplicate key value violates unique constraint "usertable_pkey"
+  Detail: Key (ycsb_key)=('user2577973877348540065') already exists.  Call getNextException to see other errors in the batch.
+	at site.ycsb.db.JdbcDBClient.cleanup(JdbcDBClient.java:252)
+	at site.ycsb.DBWrapper.cleanup(DBWrapper.java:114)
+	at site.ycsb.ClientThread.run(ClientThread.java:152)
+	at java.base/java.lang.Thread.run(Unknown Source)
+Caused by: java.sql.BatchUpdateException: Batch entry 0 INSERT INTO usertable (YCSB_KEY,field1,field0,field7,field6,field9,field8,field3,field2,field5,field4) VALUES('user2577973877348540065','0"t?$j6>z&I1/[u#Zw9&8,Ei!Wm#Wo$V9$3r*9&%4"5Au:=h8F= Vy.90,Oy0Rm>L/7L}>@18:=%6?Nw+Fs2V3T8\-9F!%5"8','1J10Oq-:64^e3>l25v?L-!-(,L;0H92#l:,$17$!(r10d"9>=@s"@3%T!=64&V-1%t0Wg+(:5G#!_y?L74Ek<+l*%h*<4 )p6\1,','%[y*,t''60$Iw0%"=(*''+|*L? C1=0  9>8E=7Xk>S{2C78Ay/&28*n9!:,:>7Lk:/<''%l6>>7O#540.O/,>r9,()C}>6j7_!+:4!','8^=,/43I19T1$?<-8z8Q551d36"4#f*0d3=t4-b.&~"Ry?''d%<6%^+9X;8?r.Q''$_3)2(%Fq0,|*6j.\;Q+.]5(Z?>Ms>Bm%4x6','(7f#Um=B%,^i/$f3D9#(r+3b;P+19.17,,?,)=((U#2Rk&?v.56<2 :M''1''r)C{*Qq J?(F+#G! Zk7?" 0"$>2(,(-=&=&v=1*4','+-0$/n7M#8^%71|?-p13>$0r20"9\!<Km7((/@y>> /I?=V%##:%!4 Eg;H77\%,=j>Q391 )]k+!h+J=9Na+Ti*=z0Ce>0n8 x3','%M''%10/O51#l<$,4Pe<&|>^k6Hk+[+>#20 n(%:0-2=)*%B1''Xe#G}+R=11d)&n.Ii7I+9h''Qo?P!)#:=6v38b>5&,U/5X;*K}>','$]a6D}:$`#&t!?f6K+,&b"Qa=I)51< -.5,*%F+-#v-Ks>L;7Og+C)4R}.Ak$R+$Q5!4t''T1#\c/!&.Q}#>*.To;?<+*"<K3'':& ','2-f3Cs''0x*%t)''z*/|''!4)E7(L;,F/3Fe2Cw @3!9":I/4Yq>J}?;z =f34*21"1&&0Ke''+x%Lm>]1%,6$2 ;-4(Bu:Qe258>D3!','0Um&@;6;v&!j%5v&-f%E%)"v0B)8G%-Ck*?"9)r"""=@=$Om*Zy.B1<V58Ks4".$;8)$z&_-(Zy+$*56<(C%3= $.d!Iw;M%%Rk;') was aborted: ERROR: duplicate key value violates unique constraint "usertable_pkey"
+  Detail: Key (ycsb_key)=('user2577973877348540065') already exists.  Call getNextException to see other errors in the batch.
+	at org.postgresql.jdbc.BatchResultHandler.handleCompletion(BatchResultHandler.java:186)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:584)
+	at org.postgresql.jdbc.PgStatement.internalExecuteBatch(PgStatement.java:896)
+	at org.postgresql.jdbc.PgStatement.executeBatch(PgStatement.java:919)
+	at org.postgresql.jdbc.PgPreparedStatement.executeBatch(PgPreparedStatement.java:1677)
+	at site.ycsb.db.JdbcDBClient.cleanup(JdbcDBClient.java:247)
+	... 3 more
+Caused by: org.postgresql.util.PSQLException: ERROR: duplicate key value violates unique constraint "usertable_pkey"
+  Detail: Key (ycsb_key)=('user2577973877348540065') already exists.
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2712)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2400)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2133)
+	at org.postgresql.core.v3.QueryExecutorImpl.flushIfDeadlockRisk(QueryExecutorImpl.java:1490)
+	at org.postgresql.core.v3.QueryExecutorImpl.sendQuery(QueryExecutorImpl.java:1515)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:559)
+	... 7 more
+site.ycsb.DBException: java.sql.BatchUpdateException: Batch entry 0 INSERT INTO usertable (YCSB_KEY,field1,field0,field7,field6,field9,field8,field3,field2,field5,field4) VALUES('user2577973877348540065','0"t?$j6>z&I1/[u#Zw9&8,Ei!Wm#Wo$V9$3r*9&%4"5Au:=h8F= Vy.90,Oy0Rm>L/7L}>@18:=%6?Nw+Fs2V3T8\-9F!%5"8','1J10Oq-:64^e3>l25v?L-!-(,L;0H92#l:,$17$!(r10d"9>=@s"@3%T!=64&V-1%t0Wg+(:5G#!_y?L74Ek<+l*%h*<4 )p6\1,','%[y*,t''60$Iw0%"=(*''+|*L? C1=0  9>8E=7Xk>S{2C78Ay/&28*n9!:,:>7Lk:/<''%l6>>7O#540.O/,>r9,()C}>6j7_!+:4!','8^=,/43I19T1$?<-8z8Q551d36"4#f*0d3=t4-b.&~"Ry?''d%<6%^+9X;8?r.Q''$_3)2(%Fq0,|*6j.\;Q+.]5(Z?>Ms>Bm%4x6','(7f#Um=B%,^i/$f3D9#(r+3b;P+19.17,,?,)=((U#2Rk&?v.56<2 :M''1''r)C{*Qq J?(F+#G! Zk7?" 0"$>2(,(-=&=&v=1*4','+-0$/n7M#8^%71|?-p13>$0r20"9\!<Km7((/@y>> /I?=V%##:%!4 Eg;H77\%,=j>Q391 )]k+!h+J=9Na+Ti*=z0Ce>0n8 x3','%M''%10/O51#l<$,4Pe<&|>^k6Hk+[+>#20 n(%:0-2=)*%B1''Xe#G}+R=11d)&n.Ii7I+9h''Qo?P!)#:=6v38b>5&,U/5X;*K}>','$]a6D}:$`#&t!?f6K+,&b"Qa=I)51< -.5,*%F+-#v-Ks>L;7Og+C)4R}.Ak$R+$Q5!4t''T1#\c/!&.Q}#>*.To;?<+*"<K3'':& ','2-f3Cs''0x*%t)''z*/|''!4)E7(L;,F/3Fe2Cw @3!9":I/4Yq>J}?;z =f34*21"1&&0Ke''+x%Lm>]1%,6$2 ;-4(Bu:Qe258>D3!','0Um&@;6;v&!j%5v&-f%E%)"v0B)8G%-Ck*?"9)r"""=@=$Om*Zy.B1<V58Ks4".$;8)$z&_-(Zy+$*56<(C%3= $.d!Iw;M%%Rk;') was aborted: ERROR: duplicate key value violates unique constraint "usertable_pkey"
+  Detail: Key (ycsb_key)=('user2577973877348540065') already exists.  Call getNextException to see other errors in the batch.
+	at site.ycsb.db.JdbcDBClient.cleanup(JdbcDBClient.java:252)
+	at site.ycsb.DBWrapper.cleanup(DBWrapper.java:114)
+	at site.ycsb.ClientThread.run(ClientThread.java:152)
+	at java.base/java.lang.Thread.run(Unknown Source)
+Caused by: java.sql.BatchUpdateException: Batch entry 0 INSERT INTO usertable (YCSB_KEY,field1,field0,field7,field6,field9,field8,field3,field2,field5,field4) VALUES('user2577973877348540065','0"t?$j6>z&I1/[u#Zw9&8,Ei!Wm#Wo$V9$3r*9&%4"5Au:=h8F= Vy.90,Oy0Rm>L/7L}>@18:=%6?Nw+Fs2V3T8\-9F!%5"8','1J10Oq-:64^e3>l25v?L-!-(,L;0H92#l:,$17$!(r10d"9>=@s"@3%T!=64&V-1%t0Wg+(:5G#!_y?L74Ek<+l*%h*<4 )p6\1,','%[y*,t''60$Iw0%"=(*''+|*L? C1=0  9>8E=7Xk>S{2C78Ay/&28*n9!:,:>7Lk:/<''%l6>>7O#540.O/,>r9,()C}>6j7_!+:4!','8^=,/43I19T1$?<-8z8Q551d36"4#f*0d3=t4-b.&~"Ry?''d%<6%^+9X;8?r.Q''$_3)2(%Fq0,|*6j.\;Q+.]5(Z?>Ms>Bm%4x6','(7f#Um=B%,^i/$f3D9#(r+3b;P+19.17,,?,)=((U#2Rk&?v.56<2 :M''1''r)C{*Qq J?(F+#G! Zk7?" 0"$>2(,(-=&=&v=1*4','+-0$/n7M#8^%71|?-p13>$0r20"9\!<Km7((/@y>> /I?=V%##:%!4 Eg;H77\%,=j>Q391 )]k+!h+J=9Na+Ti*=z0Ce>0n8 x3','%M''%10/O51#l<$,4Pe<&|>^k6Hk+[+>#20 n(%:0-2=)*%B1''Xe#G}+R=11d)&n.Ii7I+9h''Qo?P!)#:=6v38b>5&,U/5X;*K}>','$]a6D}:$`#&t!?f6K+,&b"Qa=I)51< -.5,*%F+-#v-Ks>L;7Og+C)4R}.Ak$R+$Q5!4t''T1#\c/!&.Q}#>*.To;?<+*"<K3'':& ','2-f3Cs''0x*%t)''z*/|''!4)E7(L;,F/3Fe2Cw @3!9":I/4Yq>J}?;z =f34*21"1&&0Ke''+x%Lm>]1%,6$2 ;-4(Bu:Qe258>D3!','0Um&@;6;v&!j%5v&-f%E%)"v0B)8G%-Ck*?"9)r"""=@=$Om*Zy.B1<V58Ks4".$;8)$z&_-(Zy+$*56<(C%3= $.d!Iw;M%%Rk;') was aborted: ERROR: duplicate key value violates unique constraint "usertable_pkey"
+  Detail: Key (ycsb_key)=('user2577973877348540065') already exists.  Call getNextException to see other errors in the batch.
+	at org.postgresql.jdbc.BatchResultHandler.handleCompletion(BatchResultHandler.java:186)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:584)
+	at org.postgresql.jdbc.PgStatement.internalExecuteBatch(PgStatement.java:896)
+	at org.postgresql.jdbc.PgStatement.executeBatch(PgStatement.java:919)
+	at org.postgresql.jdbc.PgPreparedStatement.executeBatch(PgPreparedStatement.java:1677)
+	at site.ycsb.db.JdbcDBClient.cleanup(JdbcDBClient.java:247)
+	... 3 more
+Caused by: org.postgresql.util.PSQLException: ERROR: duplicate key value violates unique constraint "usertable_pkey"
+  Detail: Key (ycsb_key)=('user2577973877348540065') already exists.
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2712)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2400)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2133)
+	at org.postgresql.core.v3.QueryExecutorImpl.flushIfDeadlockRisk(QueryExecutorImpl.java:1490)
+	at org.postgresql.core.v3.QueryExecutorImpl.sendQuery(QueryExecutorImpl.java:1515)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:559)
+	... 7 more
+Error in cleanup execution. java.sql.BatchUpdateException: Batch entry 0 INSERT INTO usertable (YCSB_KEY,field1,field0,field7,field6,field9,field8,field3,field2,field5,field4) VALUES('user9081954690008953800','(>|79:*Oy2^+,-h?:x/9(,N3=4$$><2''z6&6=<v''Y#>+|#Gy0*:(> 8"j; ,!3j''+h-)`.Aq!-z;_70 8)-*,Y60l=U}+1h0Eq7','(^+)V+<(t#T})Qc;Io$_-4>j/>d"W!''Zo*Ye,5p?Z5* 0<4>?3h;5,=Y=)Rs*E-0Hs1F1,]5=S/<P?>;`+R7;H%1!z==|2A}.G+5',',980_k2J#-H;8; 5A!%:,!Va;H50^%''8b*"h9%"1M+>@3%/l.Zq3Ag)V/ *z5Z9<Ha#6r6\;6,4(>$#7:9Ze!1f*Eg;^i/R?#G%(','33z+?&,F{''^a)Rm/%t3U#,)*!["*,#:h?@w$=l"Q=<5*-#28"`60~#B--:~&C3=":G7<\q9_; Ya#_-0K??K#(Ma-8 (..8"`/','-1x+Z=.Em+S34-d"Ai3&*8*d"4b7M/%(t:"<?Z7$Nm=P#4>v6+(0\i?Z!-2&976!%z-&d+Pi%(<-K/1%85Fq''@#1Jg''/>$D=?*j;','&=~+%v>.b;]s:O1%Zk7Hq3Cg.V%1%((\1!4($V/0L1#As?Z7)Pc65$<Gq> ,$1p#Q77%f+%*4"*8Y+5Qu.8r%%2$J!:V>E))5|6','7;&8M;.(0,1,6G{/Ne''''z6Ey6Gg6J!#-z+ |5F)0[/,)6,>:1[s74~"80,B{)Rs&^u7*f#3$6:x2G5=]''(92>W{?Rw!)<=5v2&x+','$Zm:2p2X)85z/=:<80).p''!v+G+<_a#Rg/_)>Z?(@a02.!20''X1$< >)j?U72*t2H7.B#1F%+N)$-8&;n;(8:Qk:Qi3*6-J))[)5','$!h*J{9L''<9016v3Kc$B38D7"\e>Nk9I#=-f1A7 $&>Yu.$f,0b*?j"Zo&:h!''*%Hm#$d#66:6($;`<Q/-B1-V94-n,_5(-b2<|.','6Ak3Zk>Mu7Gc#*b"@''%[}/!4* ~?_-%(n"''j*0p''Nm<4:<,82[?1 ~-[o7@7<5n++,.X''-I)<$, 6~!''.<1.$Qk"I-8Ay/!v#L''%') was aborted: ERROR: duplicate key value violates unique constraint "usertable_pkey"
+  Detail: Key (ycsb_key)=('user9081954690008953800') already exists.  Call getNextException to see other errors in the batch.
+site.ycsb.DBException: java.sql.BatchUpdateException: Batch entry 0 INSERT INTO usertable (YCSB_KEY,field1,field0,field7,field6,field9,field8,field3,field2,field5,field4) VALUES('user9081954690008953800','(>|79:*Oy2^+,-h?:x/9(,N3=4$$><2''z6&6=<v''Y#>+|#Gy0*:(> 8"j; ,!3j''+h-)`.Aq!-z;_70 8)-*,Y60l=U}+1h0Eq7','(^+)V+<(t#T})Qc;Io$_-4>j/>d"W!''Zo*Ye,5p?Z5* 0<4>?3h;5,=Y=)Rs*E-0Hs1F1,]5=S/<P?>;`+R7;H%1!z==|2A}.G+5',',980_k2J#-H;8; 5A!%:,!Va;H50^%''8b*"h9%"1M+>@3%/l.Zq3Ag)V/ *z5Z9<Ha#6r6\;6,4(>$#7:9Ze!1f*Eg;^i/R?#G%(','33z+?&,F{''^a)Rm/%t3U#,)*!["*,#:h?@w$=l"Q=<5*-#28"`60~#B--:~&C3=":G7<\q9_; Ya#_-0K??K#(Ma-8 (..8"`/','-1x+Z=.Em+S34-d"Ai3&*8*d"4b7M/%(t:"<?Z7$Nm=P#4>v6+(0\i?Z!-2&976!%z-&d+Pi%(<-K/1%85Fq''@#1Jg''/>$D=?*j;','&=~+%v>.b;]s:O1%Zk7Hq3Cg.V%1%((\1!4($V/0L1#As?Z7)Pc65$<Gq> ,$1p#Q77%f+%*4"*8Y+5Qu.8r%%2$J!:V>E))5|6','7;&8M;.(0,1,6G{/Ne''''z6Ey6Gg6J!#-z+ |5F)0[/,)6,>:1[s74~"80,B{)Rs&^u7*f#3$6:x2G5=]''(92>W{?Rw!)<=5v2&x+','$Zm:2p2X)85z/=:<80).p''!v+G+<_a#Rg/_)>Z?(@a02.!20''X1$< >)j?U72*t2H7.B#1F%+N)$-8&;n;(8:Qk:Qi3*6-J))[)5','$!h*J{9L''<9016v3Kc$B38D7"\e>Nk9I#=-f1A7 $&>Yu.$f,0b*?j"Zo&:h!''*%Hm#$d#66:6($;`<Q/-B1-V94-n,_5(-b2<|.','6Ak3Zk>Mu7Gc#*b"@''%[}/!4* ~?_-%(n"''j*0p''Nm<4:<,82[?1 ~-[o7@7<5n++,.X''-I)<$, 6~!''.<1.$Qk"I-8Ay/!v#L''%') was aborted: ERROR: duplicate key value violates unique constraint "usertable_pkey"
+  Detail: Key (ycsb_key)=('user9081954690008953800') already exists.  Call getNextException to see other errors in the batch.
+	at site.ycsb.db.JdbcDBClient.cleanup(JdbcDBClient.java:252)
+	at site.ycsb.DBWrapper.cleanup(DBWrapper.java:114)
+	at site.ycsb.ClientThread.run(ClientThread.java:152)
+	at java.base/java.lang.Thread.run(Unknown Source)
+Caused by: java.sql.BatchUpdateException: Batch entry 0 INSERT INTO usertable (YCSB_KEY,field1,field0,field7,field6,field9,field8,field3,field2,field5,field4) VALUES('user9081954690008953800','(>|79:*Oy2^+,-h?:x/9(,N3=4$$><2''z6&6=<v''Y#>+|#Gy0*:(> 8"j; ,!3j''+h-)`.Aq!-z;_70 8)-*,Y60l=U}+1h0Eq7','(^+)V+<(t#T})Qc;Io$_-4>j/>d"W!''Zo*Ye,5p?Z5* 0<4>?3h;5,=Y=)Rs*E-0Hs1F1,]5=S/<P?>;`+R7;H%1!z==|2A}.G+5',',980_k2J#-H;8; 5A!%:,!Va;H50^%''8b*"h9%"1M+>@3%/l.Zq3Ag)V/ *z5Z9<Ha#6r6\;6,4(>$#7:9Ze!1f*Eg;^i/R?#G%(','33z+?&,F{''^a)Rm/%t3U#,)*!["*,#:h?@w$=l"Q=<5*-#28"`60~#B--:~&C3=":G7<\q9_; Ya#_-0K??K#(Ma-8 (..8"`/','-1x+Z=.Em+S34-d"Ai3&*8*d"4b7M/%(t:"<?Z7$Nm=P#4>v6+(0\i?Z!-2&976!%z-&d+Pi%(<-K/1%85Fq''@#1Jg''/>$D=?*j;','&=~+%v>.b;]s:O1%Zk7Hq3Cg.V%1%((\1!4($V/0L1#As?Z7)Pc65$<Gq> ,$1p#Q77%f+%*4"*8Y+5Qu.8r%%2$J!:V>E))5|6','7;&8M;.(0,1,6G{/Ne''''z6Ey6Gg6J!#-z+ |5F)0[/,)6,>:1[s74~"80,B{)Rs&^u7*f#3$6:x2G5=]''(92>W{?Rw!)<=5v2&x+','$Zm:2p2X)85z/=:<80).p''!v+G+<_a#Rg/_)>Z?(@a02.!20''X1$< >)j?U72*t2H7.B#1F%+N)$-8&;n;(8:Qk:Qi3*6-J))[)5','$!h*J{9L''<9016v3Kc$B38D7"\e>Nk9I#=-f1A7 $&>Yu.$f,0b*?j"Zo&:h!''*%Hm#$d#66:6($;`<Q/-B1-V94-n,_5(-b2<|.','6Ak3Zk>Mu7Gc#*b"@''%[}/!4* ~?_-%(n"''j*0p''Nm<4:<,82[?1 ~-[o7@7<5n++,.X''-I)<$, 6~!''.<1.$Qk"I-8Ay/!v#L''%') was aborted: ERROR: duplicate key value violates unique constraint "usertable_pkey"
+  Detail: Key (ycsb_key)=('user9081954690008953800') already exists.  Call getNextException to see other errors in the batch.
+	at org.postgresql.jdbc.BatchResultHandler.handleCompletion(BatchResultHandler.java:186)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:584)
+	at org.postgresql.jdbc.PgStatement.internalExecuteBatch(PgStatement.java:896)
+	at org.postgresql.jdbc.PgStatement.executeBatch(PgStatement.java:919)
+	at org.postgresql.jdbc.PgPreparedStatement.executeBatch(PgPreparedStatement.java:1677)
+	at site.ycsb.db.JdbcDBClient.cleanup(JdbcDBClient.java:247)
+	... 3 more
+Caused by: org.postgresql.util.PSQLException: ERROR: duplicate key value violates unique constraint "usertable_pkey"
+  Detail: Key (ycsb_key)=('user9081954690008953800') already exists.
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2712)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2400)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:573)
+	... 7 more
+site.ycsb.DBException: java.sql.BatchUpdateException: Batch entry 0 INSERT INTO usertable (YCSB_KEY,field1,field0,field7,field6,field9,field8,field3,field2,field5,field4) VALUES('user9081954690008953800','(>|79:*Oy2^+,-h?:x/9(,N3=4$$><2''z6&6=<v''Y#>+|#Gy0*:(> 8"j; ,!3j''+h-)`.Aq!-z;_70 8)-*,Y60l=U}+1h0Eq7','(^+)V+<(t#T})Qc;Io$_-4>j/>d"W!''Zo*Ye,5p?Z5* 0<4>?3h;5,=Y=)Rs*E-0Hs1F1,]5=S/<P?>;`+R7;H%1!z==|2A}.G+5',',980_k2J#-H;8; 5A!%:,!Va;H50^%''8b*"h9%"1M+>@3%/l.Zq3Ag)V/ *z5Z9<Ha#6r6\;6,4(>$#7:9Ze!1f*Eg;^i/R?#G%(','33z+?&,F{''^a)Rm/%t3U#,)*!["*,#:h?@w$=l"Q=<5*-#28"`60~#B--:~&C3=":G7<\q9_; Ya#_-0K??K#(Ma-8 (..8"`/','-1x+Z=.Em+S34-d"Ai3&*8*d"4b7M/%(t:"<?Z7$Nm=P#4>v6+(0\i?Z!-2&976!%z-&d+Pi%(<-K/1%85Fq''@#1Jg''/>$D=?*j;','&=~+%v>.b;]s:O1%Zk7Hq3Cg.V%1%((\1!4($V/0L1#As?Z7)Pc65$<Gq> ,$1p#Q77%f+%*4"*8Y+5Qu.8r%%2$J!:V>E))5|6','7;&8M;.(0,1,6G{/Ne''''z6Ey6Gg6J!#-z+ |5F)0[/,)6,>:1[s74~"80,B{)Rs&^u7*f#3$6:x2G5=]''(92>W{?Rw!)<=5v2&x+','$Zm:2p2X)85z/=:<80).p''!v+G+<_a#Rg/_)>Z?(@a02.!20''X1$< >)j?U72*t2H7.B#1F%+N)$-8&;n;(8:Qk:Qi3*6-J))[)5','$!h*J{9L''<9016v3Kc$B38D7"\e>Nk9I#=-f1A7 $&>Yu.$f,0b*?j"Zo&:h!''*%Hm#$d#66:6($;`<Q/-B1-V94-n,_5(-b2<|.','6Ak3Zk>Mu7Gc#*b"@''%[}/!4* ~?_-%(n"''j*0p''Nm<4:<,82[?1 ~-[o7@7<5n++,.X''-I)<$, 6~!''.<1.$Qk"I-8Ay/!v#L''%') was aborted: ERROR: duplicate key value violates unique constraint "usertable_pkey"
+  Detail: Key (ycsb_key)=('user9081954690008953800') already exists.  Call getNextException to see other errors in the batch.
+	at site.ycsb.db.JdbcDBClient.cleanup(JdbcDBClient.java:252)
+	at site.ycsb.DBWrapper.cleanup(DBWrapper.java:114)
+	at site.ycsb.ClientThread.run(ClientThread.java:152)
+	at java.base/java.lang.Thread.run(Unknown Source)
+Caused by: java.sql.BatchUpdateException: Batch entry 0 INSERT INTO usertable (YCSB_KEY,field1,field0,field7,field6,field9,field8,field3,field2,field5,field4) VALUES('user9081954690008953800','(>|79:*Oy2^+,-h?:x/9(,N3=4$$><2''z6&6=<v''Y#>+|#Gy0*:(> 8"j; ,!3j''+h-)`.Aq!-z;_70 8)-*,Y60l=U}+1h0Eq7','(^+)V+<(t#T})Qc;Io$_-4>j/>d"W!''Zo*Ye,5p?Z5* 0<4>?3h;5,=Y=)Rs*E-0Hs1F1,]5=S/<P?>;`+R7;H%1!z==|2A}.G+5',',980_k2J#-H;8; 5A!%:,!Va;H50^%''8b*"h9%"1M+>@3%/l.Zq3Ag)V/ *z5Z9<Ha#6r6\;6,4(>$#7:9Ze!1f*Eg;^i/R?#G%(','33z+?&,F{''^a)Rm/%t3U#,)*!["*,#:h?@w$=l"Q=<5*-#28"`60~#B--:~&C3=":G7<\q9_; Ya#_-0K??K#(Ma-8 (..8"`/','-1x+Z=.Em+S34-d"Ai3&*8*d"4b7M/%(t:"<?Z7$Nm=P#4>v6+(0\i?Z!-2&976!%z-&d+Pi%(<-K/1%85Fq''@#1Jg''/>$D=?*j;','&=~+%v>.b;]s:O1%Zk7Hq3Cg.V%1%((\1!4($V/0L1#As?Z7)Pc65$<Gq> ,$1p#Q77%f+%*4"*8Y+5Qu.8r%%2$J!:V>E))5|6','7;&8M;.(0,1,6G{/Ne''''z6Ey6Gg6J!#-z+ |5F)0[/,)6,>:1[s74~"80,B{)Rs&^u7*f#3$6:x2G5=]''(92>W{?Rw!)<=5v2&x+','$Zm:2p2X)85z/=:<80).p''!v+G+<_a#Rg/_)>Z?(@a02.!20''X1$< >)j?U72*t2H7.B#1F%+N)$-8&;n;(8:Qk:Qi3*6-J))[)5','$!h*J{9L''<9016v3Kc$B38D7"\e>Nk9I#=-f1A7 $&>Yu.$f,0b*?j"Zo&:h!''*%Hm#$d#66:6($;`<Q/-B1-V94-n,_5(-b2<|.','6Ak3Zk>Mu7Gc#*b"@''%[}/!4* ~?_-%(n"''j*0p''Nm<4:<,82[?1 ~-[o7@7<5n++,.X''-I)<$, 6~!''.<1.$Qk"I-8Ay/!v#L''%') was aborted: ERROR: duplicate key value violates unique constraint "usertable_pkey"
+  Detail: Key (ycsb_key)=('user9081954690008953800') already exists.  Call getNextException to see other errors in the batch.
+	at org.postgresql.jdbc.BatchResultHandler.handleCompletion(BatchResultHandler.java:186)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:584)
+	at org.postgresql.jdbc.PgStatement.internalExecuteBatch(PgStatement.java:896)
+	at org.postgresql.jdbc.PgStatement.executeBatch(PgStatement.java:919)
+	at org.postgresql.jdbc.PgPreparedStatement.executeBatch(PgPreparedStatement.java:1677)
+	at site.ycsb.db.JdbcDBClient.cleanup(JdbcDBClient.java:247)
+	... 3 more
+Caused by: org.postgresql.util.PSQLException: ERROR: duplicate key value violates unique constraint "usertable_pkey"
+  Detail: Key (ycsb_key)=('user9081954690008953800') already exists.
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2712)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2400)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:573)
+	... 7 more
+Error in cleanup execution. java.sql.BatchUpdateException: Batch entry 0 INSERT INTO usertable (YCSB_KEY,field1,field0,field7,field6,field9,field8,field3,field2,field5,field4) VALUES('user6809556522248664800','4O=$X#;1z&$67?x:/|-P59Ny''N/(Bm?Si+L1=64(<x18j7F/<Jw"$<8+~*Mw-P=1S+''&`3L-8Y#,5>9M/=-f>(p2I=07l6I94''l:',';U1-A1?5&(V'',)l>545/>1(l.H!=N{?) )!"6C)0M;)]3$<7#t"''>;Tw.4|3O!=/".^{"<2/.b3%>.@i"''t(D9%Si"%x"Si>/48','''Jk3D)(];$F=:We7Hk,Z50N1.Eg>Z!1W+!?,8O1)9(=;>5P''''Si&Ys.&v:7d6Pw''W''=I- 0824|26*(M=99*2De*68=/b#-:='' <','?Zu7H%+:492()_i2D''?=d3U?(Du/0l''^w;Bs%\! Z!/&"0E{6_+%Gg T5$!&?@o+.f<+~6?$16p>S=#&j"Gy?!h?V{2\c:6&0>f''','9]u7V3.,j>#,8V/1Qc:)~.7.3Im.;$''\54Gu90<4.."1:5;n,;x>Qi0L=4+"7'',!$49T}::"''F-9&h$5r:3d&Ig.?<:B#)$6)"f.','%Oi.(h;V7-U1''Ek+/$6Xi:<h!%j+W3)I''0''0222=R5=%:8)(!8|7Wa8&:,#6;]%-?n5]''5<t?Fe6)42\m.!~="p+Z1 -d6/r2>:%','-5x*$l#9 8K/*<l/S5)Y}6-d(0*-!b)Qo#A+R;<X{8,x3Uy0D?8^-2N%,Nq<7&!Xg+0"%Q}58& 7j&[s7 b>C1,X5#=v++`4):1',':Le#50-E}6A{1Jm>"n=Ps;5l=Oi:Xg!3"!D=''Ng+&:/E%!/x:.*- 8=2.5$,>_9)J#Qa"/<%-~+5h(:|?$`87>(/z:_;% n91r;','=\"Yq#V10]!46l"K!!_a>'' 05><G-/6.4)*:Hm#"d3^#,3&=+t?.(?As2D=?-t*)l# 2<@{:-d+C=:*(4$l!3p3W3?O/ ''.8J5 ',';U;((8=My/Ca$ >-:(8]s"Ac'')2)261Iu:8.,-.<S%4$ 8Q6Oo.Z5,-j79v;*h?<,)T1$6v%Z#(V1:1,)Oc+3|*/.?.n6Z3;I3(') was aborted: ERROR: duplicate key value violates unique constraint "usertable_pkey"
+  Detail: Key (ycsb_key)=('user6809556522248664800') already exists.  Call getNextException to see other errors in the batch.
+site.ycsb.DBException: java.sql.BatchUpdateException: Batch entry 0 INSERT INTO usertable (YCSB_KEY,field1,field0,field7,field6,field9,field8,field3,field2,field5,field4) VALUES('user6809556522248664800','4O=$X#;1z&$67?x:/|-P59Ny''N/(Bm?Si+L1=64(<x18j7F/<Jw"$<8+~*Mw-P=1S+''&`3L-8Y#,5>9M/=-f>(p2I=07l6I94''l:',';U1-A1?5&(V'',)l>545/>1(l.H!=N{?) )!"6C)0M;)]3$<7#t"''>;Tw.4|3O!=/".^{"<2/.b3%>.@i"''t(D9%Si"%x"Si>/48','''Jk3D)(];$F=:We7Hk,Z50N1.Eg>Z!1W+!?,8O1)9(=;>5P''''Si&Ys.&v:7d6Pw''W''=I- 0824|26*(M=99*2De*68=/b#-:='' <','?Zu7H%+:492()_i2D''?=d3U?(Du/0l''^w;Bs%\! Z!/&"0E{6_+%Gg T5$!&?@o+.f<+~6?$16p>S=#&j"Gy?!h?V{2\c:6&0>f''','9]u7V3.,j>#,8V/1Qc:)~.7.3Im.;$''\54Gu90<4.."1:5;n,;x>Qi0L=4+"7'',!$49T}::"''F-9&h$5r:3d&Ig.?<:B#)$6)"f.','%Oi.(h;V7-U1''Ek+/$6Xi:<h!%j+W3)I''0''0222=R5=%:8)(!8|7Wa8&:,#6;]%-?n5]''5<t?Fe6)42\m.!~="p+Z1 -d6/r2>:%','-5x*$l#9 8K/*<l/S5)Y}6-d(0*-!b)Qo#A+R;<X{8,x3Uy0D?8^-2N%,Nq<7&!Xg+0"%Q}58& 7j&[s7 b>C1,X5#=v++`4):1',':Le#50-E}6A{1Jm>"n=Ps;5l=Oi:Xg!3"!D=''Ng+&:/E%!/x:.*- 8=2.5$,>_9)J#Qa"/<%-~+5h(:|?$`87>(/z:_;% n91r;','=\"Yq#V10]!46l"K!!_a>'' 05><G-/6.4)*:Hm#"d3^#,3&=+t?.(?As2D=?-t*)l# 2<@{:-d+C=:*(4$l!3p3W3?O/ ''.8J5 ',';U;((8=My/Ca$ >-:(8]s"Ac'')2)261Iu:8.,-.<S%4$ 8Q6Oo.Z5,-j79v;*h?<,)T1$6v%Z#(V1:1,)Oc+3|*/.?.n6Z3;I3(') was aborted: ERROR: duplicate key value violates unique constraint "usertable_pkey"
+  Detail: Key (ycsb_key)=('user6809556522248664800') already exists.  Call getNextException to see other errors in the batch.
+	at site.ycsb.db.JdbcDBClient.cleanup(JdbcDBClient.java:252)
+	at site.ycsb.DBWrapper.cleanup(DBWrapper.java:114)
+	at site.ycsb.ClientThread.run(ClientThread.java:152)
+	at java.base/java.lang.Thread.run(Unknown Source)
+Caused by: java.sql.BatchUpdateException: Batch entry 0 INSERT INTO usertable (YCSB_KEY,field1,field0,field7,field6,field9,field8,field3,field2,field5,field4) VALUES('user6809556522248664800','4O=$X#;1z&$67?x:/|-P59Ny''N/(Bm?Si+L1=64(<x18j7F/<Jw"$<8+~*Mw-P=1S+''&`3L-8Y#,5>9M/=-f>(p2I=07l6I94''l:',';U1-A1?5&(V'',)l>545/>1(l.H!=N{?) )!"6C)0M;)]3$<7#t"''>;Tw.4|3O!=/".^{"<2/.b3%>.@i"''t(D9%Si"%x"Si>/48','''Jk3D)(];$F=:We7Hk,Z50N1.Eg>Z!1W+!?,8O1)9(=;>5P''''Si&Ys.&v:7d6Pw''W''=I- 0824|26*(M=99*2De*68=/b#-:='' <','?Zu7H%+:492()_i2D''?=d3U?(Du/0l''^w;Bs%\! Z!/&"0E{6_+%Gg T5$!&?@o+.f<+~6?$16p>S=#&j"Gy?!h?V{2\c:6&0>f''','9]u7V3.,j>#,8V/1Qc:)~.7.3Im.;$''\54Gu90<4.."1:5;n,;x>Qi0L=4+"7'',!$49T}::"''F-9&h$5r:3d&Ig.?<:B#)$6)"f.','%Oi.(h;V7-U1''Ek+/$6Xi:<h!%j+W3)I''0''0222=R5=%:8)(!8|7Wa8&:,#6;]%-?n5]''5<t?Fe6)42\m.!~="p+Z1 -d6/r2>:%','-5x*$l#9 8K/*<l/S5)Y}6-d(0*-!b)Qo#A+R;<X{8,x3Uy0D?8^-2N%,Nq<7&!Xg+0"%Q}58& 7j&[s7 b>C1,X5#=v++`4):1',':Le#50-E}6A{1Jm>"n=Ps;5l=Oi:Xg!3"!D=''Ng+&:/E%!/x:.*- 8=2.5$,>_9)J#Qa"/<%-~+5h(:|?$`87>(/z:_;% n91r;','=\"Yq#V10]!46l"K!!_a>'' 05><G-/6.4)*:Hm#"d3^#,3&=+t?.(?As2D=?-t*)l# 2<@{:-d+C=:*(4$l!3p3W3?O/ ''.8J5 ',';U;((8=My/Ca$ >-:(8]s"Ac'')2)261Iu:8.,-.<S%4$ 8Q6Oo.Z5,-j79v;*h?<,)T1$6v%Z#(V1:1,)Oc+3|*/.?.n6Z3;I3(') was aborted: ERROR: duplicate key value violates unique constraint "usertable_pkey"
+  Detail: Key (ycsb_key)=('user6809556522248664800') already exists.  Call getNextException to see other errors in the batch.
+	at org.postgresql.jdbc.BatchResultHandler.handleCompletion(BatchResultHandler.java:186)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:584)
+	at org.postgresql.jdbc.PgStatement.internalExecuteBatch(PgStatement.java:896)
+	at org.postgresql.jdbc.PgStatement.executeBatch(PgStatement.java:919)
+	at org.postgresql.jdbc.PgPreparedStatement.executeBatch(PgPreparedStatement.java:1677)
+	at site.ycsb.db.JdbcDBClient.cleanup(JdbcDBClient.java:247)
+	... 3 more
+Caused by: org.postgresql.util.PSQLException: ERROR: duplicate key value violates unique constraint "usertable_pkey"
+  Detail: Key (ycsb_key)=('user6809556522248664800') already exists.
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2712)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2400)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:573)
+	... 7 more
+site.ycsb.DBException: java.sql.BatchUpdateException: Batch entry 0 INSERT INTO usertable (YCSB_KEY,field1,field0,field7,field6,field9,field8,field3,field2,field5,field4) VALUES('user6809556522248664800','4O=$X#;1z&$67?x:/|-P59Ny''N/(Bm?Si+L1=64(<x18j7F/<Jw"$<8+~*Mw-P=1S+''&`3L-8Y#,5>9M/=-f>(p2I=07l6I94''l:',';U1-A1?5&(V'',)l>545/>1(l.H!=N{?) )!"6C)0M;)]3$<7#t"''>;Tw.4|3O!=/".^{"<2/.b3%>.@i"''t(D9%Si"%x"Si>/48','''Jk3D)(];$F=:We7Hk,Z50N1.Eg>Z!1W+!?,8O1)9(=;>5P''''Si&Ys.&v:7d6Pw''W''=I- 0824|26*(M=99*2De*68=/b#-:='' <','?Zu7H%+:492()_i2D''?=d3U?(Du/0l''^w;Bs%\! Z!/&"0E{6_+%Gg T5$!&?@o+.f<+~6?$16p>S=#&j"Gy?!h?V{2\c:6&0>f''','9]u7V3.,j>#,8V/1Qc:)~.7.3Im.;$''\54Gu90<4.."1:5;n,;x>Qi0L=4+"7'',!$49T}::"''F-9&h$5r:3d&Ig.?<:B#)$6)"f.','%Oi.(h;V7-U1''Ek+/$6Xi:<h!%j+W3)I''0''0222=R5=%:8)(!8|7Wa8&:,#6;]%-?n5]''5<t?Fe6)42\m.!~="p+Z1 -d6/r2>:%','-5x*$l#9 8K/*<l/S5)Y}6-d(0*-!b)Qo#A+R;<X{8,x3Uy0D?8^-2N%,Nq<7&!Xg+0"%Q}58& 7j&[s7 b>C1,X5#=v++`4):1',':Le#50-E}6A{1Jm>"n=Ps;5l=Oi:Xg!3"!D=''Ng+&:/E%!/x:.*- 8=2.5$,>_9)J#Qa"/<%-~+5h(:|?$`87>(/z:_;% n91r;','=\"Yq#V10]!46l"K!!_a>'' 05><G-/6.4)*:Hm#"d3^#,3&=+t?.(?As2D=?-t*)l# 2<@{:-d+C=:*(4$l!3p3W3?O/ ''.8J5 ',';U;((8=My/Ca$ >-:(8]s"Ac'')2)261Iu:8.,-.<S%4$ 8Q6Oo.Z5,-j79v;*h?<,)T1$6v%Z#(V1:1,)Oc+3|*/.?.n6Z3;I3(') was aborted: ERROR: duplicate key value violates unique constraint "usertable_pkey"
+  Detail: Key (ycsb_key)=('user6809556522248664800') already exists.  Call getNextException to see other errors in the batch.
+	at site.ycsb.db.JdbcDBClient.cleanup(JdbcDBClient.java:252)
+	at site.ycsb.DBWrapper.cleanup(DBWrapper.java:114)
+	at site.ycsb.ClientThread.run(ClientThread.java:152)
+	at java.base/java.lang.Thread.run(Unknown Source)
+Caused by: java.sql.BatchUpdateException: Batch entry 0 INSERT INTO usertable (YCSB_KEY,field1,field0,field7,field6,field9,field8,field3,field2,field5,field4) VALUES('user6809556522248664800','4O=$X#;1z&$67?x:/|-P59Ny''N/(Bm?Si+L1=64(<x18j7F/<Jw"$<8+~*Mw-P=1S+''&`3L-8Y#,5>9M/=-f>(p2I=07l6I94''l:',';U1-A1?5&(V'',)l>545/>1(l.H!=N{?) )!"6C)0M;)]3$<7#t"''>;Tw.4|3O!=/".^{"<2/.b3%>.@i"''t(D9%Si"%x"Si>/48','''Jk3D)(];$F=:We7Hk,Z50N1.Eg>Z!1W+!?,8O1)9(=;>5P''''Si&Ys.&v:7d6Pw''W''=I- 0824|26*(M=99*2De*68=/b#-:='' <','?Zu7H%+:492()_i2D''?=d3U?(Du/0l''^w;Bs%\! Z!/&"0E{6_+%Gg T5$!&?@o+.f<+~6?$16p>S=#&j"Gy?!h?V{2\c:6&0>f''','9]u7V3.,j>#,8V/1Qc:)~.7.3Im.;$''\54Gu90<4.."1:5;n,;x>Qi0L=4+"7'',!$49T}::"''F-9&h$5r:3d&Ig.?<:B#)$6)"f.','%Oi.(h;V7-U1''Ek+/$6Xi:<h!%j+W3)I''0''0222=R5=%:8)(!8|7Wa8&:,#6;]%-?n5]''5<t?Fe6)42\m.!~="p+Z1 -d6/r2>:%','-5x*$l#9 8K/*<l/S5)Y}6-d(0*-!b)Qo#A+R;<X{8,x3Uy0D?8^-2N%,Nq<7&!Xg+0"%Q}58& 7j&[s7 b>C1,X5#=v++`4):1',':Le#50-E}6A{1Jm>"n=Ps;5l=Oi:Xg!3"!D=''Ng+&:/E%!/x:.*- 8=2.5$,>_9)J#Qa"/<%-~+5h(:|?$`87>(/z:_;% n91r;','=\"Yq#V10]!46l"K!!_a>'' 05><G-/6.4)*:Hm#"d3^#,3&=+t?.(?As2D=?-t*)l# 2<@{:-d+C=:*(4$l!3p3W3?O/ ''.8J5 ',';U;((8=My/Ca$ >-:(8]s"Ac'')2)261Iu:8.,-.<S%4$ 8Q6Oo.Z5,-j79v;*h?<,)T1$6v%Z#(V1:1,)Oc+3|*/.?.n6Z3;I3(') was aborted: ERROR: duplicate key value violates unique constraint "usertable_pkey"
+  Detail: Key (ycsb_key)=('user6809556522248664800') already exists.  Call getNextException to see other errors in the batch.
+	at org.postgresql.jdbc.BatchResultHandler.handleCompletion(BatchResultHandler.java:186)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:584)
+	at org.postgresql.jdbc.PgStatement.internalExecuteBatch(PgStatement.java:896)
+	at org.postgresql.jdbc.PgStatement.executeBatch(PgStatement.java:919)
+	at org.postgresql.jdbc.PgPreparedStatement.executeBatch(PgPreparedStatement.java:1677)
+	at site.ycsb.db.JdbcDBClient.cleanup(JdbcDBClient.java:247)
+	... 3 more
+Caused by: org.postgresql.util.PSQLException: ERROR: duplicate key value violates unique constraint "usertable_pkey"
+  Detail: Key (ycsb_key)=('user6809556522248664800') already exists.
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2712)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2400)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:573)
+	... 7 more
+2026-04-14 18:15:00:741 32 sec: 100000 operations; 3052.99 current ops/sec; [READ: Count=1834, Max=11447, Min=556, Avg=1197.56, 90=1744, 99=4759, 99.9=10967, 99.99=11447] [INSERT: Count=123, Max=41, Min=2, Avg=10.7, 90=18, 99=29, 99.9=41, 99.99=41] [READ-FAILED: Count=289, Max=7271, Min=571, Avg=1061.84, 90=1711, 99=2805, 99.9=7271, 99.99=7271] [INSERT-FAILED: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] 
+[OVERALL], RunTime(ms), 32548
+[OVERALL], Throughput(ops/sec), 3072.385400024579
+[TOTAL_GCS_Copy], Count, 55
+[TOTAL_GC_TIME_Copy], Time(ms), 63
+[TOTAL_GC_TIME_%_Copy], Time(%), 0.19356028020154847
+[TOTAL_GCS_MarkSweepCompact], Count, 1
+[TOTAL_GC_TIME_MarkSweepCompact], Time(ms), 11
+[TOTAL_GC_TIME_%_MarkSweepCompact], Time(%), 0.03379623940027037
+[TOTAL_GCs], Count, 56
+[TOTAL_GC_TIME], Time(ms), 74
+[TOTAL_GC_TIME_%], Time(%), 0.22735651960181885
+[READ], Operations, 94633
+[READ], AverageLatency(us), 1278.728530216732
+[READ], MinLatency(us), 532
+[READ], MaxLatency(us), 29119
+[READ], 95thPercentileLatency(us), 2111
+[READ], 99thPercentileLatency(us), 4339
+[READ], Return=OK, 94633
+[READ], Return=NOT_FOUND, 289
+[INSERT], Operations, 5074
+[INSERT], AverageLatency(us), 18.001182499014583
+[INSERT], MinLatency(us), 2
+[INSERT], MaxLatency(us), 1448
+[INSERT], 95thPercentileLatency(us), 47
+[INSERT], 99thPercentileLatency(us), 107
+[INSERT], Return=BATCHED_OK, 5074
+[INSERT], Return=ERROR, 4
+[READ-FAILED], Operations, 289
+[READ-FAILED], AverageLatency(us), 1061.8373702422145
+[READ-FAILED], MinLatency(us), 571
+[READ-FAILED], MaxLatency(us), 7271
+[READ-FAILED], 95thPercentileLatency(us), 1942
+[READ-FAILED], 99thPercentileLatency(us), 2805
+[INSERT-FAILED], Operations, 4
+[INSERT-FAILED], AverageLatency(us), 6323.25
+[INSERT-FAILED], MinLatency(us), 3308
+[INSERT-FAILED], MaxLatency(us), 13103
+[INSERT-FAILED], 95thPercentileLatency(us), 13103
+[INSERT-FAILED], 99thPercentileLatency(us), 13103

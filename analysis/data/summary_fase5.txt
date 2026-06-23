@@ -1,0 +1,509 @@
+======================================================================
+RINGKASAN DATA UNTUK ANALISIS FASE 5
+======================================================================
+
+[5a] THROUGHPUT RATA-RATA PER WORKLOAD PER DATABASE (ops/sec)
+----------------------------------------------------------------------
+
+Skenario: LOW VOLUME
+database    cockroachdb  mongodb     mysql
+workload                                  
+workload_a       866.51  7890.59   6688.55
+workload_b      1693.70  8118.81  10110.80
+workload_c      2422.93  8827.16  12791.92
+workload_d      2625.92  7891.38  12463.47
+workload_e      1450.07  2921.18   5411.01
+workload_f       740.86  5394.72   5976.87
+
+Skenario: HIGH VOLUME
+database    cockroachdb  mongodb     mysql
+workload                                  
+workload_a      2038.96  7882.40  10025.46
+workload_b      2587.89  8301.91  13103.57
+workload_c      2743.12  8711.16  13751.84
+workload_d      2689.67  7818.77  12357.59
+workload_e      1499.10  2906.03   5324.88
+workload_f      1464.61  5627.77   8099.61
+
+
+[5b] THROUGHPUT VS THREAD — WORKLOAD A
+----------------------------------------------------------------------
+
+Skenario: LOW VOLUME
+database  cockroachdb  mongodb    mysql
+threads                                
+1              449.28  4312.20  4732.38
+4             1066.85  8411.14  7082.65
+8             1007.83  9464.32  8032.13
+16             942.06  9374.71  6907.03
+
+Skenario: HIGH VOLUME
+database  cockroachdb  mongodb     mysql
+threads                                 
+1              938.10  4053.01   5631.90
+4             2468.28  9713.45  10687.19
+8             2445.47  9664.64  10911.07
+16            2303.99  8098.48  12871.67
+
+[5b] SCALING FACTOR (throughput thread-16 / thread-1) PER WORKLOAD
+----------------------------------------------------------------------
+
+Skenario: LOW VOLUME
+database    cockroachdb  mongodb  mysql
+workload                               
+workload_a         2.10     2.17   1.46
+workload_b         2.89     2.09   2.60
+workload_c         2.15     1.90   2.76
+workload_d         2.20     1.81   2.27
+workload_e         2.50     1.46   1.85
+workload_f         2.55     1.99   2.03
+
+Skenario: HIGH VOLUME
+database    cockroachdb  mongodb  mysql
+workload                               
+workload_a         2.46     2.00   2.29
+workload_b         2.17     1.97   2.85
+workload_c         2.16     2.29   2.86
+workload_d         2.16     1.67   2.17
+workload_e         2.07     1.43   1.81
+workload_f         2.16     2.33   2.54
+
+
+[5c] LOW vs HIGH VOLUME — THROUGHPUT (thread=16)
+----------------------------------------------------------------------
+
+Database: MYSQL
+             low_vol  high_vol  ratio_high/low
+workload                                      
+workload_a   6907.03  12871.67            1.86
+workload_b  12451.75  16273.39            1.31
+workload_c  15703.52  16553.55            1.05
+workload_d  12753.48  12634.24            0.99
+workload_e   6325.51   6331.92            1.00
+workload_f   6905.60   9905.89            1.43
+
+Database: COCKROACHDB
+            low_vol  high_vol  ratio_high/low
+workload                                     
+workload_a   942.06   2303.99            2.45
+workload_b  2370.62   2945.59            1.24
+workload_c  2838.33   3132.05            1.10
+workload_d  3004.90   3076.17            1.02
+workload_e  1767.91   1738.10            0.98
+workload_f  1026.80   1673.89            1.63
+
+Database: MONGODB
+            low_vol  high_vol  ratio_high/low
+workload                                     
+workload_a  9374.71   8098.48            0.86
+workload_b  9610.76   9733.31            1.01
+workload_c  9202.17  11009.58            1.20
+workload_d  9143.28   7771.22            0.85
+workload_e  2593.97   2457.67            0.95
+workload_f  5818.35   6759.50            1.16
+
+
+[5a] READ LATENCY (µs) — thread=16
+----------------------------------------------------------------------
+
+Skenario: LOW VOLUME
+
+  read_avg_latency_us:
+database    cockroachdb  mongodb   mysql
+workload                                
+workload_a       9822.2   1698.0  1178.1
+workload_b       6102.0   1367.4  1105.1
+workload_c       5272.7   1621.8   917.5
+workload_d       5210.1   1453.3   894.7
+workload_e          NaN      NaN     NaN
+workload_f       7231.5   1793.0  1234.4
+
+  read_p95_latency_us:
+database    cockroachdb  mongodb   mysql
+workload                                
+workload_a      22175.0   2481.0  1340.0
+workload_b      14023.0   1969.0  1249.0
+workload_c      12255.0   1419.0  1002.0
+workload_d      12103.0   1982.0  1120.0
+workload_e          NaN      NaN     NaN
+workload_f      16959.0   2299.0  1421.0
+
+  read_p99_latency_us:
+database    cockroachdb  mongodb    mysql
+workload                                 
+workload_a      29727.0  40607.0  58335.0
+workload_b      18751.0  45279.0  46719.0
+workload_c      17471.0  43391.0  22799.0
+workload_d      17071.0  48607.0  19423.0
+workload_e          NaN      NaN      NaN
+workload_f      22383.0  48735.0  61759.0
+
+Skenario: HIGH VOLUME
+
+  read_avg_latency_us:
+database    cockroachdb  mongodb  mysql
+workload                               
+workload_a       5936.0   1747.6  946.7
+workload_b       5064.6   1651.6  921.2
+workload_c       4729.3   1936.0  904.4
+workload_d       5084.3   1462.2  870.1
+workload_e          NaN      NaN    NaN
+workload_f       5821.1   1874.8  933.8
+
+  read_p95_latency_us:
+database    cockroachdb  mongodb   mysql
+workload                                
+workload_a      13671.0   2271.0  1169.0
+workload_b      11631.0   2047.0  1069.0
+workload_c      10783.0   1952.0  1033.0
+workload_d      11767.0   2037.0  1028.0
+workload_e          NaN      NaN     NaN
+workload_f      13471.0   2185.0  1115.0
+
+  read_p99_latency_us:
+database    cockroachdb  mongodb    mysql
+workload                                 
+workload_a      17711.0  44095.0   5499.0
+workload_b      16223.0  49215.0  27071.0
+workload_c      15727.0  54527.0   8815.0
+workload_d      16799.0  46527.0  12159.0
+workload_e          NaN      NaN      NaN
+workload_f      17871.0  49855.0   6915.0
+
+
+[5a] UPDATE LATENCY (µs) — thread=16
+----------------------------------------------------------------------
+
+Skenario: LOW VOLUME
+
+  update_avg_latency_us:
+database    cockroachdb  mongodb   mysql
+workload                                
+workload_a      22145.3   1481.5  2563.3
+workload_b      11807.6    981.3  2753.0
+workload_c          NaN      NaN     NaN
+workload_d          NaN      NaN     NaN
+workload_e          NaN      NaN     NaN
+workload_f      14673.0   2067.0  1932.8
+
+  update_p95_latency_us:
+database    cockroachdb  mongodb   mysql
+workload                                
+workload_a      40767.0   1984.0  5751.0
+workload_b      20367.0   1611.0  5587.0
+workload_c          NaN      NaN     NaN
+workload_d          NaN      NaN     NaN
+workload_e          NaN      NaN     NaN
+workload_f      25711.0   2583.0  2735.0
+
+  update_p99_latency_us:
+database    cockroachdb  mongodb    mysql
+workload                                 
+workload_a     102143.0  42047.0  70911.0
+workload_b      28287.0   1993.0  67007.0
+workload_c          NaN      NaN      NaN
+workload_d          NaN      NaN      NaN
+workload_e          NaN      NaN      NaN
+workload_f      34591.0  51295.0  68159.0
+
+Skenario: HIGH VOLUME
+
+  update_avg_latency_us:
+database    cockroachdb  mongodb   mysql
+workload                                
+workload_a      11241.7   2161.2  2880.2
+workload_b      10690.1   1101.6  2834.2
+workload_c          NaN      NaN     NaN
+workload_d          NaN      NaN     NaN
+workload_e          NaN      NaN     NaN
+workload_f      11217.9   1150.1  3993.2
+
+  update_p95_latency_us:
+database    cockroachdb  mongodb   mysql
+workload                                
+workload_a      18927.0   2395.0  9215.0
+workload_b      20751.0   3105.0  7395.0
+workload_c          NaN      NaN     NaN
+workload_d          NaN      NaN     NaN
+workload_e          NaN      NaN     NaN
+workload_f      19183.0   1870.0  9495.0
+
+  update_p99_latency_us:
+database    cockroachdb  mongodb    mysql
+workload                                 
+workload_a      25615.0  48095.0  66687.0
+workload_b      30959.0   3305.0  43679.0
+workload_c          NaN      NaN      NaN
+workload_d          NaN      NaN      NaN
+workload_e          NaN      NaN      NaN
+workload_f      26239.0   6271.0  67455.0
+
+
+[5a] INSERT LATENCY (µs) — thread=16
+----------------------------------------------------------------------
+
+Skenario: LOW VOLUME
+
+  insert_avg_latency_us:
+database    cockroachdb  mongodb  mysql
+workload                               
+workload_a          NaN      NaN    NaN
+workload_b          NaN      NaN    NaN
+workload_c          NaN      NaN    NaN
+workload_d         22.3      NaN   61.3
+workload_e         25.8      NaN   55.2
+workload_f          NaN      NaN    NaN
+
+  insert_p95_latency_us:
+database    cockroachdb  mongodb  mysql
+workload                               
+workload_a          NaN      NaN    NaN
+workload_b          NaN      NaN    NaN
+workload_c          NaN      NaN    NaN
+workload_d         57.0      0.0  111.0
+workload_e         64.0      0.0   87.0
+workload_f          NaN      NaN    NaN
+
+  insert_p99_latency_us:
+database    cockroachdb  mongodb  mysql
+workload                               
+workload_a          NaN      NaN    NaN
+workload_b          NaN      NaN    NaN
+workload_c          NaN      NaN    NaN
+workload_d        126.0      0.0  893.0
+workload_e        151.0      0.0  766.0
+workload_f          NaN      NaN    NaN
+
+Skenario: HIGH VOLUME
+
+  insert_avg_latency_us:
+database    cockroachdb  mongodb  mysql
+workload                               
+workload_a          NaN      NaN    NaN
+workload_b          NaN      NaN    NaN
+workload_c          NaN      NaN    NaN
+workload_d         24.2      NaN   83.8
+workload_e         23.9      NaN   43.9
+workload_f          NaN      NaN    NaN
+
+  insert_p95_latency_us:
+database    cockroachdb  mongodb  mysql
+workload                               
+workload_a          NaN      NaN    NaN
+workload_b          NaN      NaN    NaN
+workload_c          NaN      NaN    NaN
+workload_d         58.0      0.0  107.0
+workload_e         65.0      0.0   86.0
+workload_f          NaN      NaN    NaN
+
+  insert_p99_latency_us:
+database    cockroachdb  mongodb  mysql
+workload                               
+workload_a          NaN      NaN    NaN
+workload_b          NaN      NaN    NaN
+workload_c          NaN      NaN    NaN
+workload_d        134.0      0.0  467.0
+workload_e        141.0      0.0  709.0
+workload_f          NaN      NaN    NaN
+
+
+[5a] SCAN LATENCY (µs) — thread=16
+----------------------------------------------------------------------
+
+Skenario: LOW VOLUME
+
+  scan_avg_latency_us:
+database    cockroachdb  mongodb   mysql
+workload                                
+workload_a          NaN      NaN     NaN
+workload_b          NaN      NaN     NaN
+workload_c          NaN      NaN     NaN
+workload_d          NaN      NaN     NaN
+workload_e       9107.4   5702.7  2550.8
+workload_f          NaN      NaN     NaN
+
+  scan_p95_latency_us:
+database    cockroachdb  mongodb   mysql
+workload                                
+workload_a          NaN      NaN     NaN
+workload_b          NaN      NaN     NaN
+workload_c          NaN      NaN     NaN
+workload_d          NaN      NaN     NaN
+workload_e      20223.0  24607.0  3045.0
+workload_f          NaN      NaN     NaN
+
+  scan_p99_latency_us:
+database    cockroachdb  mongodb    mysql
+workload                                 
+workload_a          NaN      NaN      NaN
+workload_b          NaN      NaN      NaN
+workload_c          NaN      NaN      NaN
+workload_d          NaN      NaN      NaN
+workload_e      27007.0  43327.0  63615.0
+workload_f          NaN      NaN      NaN
+
+Skenario: HIGH VOLUME
+
+  scan_avg_latency_us:
+database    cockroachdb  mongodb   mysql
+workload                                
+workload_a          NaN      NaN     NaN
+workload_b          NaN      NaN     NaN
+workload_c          NaN      NaN     NaN
+workload_d          NaN      NaN     NaN
+workload_e       9136.6   5784.0  2541.3
+workload_f          NaN      NaN     NaN
+
+  scan_p95_latency_us:
+database    cockroachdb  mongodb   mysql
+workload                                
+workload_a          NaN      NaN     NaN
+workload_b          NaN      NaN     NaN
+workload_c          NaN      NaN     NaN
+workload_d          NaN      NaN     NaN
+workload_e      20447.0  24607.0  3045.0
+workload_f          NaN      NaN     NaN
+
+  scan_p99_latency_us:
+database    cockroachdb  mongodb    mysql
+workload                                 
+workload_a          NaN      NaN      NaN
+workload_b          NaN      NaN      NaN
+workload_c          NaN      NaN      NaN
+workload_d          NaN      NaN      NaN
+workload_e      27455.0  43839.0  63519.0
+workload_f          NaN      NaN      NaN
+
+
+[5a] READ-MODIFY-WRITE LATENCY (µs) — thread=16
+----------------------------------------------------------------------
+
+Skenario: LOW VOLUME
+
+  read_modify_write_avg_latency_us:
+database    cockroachdb  mongodb   mysql
+workload                                
+workload_a          NaN      NaN     NaN
+workload_b          NaN      NaN     NaN
+workload_c          NaN      NaN     NaN
+workload_d          NaN      NaN     NaN
+workload_e          NaN      NaN     NaN
+workload_f      21888.8   3207.4  3166.4
+
+  read_modify_write_p95_latency_us:
+database    cockroachdb  mongodb   mysql
+workload                                
+workload_a          NaN      NaN     NaN
+workload_b          NaN      NaN     NaN
+workload_c          NaN      NaN     NaN
+workload_d          NaN      NaN     NaN
+workload_e          NaN      NaN     NaN
+workload_f      37055.0   4455.0  5135.0
+
+  read_modify_write_p99_latency_us:
+database    cockroachdb  mongodb    mysql
+workload                                 
+workload_a          NaN      NaN      NaN
+workload_b          NaN      NaN      NaN
+workload_c          NaN      NaN      NaN
+workload_d          NaN      NaN      NaN
+workload_e          NaN      NaN      NaN
+workload_f      49503.0  53375.0  70783.0
+
+Skenario: HIGH VOLUME
+
+  read_modify_write_avg_latency_us:
+database    cockroachdb  mongodb   mysql
+workload                                
+workload_a          NaN      NaN     NaN
+workload_b          NaN      NaN     NaN
+workload_c          NaN      NaN     NaN
+workload_d          NaN      NaN     NaN
+workload_e          NaN      NaN     NaN
+workload_f      12502.7   3085.6  2117.0
+
+  read_modify_write_p95_latency_us:
+database    cockroachdb  mongodb   mysql
+workload                                
+workload_a          NaN      NaN     NaN
+workload_b          NaN      NaN     NaN
+workload_c          NaN      NaN     NaN
+workload_d          NaN      NaN     NaN
+workload_e          NaN      NaN     NaN
+workload_f      23695.0   4135.0  2677.0
+
+  read_modify_write_p99_latency_us:
+database    cockroachdb  mongodb    mysql
+workload                                 
+workload_a          NaN      NaN      NaN
+workload_b          NaN      NaN      NaN
+workload_c          NaN      NaN      NaN
+workload_d          NaN      NaN      NaN
+workload_e          NaN      NaN      NaN
+workload_f      31263.0  52959.0  64927.0
+
+
+[RANGKUMAN] DATABASE TERBAIK PER WORKLOAD — THROUGHPUT TERTINGGI (thread=16)
+----------------------------------------------------------------------
+
+Skenario: LOW VOLUME
+  workload database  throughput_ops
+workload_a  mongodb     9374.707040
+workload_b    mysql    12451.749471
+workload_c    mysql    15703.517588
+workload_d    mysql    12753.475322
+workload_e    mysql     6325.510785
+workload_f    mysql     6905.600442
+
+Skenario: HIGH VOLUME
+  workload database  throughput_ops
+workload_a    mysql    12871.669456
+workload_b    mysql    16273.393002
+workload_c    mysql    16553.550737
+workload_d    mysql    12634.238787
+workload_e    mysql     6331.919205
+workload_f    mysql     9905.894007
+
+
+[DETAIL] SEMUA DATA THREAD=16, SEMUA WORKLOAD, SEMUA DATABASE
+----------------------------------------------------------------------
+   database   workload volume  threads  throughput_ops  runtime_ms  read_avg_latency_us  read_p95_latency_us  read_p99_latency_us  update_avg_latency_us  update_p95_latency_us  update_p99_latency_us
+cockroachdb workload_a   high       16     2303.988204     43403.0          5936.047469              13671.0              17711.0           11241.705680                18927.0                25615.0
+    mongodb workload_a   high       16     8098.477486     12348.0          1747.630841               2271.0              44095.0            2161.163934                 2395.0                48095.0
+      mysql workload_a   high       16    12871.669456      7769.0           946.670789               1169.0               5499.0            2880.200968                 9215.0                66687.0
+cockroachdb workload_b   high       16     2945.594863     33949.0          5064.623588              11631.0              16223.0           10690.114068                20751.0                30959.0
+    mongodb workload_b   high       16     9733.307378     10274.0          1651.558696               2047.0              49215.0            1101.583333                 3105.0                 3305.0
+      mysql workload_b   high       16    16273.393002      6145.0           921.158792               1069.0              27071.0            2834.185259                 7395.0                43679.0
+cockroachdb workload_c   high       16     3132.047106     31928.0          4729.272621              10783.0              15727.0                    NaN                    NaN                    NaN
+    mongodb workload_c   high       16    11009.578333      9083.0          1936.014315               1952.0              54527.0                    NaN                    NaN                    NaN
+      mysql workload_c   high       16    16553.550737      6041.0           904.368540               1033.0               8815.0                    NaN                    NaN                    NaN
+cockroachdb workload_d   high       16     3076.165867     32508.0          5084.300369              11767.0              16799.0                    NaN                    NaN                    NaN
+    mongodb workload_d   high       16     7771.215418     12868.0          1462.243279               2037.0              46527.0                    NaN                    NaN                    NaN
+      mysql workload_d   high       16    12634.238787      7915.0           870.147867               1028.0              12159.0                    NaN                    NaN                    NaN
+cockroachdb workload_e   high       16     1738.102687     57534.0                  NaN                  NaN                  NaN                    NaN                    NaN                    NaN
+    mongodb workload_e   high       16     2457.666691     40689.0                  NaN                  NaN                  NaN                    NaN                    NaN                    NaN
+      mysql workload_e   high       16     6331.919205     15793.0                  NaN                  NaN                  NaN                    NaN                    NaN                    NaN
+cockroachdb workload_f   high       16     1673.892302     59741.0          5821.097686              13471.0              17871.0           11217.921368                19183.0                26239.0
+    mongodb workload_f   high       16     6759.497093     14794.0          1874.822695               2185.0              49855.0            1150.120000                 1870.0                 6271.0
+      mysql workload_f   high       16     9905.894007     10095.0           933.777635               1115.0               6915.0            3993.190934                 9495.0                67455.0
+cockroachdb workload_a    low       16      942.063118    106150.0          9822.221362              22175.0              29727.0           22145.283558                40767.0               102143.0
+    mongodb workload_a    low       16     9374.707040     10667.0          1698.006073               2481.0              40607.0            1481.492901                 1984.0                42047.0
+      mysql workload_a    low       16     6907.031358     14478.0          1178.081867               1340.0              58335.0            2563.261066                 5751.0                70911.0
+cockroachdb workload_b    low       16     2370.623237     42183.0          6101.979581              14023.0              18751.0           11807.558405                20367.0                28287.0
+    mongodb workload_b    low       16     9610.764056     10405.0          1367.375619               1969.0              45279.0             981.315789                 1611.0                 1993.0
+      mysql workload_b    low       16    12451.749471      8031.0          1105.060039               1249.0              46719.0            2753.046054                 5587.0                67007.0
+cockroachdb workload_c    low       16     2838.328792     35232.0          5272.673630              12255.0              17471.0                    NaN                    NaN                    NaN
+    mongodb workload_c    low       16     9202.171713     10867.0          1621.826087               1419.0              43391.0                    NaN                    NaN                    NaN
+      mysql workload_c    low       16    15703.517588      6368.0           917.450170               1002.0              22799.0                    NaN                    NaN                    NaN
+cockroachdb workload_d    low       16     3004.897984     33279.0          5210.144116              12103.0              17071.0                    NaN                    NaN                    NaN
+    mongodb workload_d    low       16     9143.275121     10937.0          1453.319193               1982.0              48607.0                    NaN                    NaN                    NaN
+      mysql workload_d    low       16    12753.475322      7841.0           894.730145               1120.0              19423.0                    NaN                    NaN                    NaN
+cockroachdb workload_e    low       16     1767.908917     56564.0                  NaN                  NaN                  NaN                    NaN                    NaN                    NaN
+    mongodb workload_e    low       16     2593.966434     38551.0                  NaN                  NaN                  NaN                    NaN                    NaN                    NaN
+      mysql workload_e    low       16     6325.510785     15809.0                  NaN                  NaN                  NaN                    NaN                    NaN                    NaN
+cockroachdb workload_f    low       16     1026.799466     97390.0          7231.478940              16959.0              22383.0           14673.009106                25711.0                34591.0
+    mongodb workload_f    low       16     5818.351079     17187.0          1792.964803               2299.0              48735.0            2066.988739                 2583.0                51295.0
+      mysql workload_f    low       16     6905.600442     14481.0          1234.388270               1421.0              61759.0            1932.762630                 2735.0                68159.0
+
+
+=== SELESAI ===

@@ -1,0 +1,59 @@
+Running: /opt/java/openjdk/bin/java -cp /ycsb/jdbc-binding/conf:/ycsb/jdbc-binding/lib/commons-pool-1.5.4.jar:/ycsb/jdbc-binding/lib/openjpa-kernel-2.1.1.jar:/ycsb/jdbc-binding/lib/geronimo-jta_1.1_spec-1.1.1.jar:/ycsb/jdbc-binding/lib/commons-collections-3.2.1.jar:/ycsb/jdbc-binding/lib/openjpa-lib-2.1.1.jar:/ycsb/jdbc-binding/lib/commons-lang-2.4.jar:/ycsb/jdbc-binding/lib/openjpa-jdbc-2.1.1.jar:/ycsb/jdbc-binding/lib/jdbc-binding-0.17.0.jar:/ycsb/jdbc-binding/lib/geronimo-jms_1.1_spec-1.1.1.jar:/ycsb/jdbc-binding/lib/serp-1.13.1.jar:/ycsb/jdbc-binding/lib/postgresql-42.7.1.jar:/ycsb/jdbc-binding/lib/mysql-connector-j-8.0.33.jar:/ycsb/conf:/ycsb/lib/jackson-mapper-asl-1.9.4.jar:/ycsb/lib/HdrHistogram-2.1.4.jar:/ycsb/lib/htrace-core4-4.1.0-incubating.jar:/ycsb/lib/core-0.17.0.jar:/ycsb/lib/jackson-core-asl-1.9.4.jar site.ycsb.Client -db site.ycsb.db.JdbcDBClient -t -P /tmp/workload_current -P /config/cockroachdb.properties -threads 8 -s
+Command line: -db site.ycsb.db.JdbcDBClient -t -P /tmp/workload_current -P /config/cockroachdb.properties -threads 8 -s
+YCSB Client 0.17.0
+
+Loading workload...
+Starting test.
+Adding shard node URL: jdbc:postgresql://cockroachdb:26257/ycsb?sslmode=disable
+Adding shard node URL: jdbc:postgresql://cockroachdb:26257/ycsb?sslmode=disable
+Adding shard node URL: jdbc:postgresql://cockroachdb:26257/ycsb?sslmode=disable
+Adding shard node URL: jdbc:postgresql://cockroachdb:26257/ycsb?sslmode=disable
+Adding shard node URL: jdbc:postgresql://cockroachdb:26257/ycsb?sslmode=disable
+Adding shard node URL: jdbc:postgresql://cockroachdb:26257/ycsb?sslmode=disable
+Adding shard node URL: jdbc:postgresql://cockroachdb:26257/ycsb?sslmode=disable
+Adding shard node URL: jdbc:postgresql://cockroachdb:26257/ycsb?sslmode=disable
+2026-04-14 18:12:03:736 0 sec: 0 operations; est completion in 0 second 
+Using shards: 1, batchSize:1000, fetchSize: 10
+Using shards: 1, batchSize:1000, fetchSize: 10
+Using shards: 1, batchSize:1000, fetchSize: 10
+Using shards: 1, batchSize:1000, fetchSize: 10
+Using shards: 1, batchSize:1000, fetchSize: 10
+Using shards: 1, batchSize:1000, fetchSize: 10
+Using shards: 1, batchSize:1000, fetchSize: 10
+Using shards: 1, batchSize:1000, fetchSize: 10
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+2026-04-14 18:12:13:686 10 sec: 29623 operations; 2962.3 current ops/sec; est completion in 24 seconds [READ: Count=29625, Max=56191, Min=547, Avg=2636.9, 90=4675, 99=9695, 99.9=15775, 99.99=56063] 
+2026-04-14 18:12:23:685 20 sec: 60150 operations; 3052.7 current ops/sec; est completion in 14 seconds [READ: Count=30526, Max=22159, Min=545, Avg=2616.43, 90=4659, 99=9623, 99.9=14727, 99.99=20463] 
+2026-04-14 18:12:35:522 31 sec: 88766 operations; 2417.5 current ops/sec; est completion in 5 second [READ: Count=28616, Max=26703, Min=560, Avg=2791.65, 90=4999, 99=10959, 99.9=15591, 99.99=21471] 
+2026-04-14 18:12:39:218 35 sec: 100000 operations; 3039.5 current ops/sec; [READ: Count=11233, Max=21887, Min=551, Avg=2598.63, 90=4643, 99=10415, 99.9=15519, 99.99=20831] [CLEANUP: Count=8, Max=542, Min=128, Avg=222.62, 90=235, 99=542, 99.9=542, 99.99=542] 
+[OVERALL], RunTime(ms), 35533
+[OVERALL], Throughput(ops/sec), 2814.2853122449555
+[TOTAL_GCS_Copy], Count, 53
+[TOTAL_GC_TIME_Copy], Time(ms), 32
+[TOTAL_GC_TIME_%_Copy], Time(%), 0.09005712999183858
+[TOTAL_GCS_MarkSweepCompact], Count, 0
+[TOTAL_GC_TIME_MarkSweepCompact], Time(ms), 0
+[TOTAL_GC_TIME_%_MarkSweepCompact], Time(%), 0.0
+[TOTAL_GCs], Count, 53
+[TOTAL_GC_TIME], Time(ms), 32
+[TOTAL_GC_TIME_%], Time(%), 0.09005712999183858
+[READ], Operations, 100000
+[READ], AverageLatency(us), 2670.63831
+[READ], MinLatency(us), 545
+[READ], MaxLatency(us), 56191
+[READ], 95thPercentileLatency(us), 5515
+[READ], 99thPercentileLatency(us), 10159
+[READ], Return=OK, 100000
+[CLEANUP], Operations, 8
+[CLEANUP], AverageLatency(us), 222.625
+[CLEANUP], MinLatency(us), 128
+[CLEANUP], MaxLatency(us), 542
+[CLEANUP], 95thPercentileLatency(us), 542
+[CLEANUP], 99thPercentileLatency(us), 542

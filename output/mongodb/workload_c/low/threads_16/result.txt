@@ -1,0 +1,56 @@
+Running: /opt/java/openjdk/bin/java -cp /ycsb/mongodb-binding/conf:/ycsb/mongodb-binding/lib/snappy-java-1.1.7.1.jar:/ycsb/mongodb-binding/lib/mongo-java-driver-3.8.0.jar:/ycsb/mongodb-binding/lib/mongodb-async-driver-2.0.1.jar:/ycsb/mongodb-binding/lib/slf4j-api-1.7.25.jar:/ycsb/mongodb-binding/lib/mongodb-binding-0.17.0.jar:/ycsb/mongodb-binding/lib/logback-classic-1.1.2.jar:/ycsb/mongodb-binding/lib/logback-core-1.1.2.jar:/ycsb/conf:/ycsb/lib/jackson-mapper-asl-1.9.4.jar:/ycsb/lib/HdrHistogram-2.1.4.jar:/ycsb/lib/htrace-core4-4.1.0-incubating.jar:/ycsb/lib/core-0.17.0.jar:/ycsb/lib/jackson-core-asl-1.9.4.jar site.ycsb.Client -db site.ycsb.db.MongoDbClient -t -P /tmp/workload_current -P /config/mongodb.properties -threads 16 -s
+Command line: -db site.ycsb.db.MongoDbClient -t -P /tmp/workload_current -P /config/mongodb.properties -threads 16 -s
+YCSB Client 0.17.0
+
+Loading workload...
+Starting test.
+2026-04-14 18:56:33:517 0 sec: 0 operations; est completion in 0 second 
+mongo client connection created with mongodb://ycsb:ycsb@mongodb:27017/ycsb?authSource=ycsb&w=1
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+2026-04-14 18:56:44:360 10 sec: 100000 operations; 9202.17 current ops/sec; [READ: Count=1012, Max=470271, Min=169, Avg=1621.83, 90=1063, 99=43391, 99.9=66687, 99.99=470271] [CLEANUP: Count=16, Max=5063, Min=0, Avg=318.38, 90=3, 99=5063, 99.9=5063, 99.99=5063] [READ-FAILED: Count=98988, Max=479487, Min=125, Avg=1356.56, 90=984, 99=49887, 99.9=66239, 99.99=464895] 
+[OVERALL], RunTime(ms), 10867
+[OVERALL], Throughput(ops/sec), 9202.171712524156
+[TOTAL_GCS_Copy], Count, 489
+[TOTAL_GC_TIME_Copy], Time(ms), 245
+[TOTAL_GC_TIME_%_Copy], Time(%), 2.254532069568418
+[TOTAL_GCS_MarkSweepCompact], Count, 0
+[TOTAL_GC_TIME_MarkSweepCompact], Time(ms), 0
+[TOTAL_GC_TIME_%_MarkSweepCompact], Time(%), 0.0
+[TOTAL_GCs], Count, 489
+[TOTAL_GC_TIME], Time(ms), 245
+[TOTAL_GC_TIME_%], Time(%), 2.254532069568418
+[READ], Operations, 1012
+[READ], AverageLatency(us), 1621.8260869565217
+[READ], MinLatency(us), 169
+[READ], MaxLatency(us), 470271
+[READ], 95thPercentileLatency(us), 1419
+[READ], 99thPercentileLatency(us), 43391
+[READ], Return=OK, 1012
+[READ], Return=NOT_FOUND, 98988
+[CLEANUP], Operations, 16
+[CLEANUP], AverageLatency(us), 318.375
+[CLEANUP], MinLatency(us), 0
+[CLEANUP], MaxLatency(us), 5063
+[CLEANUP], 95thPercentileLatency(us), 6
+[CLEANUP], 99thPercentileLatency(us), 5063
+[READ-FAILED], Operations, 98988
+[READ-FAILED], AverageLatency(us), 1356.5637046914778
+[READ-FAILED], MinLatency(us), 125
+[READ-FAILED], MaxLatency(us), 479487
+[READ-FAILED], 95thPercentileLatency(us), 1454
+[READ-FAILED], 99thPercentileLatency(us), 49887

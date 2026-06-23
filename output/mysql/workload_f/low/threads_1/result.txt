@@ -1,0 +1,50 @@
+Running: /opt/java/openjdk/bin/java -cp /ycsb/jdbc-binding/conf:/ycsb/jdbc-binding/lib/commons-pool-1.5.4.jar:/ycsb/jdbc-binding/lib/openjpa-kernel-2.1.1.jar:/ycsb/jdbc-binding/lib/geronimo-jta_1.1_spec-1.1.1.jar:/ycsb/jdbc-binding/lib/commons-collections-3.2.1.jar:/ycsb/jdbc-binding/lib/openjpa-lib-2.1.1.jar:/ycsb/jdbc-binding/lib/commons-lang-2.4.jar:/ycsb/jdbc-binding/lib/openjpa-jdbc-2.1.1.jar:/ycsb/jdbc-binding/lib/jdbc-binding-0.17.0.jar:/ycsb/jdbc-binding/lib/geronimo-jms_1.1_spec-1.1.1.jar:/ycsb/jdbc-binding/lib/serp-1.13.1.jar:/ycsb/jdbc-binding/lib/postgresql-42.7.1.jar:/ycsb/jdbc-binding/lib/mysql-connector-j-8.0.33.jar:/ycsb/conf:/ycsb/lib/jackson-mapper-asl-1.9.4.jar:/ycsb/lib/HdrHistogram-2.1.4.jar:/ycsb/lib/htrace-core4-4.1.0-incubating.jar:/ycsb/lib/core-0.17.0.jar:/ycsb/lib/jackson-core-asl-1.9.4.jar site.ycsb.Client -db site.ycsb.db.JdbcDBClient -t -P /tmp/workload_current -P /config/mysql.properties -threads 1 -s
+Command line: -db site.ycsb.db.JdbcDBClient -t -P /tmp/workload_current -P /config/mysql.properties -threads 1 -s
+YCSB Client 0.17.0
+
+Loading workload...
+Starting test.
+Adding shard node URL: jdbc:mysql://mysql:3306/ycsb?useSSL=false&allowPublicKeyRetrieval=true&rewriteBatchedStatements=true
+2026-04-14 17:50:02:645 0 sec: 0 operations; est completion in 0 second 
+Using shards: 1, batchSize:1000, fetchSize: 10
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+2026-04-14 17:50:12:608 10 sec: 34227 operations; 3422.36 current ops/sec; est completion in 20 seconds [READ: Count=34229, Max=17263, Min=103, Avg=162.9, 90=211, 99=314, 99.9=648, 99.99=4099] [READ-MODIFY-WRITE: Count=17317, Max=28911, Min=269, Avg=397.51, 90=492, 99=696, 99.9=1472, 99.99=7483] [UPDATE: Count=17317, Max=7395, Min=138, Avg=231.3, 90=290, 99=400, 99.9=844, 99.99=5991] 
+2026-04-14 17:50:24:399 21 sec: 71296 operations; 3143.84 current ops/sec; est completion in 9 second [READ: Count=37068, Max=3951, Min=103, Avg=155.57, 90=201, 99=276, 99.9=591, 99.99=948] [READ-MODIFY-WRITE: Count=18529, Max=7147, Min=265, Avg=378.98, 90=467, 99=605, 99.9=884, 99.99=4947] [UPDATE: Count=18531, Max=6239, Min=136, Avg=221.77, 90=278, 99=365, 99.9=462, 99.99=4003] 
+2026-04-14 17:50:32:044 29 sec: 100000 operations; 3754.61 current ops/sec; [READ: Count=28703, Max=4031, Min=106, Avg=154.32, 90=199, 99=274, 99.9=583, 99.99=842] [READ-MODIFY-WRITE: Count=14268, Max=7315, Min=261, Avg=375.63, 90=464, 99=598, 99.9=852, 99.99=4479] [CLEANUP: Count=1, Max=6563, Min=6560, Avg=6562, 90=6563, 99=6563, 99.9=6563, 99.99=6563] [UPDATE: Count=14266, Max=6515, Min=135, Avg=219.86, 90=274, 99=365, 99.9=454, 99.99=4315] 
+[OVERALL], RunTime(ms), 29437
+[OVERALL], Throughput(ops/sec), 3397.0853008119034
+[TOTAL_GCS_Copy], Count, 264
+[TOTAL_GC_TIME_Copy], Time(ms), 101
+[TOTAL_GC_TIME_%_Copy], Time(%), 0.34310561538200224
+[TOTAL_GCS_MarkSweepCompact], Count, 0
+[TOTAL_GC_TIME_MarkSweepCompact], Time(ms), 0
+[TOTAL_GC_TIME_%_MarkSweepCompact], Time(%), 0.0
+[TOTAL_GCs], Count, 264
+[TOTAL_GC_TIME], Time(ms), 101
+[TOTAL_GC_TIME_%], Time(%), 0.34310561538200224
+[READ], Operations, 100000
+[READ], AverageLatency(us), 157.72042
+[READ], MinLatency(us), 103
+[READ], MaxLatency(us), 17263
+[READ], 95thPercentileLatency(us), 227
+[READ], 99thPercentileLatency(us), 288
+[READ], Return=OK, 100000
+[READ-MODIFY-WRITE], Operations, 50114
+[READ-MODIFY-WRITE], AverageLatency(us), 384.4272059703875
+[READ-MODIFY-WRITE], MinLatency(us), 261
+[READ-MODIFY-WRITE], MaxLatency(us), 28911
+[READ-MODIFY-WRITE], 95thPercentileLatency(us), 520
+[READ-MODIFY-WRITE], 99thPercentileLatency(us), 632
+[CLEANUP], Operations, 1
+[CLEANUP], AverageLatency(us), 6562.0
+[CLEANUP], MinLatency(us), 6560
+[CLEANUP], MaxLatency(us), 6563
+[CLEANUP], 95thPercentileLatency(us), 6563
+[CLEANUP], 99thPercentileLatency(us), 6563
+[UPDATE], Operations, 50114
+[UPDATE], AverageLatency(us), 224.51863750648522
+[UPDATE], MinLatency(us), 135
+[UPDATE], MaxLatency(us), 7395
+[UPDATE], 95thPercentileLatency(us), 310
+[UPDATE], 99thPercentileLatency(us), 378
+[UPDATE], Return=OK, 50114

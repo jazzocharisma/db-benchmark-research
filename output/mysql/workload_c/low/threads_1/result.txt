@@ -1,0 +1,36 @@
+Running: /opt/java/openjdk/bin/java -cp /ycsb/jdbc-binding/conf:/ycsb/jdbc-binding/lib/commons-pool-1.5.4.jar:/ycsb/jdbc-binding/lib/openjpa-kernel-2.1.1.jar:/ycsb/jdbc-binding/lib/geronimo-jta_1.1_spec-1.1.1.jar:/ycsb/jdbc-binding/lib/commons-collections-3.2.1.jar:/ycsb/jdbc-binding/lib/openjpa-lib-2.1.1.jar:/ycsb/jdbc-binding/lib/commons-lang-2.4.jar:/ycsb/jdbc-binding/lib/openjpa-jdbc-2.1.1.jar:/ycsb/jdbc-binding/lib/jdbc-binding-0.17.0.jar:/ycsb/jdbc-binding/lib/geronimo-jms_1.1_spec-1.1.1.jar:/ycsb/jdbc-binding/lib/serp-1.13.1.jar:/ycsb/jdbc-binding/lib/postgresql-42.7.1.jar:/ycsb/jdbc-binding/lib/mysql-connector-j-8.0.33.jar:/ycsb/conf:/ycsb/lib/jackson-mapper-asl-1.9.4.jar:/ycsb/lib/HdrHistogram-2.1.4.jar:/ycsb/lib/htrace-core4-4.1.0-incubating.jar:/ycsb/lib/core-0.17.0.jar:/ycsb/lib/jackson-core-asl-1.9.4.jar site.ycsb.Client -db site.ycsb.db.JdbcDBClient -t -P /tmp/workload_current -P /config/mysql.properties -threads 1 -s
+Command line: -db site.ycsb.db.JdbcDBClient -t -P /tmp/workload_current -P /config/mysql.properties -threads 1 -s
+YCSB Client 0.17.0
+
+Loading workload...
+Starting test.
+Adding shard node URL: jdbc:mysql://mysql:3306/ycsb?useSSL=false&allowPublicKeyRetrieval=true&rewriteBatchedStatements=true
+2026-04-14 17:47:24:409 0 sec: 0 operations; est completion in 0 second 
+Using shards: 1, batchSize:1000, fetchSize: 10
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+2026-04-14 17:47:34:381 10 sec: 61473 operations; 6147.3 current ops/sec; est completion in 7 second [READ: Count=61476, Max=15887, Min=101, Avg=155.48, 90=200, 99=305, 99.9=550, 99.99=3761] 
+2026-04-14 17:47:41:949 17 sec: 100000 operations; 5090.78 current ops/sec; [READ: Count=38524, Max=4583, Min=103, Avg=146.8, 90=185, 99=282, 99.9=523, 99.99=848] [CLEANUP: Count=1, Max=6271, Min=6268, Avg=6270, 90=6271, 99=6271, 99.9=6271, 99.99=6271] 
+[OVERALL], RunTime(ms), 17569
+[OVERALL], Throughput(ops/sec), 5691.843588138198
+[TOTAL_GCS_Copy], Count, 238
+[TOTAL_GC_TIME_Copy], Time(ms), 76
+[TOTAL_GC_TIME_%_Copy], Time(%), 0.43258011269850305
+[TOTAL_GCS_MarkSweepCompact], Count, 0
+[TOTAL_GC_TIME_MarkSweepCompact], Time(ms), 0
+[TOTAL_GC_TIME_%_MarkSweepCompact], Time(%), 0.0
+[TOTAL_GCs], Count, 238
+[TOTAL_GC_TIME], Time(ms), 76
+[TOTAL_GC_TIME_%], Time(%), 0.43258011269850305
+[READ], Operations, 100000
+[READ], AverageLatency(us), 152.13553
+[READ], MinLatency(us), 101
+[READ], MaxLatency(us), 15887
+[READ], 95thPercentileLatency(us), 223
+[READ], 99thPercentileLatency(us), 298
+[READ], Return=OK, 100000
+[CLEANUP], Operations, 1
+[CLEANUP], AverageLatency(us), 6270.0
+[CLEANUP], MinLatency(us), 6268
+[CLEANUP], MaxLatency(us), 6271
+[CLEANUP], 95thPercentileLatency(us), 6271
+[CLEANUP], 99thPercentileLatency(us), 6271

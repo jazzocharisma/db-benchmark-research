@@ -1,0 +1,42 @@
+Running: /opt/java/openjdk/bin/java -cp /ycsb/mongodb-binding/conf:/ycsb/mongodb-binding/lib/snappy-java-1.1.7.1.jar:/ycsb/mongodb-binding/lib/mongo-java-driver-3.8.0.jar:/ycsb/mongodb-binding/lib/mongodb-async-driver-2.0.1.jar:/ycsb/mongodb-binding/lib/slf4j-api-1.7.25.jar:/ycsb/mongodb-binding/lib/mongodb-binding-0.17.0.jar:/ycsb/mongodb-binding/lib/logback-classic-1.1.2.jar:/ycsb/mongodb-binding/lib/logback-core-1.1.2.jar:/ycsb/conf:/ycsb/lib/jackson-mapper-asl-1.9.4.jar:/ycsb/lib/HdrHistogram-2.1.4.jar:/ycsb/lib/htrace-core4-4.1.0-incubating.jar:/ycsb/lib/core-0.17.0.jar:/ycsb/lib/jackson-core-asl-1.9.4.jar site.ycsb.Client -db site.ycsb.db.MongoDbClient -t -P /tmp/workload_current -P /config/mongodb.properties -threads 1 -s
+Command line: -db site.ycsb.db.MongoDbClient -t -P /tmp/workload_current -P /config/mongodb.properties -threads 1 -s
+YCSB Client 0.17.0
+
+Loading workload...
+Starting test.
+2026-04-14 18:55:53:405 0 sec: 0 operations; est completion in 0 second 
+mongo client connection created with mongodb://ycsb:ycsb@mongodb:27017/ycsb?authSource=ycsb&w=1
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+2026-04-14 18:56:03:383 10 sec: 50125 operations; 5012.5 current ops/sec; est completion in 10 seconds [READ: Count=469, Max=1509, Min=165, Avg=234.52, 90=298, 99=516, 99.9=1509, 99.99=1509] [READ-FAILED: Count=49678, Max=97215, Min=131, Avg=187.93, 90=237, 99=406, 99.9=747, 99.99=4291] 
+2026-04-14 18:56:14:015 20 sec: 100000 operations; 4691.03 current ops/sec; [READ: Count=481, Max=620, Min=159, Avg=195.54, 90=249, 99=379, 99.9=620, 99.99=620] [CLEANUP: Count=1, Max=1106, Min=1106, Avg=1106, 90=1106, 99=1106, 99.9=1106, 99.99=1106] [READ-FAILED: Count=49372, Max=17023, Min=135, Avg=172.43, 90=212, 99=324, 99.9=629, 99.99=4183] 
+[OVERALL], RunTime(ms), 20632
+[OVERALL], Throughput(ops/sec), 4846.839860411012
+[TOTAL_GCS_Copy], Count, 421
+[TOTAL_GC_TIME_Copy], Time(ms), 129
+[TOTAL_GC_TIME_%_Copy], Time(%), 0.6252423419930205
+[TOTAL_GCS_MarkSweepCompact], Count, 0
+[TOTAL_GC_TIME_MarkSweepCompact], Time(ms), 0
+[TOTAL_GC_TIME_%_MarkSweepCompact], Time(%), 0.0
+[TOTAL_GCs], Count, 421
+[TOTAL_GC_TIME], Time(ms), 129
+[TOTAL_GC_TIME_%], Time(%), 0.6252423419930205
+[READ], Operations, 950
+[READ], AverageLatency(us), 214.7863157894737
+[READ], MinLatency(us), 159
+[READ], MaxLatency(us), 1509
+[READ], 95thPercentileLatency(us), 319
+[READ], 99thPercentileLatency(us), 480
+[READ], Return=OK, 950
+[READ], Return=NOT_FOUND, 99050
+[CLEANUP], Operations, 1
+[CLEANUP], AverageLatency(us), 1106.0
+[CLEANUP], MinLatency(us), 1106
+[CLEANUP], MaxLatency(us), 1106
+[CLEANUP], 95thPercentileLatency(us), 1106
+[CLEANUP], 99thPercentileLatency(us), 1106
+[READ-FAILED], Operations, 99050
+[READ-FAILED], AverageLatency(us), 180.20473498233216
+[READ-FAILED], MinLatency(us), 131
+[READ-FAILED], MaxLatency(us), 97215
+[READ-FAILED], 95thPercentileLatency(us), 259
+[READ-FAILED], 99thPercentileLatency(us), 364

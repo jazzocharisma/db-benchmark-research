@@ -1,0 +1,20 @@
+FROM eclipse-temurin:11-jre
+
+WORKDIR /ycsb
+
+RUN apt-get update && apt-get install -y wget curl python3 && \
+    ln -s /usr/bin/python3 /usr/bin/python
+
+# Download YCSB 0.17.0 binary langsung (tidak perlu build dari source)
+RUN wget -q https://github.com/brianfrankcooper/YCSB/releases/download/0.17.0/ycsb-0.17.0.tar.gz && \
+    tar -xzf ycsb-0.17.0.tar.gz --strip-components=1 && \
+    rm ycsb-0.17.0.tar.gz
+
+# Download JDBC drivers
+RUN wget -q https://repo1.maven.org/maven2/com/mysql/mysql-connector-j/8.0.33/mysql-connector-j-8.0.33.jar \
+         -O jdbc-binding/lib/mysql-connector-j-8.0.33.jar && \
+    wget -q https://jdbc.postgresql.org/download/postgresql-42.7.1.jar \
+         -O jdbc-binding/lib/postgresql-42.7.1.jar
+
+VOLUME ["/workloads", "/output", "/scripts"]
+ENTRYPOINT ["tail", "-f", "/dev/null"]

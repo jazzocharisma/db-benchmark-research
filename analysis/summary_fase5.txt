@@ -1,0 +1,302 @@
+======================================================================
+FASE 5 — ANALISIS & PEMBAHASAN
+Penelitian: Perbandingan MySQL, CockroachDB, MongoDB dengan YCSB
+======================================================================
+
+======================================================================
+5A. ANALISIS PER WORKLOAD (thread=4, representatif)
+======================================================================
+
+── Workload A (50% Read / 50% Update) — Session Store ──
+
+  [LOW VOLUME — 100K records]
+  mongodb         throughput=   8,411.1 ops/sec  read_avg=   511.6µs  p95=   673.0µs  p99=  1022.0µs
+  mysql           throughput=   7,082.7 ops/sec  read_avg=   334.7µs  p95=   272.0µs  p99=   560.0µs
+  cockroachdb     throughput=   1,066.8 ops/sec  read_avg=  1861.4µs  p95=  3811.0µs  p99=  5915.0µs
+
+  Ranking: mongodb > mysql > cockroachdb
+  mongodb unggul 1.2x dibanding mysql
+
+  [HIGH VOLUME — 1M records]
+  mysql           throughput=  10,687.2 ops/sec  read_avg=   411.9µs  p95=   302.0µs  p99=   668.0µs
+  mongodb         throughput=   9,713.5 ops/sec  read_avg=   450.5µs  p95=   620.0µs  p99=  1111.0µs
+  cockroachdb     throughput=   2,468.3 ops/sec  read_avg=  1334.3µs  p95=  2491.0µs  p99=  3705.0µs
+
+  Ranking: mysql > mongodb > cockroachdb
+  mysql unggul 1.1x dibanding mongodb
+
+── Workload B (95% Read / 5% Update) — Photo Tagging ──
+
+  [LOW VOLUME — 100K records]
+  mysql           throughput=  10,183.3 ops/sec  read_avg=   295.7µs  p95=   259.0µs  p99=   575.0µs
+  mongodb         throughput=   9,895.1 ops/sec  read_avg=   393.1µs  p95=   508.0µs  p99=  1224.0µs
+  cockroachdb     throughput=   1,786.1 ops/sec  read_avg=  1866.6µs  p95=  3411.0µs  p99=  4831.0µs
+
+  Ranking: mysql > mongodb > cockroachdb
+  mysql unggul 1.0x dibanding mongodb
+
+  [HIGH VOLUME — 1M records]
+  mysql           throughput=  13,943.1 ops/sec  read_avg=   276.9µs  p95=   273.0µs  p99=   535.0µs
+  mongodb         throughput=   8,532.4 ops/sec  read_avg=   438.3µs  p95=   587.0µs  p99=  1022.0µs
+  cockroachdb     throughput=   3,029.9 ops/sec  read_avg=  1229.7µs  p95=  2057.0µs  p99=  4331.0µs
+
+  Ranking: mysql > mongodb > cockroachdb
+  mysql unggul 1.6x dibanding mongodb
+
+── Workload C (100% Read) — User Profile Cache ──
+
+  [LOW VOLUME — 100K records]
+  mysql           throughput=  13,546.5 ops/sec  read_avg=   280.1µs  p95=   254.0µs  p99=   532.0µs
+  mongodb         throughput=  10,319.9 ops/sec  read_avg=   335.3µs  p95=   418.0µs  p99=   691.0µs
+  cockroachdb     throughput=   2,719.0 ops/sec  read_avg=  1306.0µs  p95=  2169.0µs  p99=  4523.0µs
+
+  Ranking: mysql > mongodb > cockroachdb
+  mysql unggul 1.3x dibanding mongodb
+
+  [HIGH VOLUME — 1M records]
+  mysql           throughput=  15,108.0 ops/sec  read_avg=   253.7µs  p95=   272.0µs  p99=   526.0µs
+  mongodb         throughput=   9,898.1 ops/sec  read_avg=   367.2µs  p95=   480.0µs  p99=   813.0µs
+  cockroachdb     throughput=   3,181.8 ops/sec  read_avg=  1205.9µs  p95=  1991.0µs  p99=  4327.0µs
+
+  Ranking: mysql > mongodb > cockroachdb
+  mysql unggul 1.5x dibanding mongodb
+
+── Workload D (95% Read / 5% Insert) — User Status ──
+
+  [LOW VOLUME — 100K records]
+  mysql           throughput=  14,054.8 ops/sec  read_avg=   276.0µs  p95=   253.0µs  p99=   611.0µs
+  mongodb         throughput=   7,985.9 ops/sec  read_avg=   367.1µs  p95=   402.0µs  p99=   888.0µs
+  cockroachdb     throughput=   3,072.4 ops/sec  read_avg=  1278.7µs  p95=  2111.0µs  p99=  4339.0µs
+
+  Ranking: mysql > mongodb > cockroachdb
+  mysql unggul 1.8x dibanding mongodb
+
+  [HIGH VOLUME — 1M records]
+  mysql           throughput=  14,626.3 ops/sec  read_avg=   260.6µs  p95=   259.0µs  p99=   494.0µs
+  mongodb         throughput=   9,569.4 ops/sec  read_avg=   367.0µs  p95=   387.0µs  p99=   868.0µs
+  cockroachdb     throughput=   3,133.2 ops/sec  read_avg=  1245.0µs  p95=  2071.0µs  p99=  4163.0µs
+
+  Ranking: mysql > mongodb > cockroachdb
+  mysql unggul 1.5x dibanding mongodb
+
+── Workload E (95% Scan / 5% Insert) — Threaded Conversation ──
+
+  [LOW VOLUME — 100K records]
+  mysql           throughput=   6,156.5 ops/sec  read_avg=     nanµs  p95=     nanµs  p99=     nanµs
+  mongodb         throughput=   4,072.3 ops/sec  read_avg=     nanµs  p95=     nanµs  p99=     nanµs
+  cockroachdb     throughput=   1,544.9 ops/sec  read_avg=     nanµs  p95=     nanµs  p99=     nanµs
+
+  Ranking: mysql > mongodb > cockroachdb
+  mysql unggul 1.5x dibanding mongodb
+
+  [HIGH VOLUME — 1M records]
+  mysql           throughput=   5,598.2 ops/sec  read_avg=     nanµs  p95=     nanµs  p99=     nanµs
+  mongodb         throughput=   4,251.3 ops/sec  read_avg=     nanµs  p95=     nanµs  p99=     nanµs
+  cockroachdb     throughput=   1,713.7 ops/sec  read_avg=     nanµs  p95=     nanµs  p99=     nanµs
+
+  Ranking: mysql > mongodb > cockroachdb
+  mysql unggul 1.3x dibanding mongodb
+
+── Workload F (50% Read / 50% RMW) — Read-Modify-Write ──
+
+  [LOW VOLUME — 100K records]
+  mongodb         throughput=   6,106.5 ops/sec  read_avg=   472.9µs  p95=   524.0µs  p99=  1144.0µs
+  mysql           throughput=   5,639.2 ops/sec  read_avg=   370.3µs  p95=   270.0µs  p99=   597.0µs
+  cockroachdb     throughput=     813.0 ops/sec  read_avg=  2135.3µs  p95=  4327.0µs  p99=  5859.0µs
+
+  Ranking: mongodb > mysql > cockroachdb
+  mongodb unggul 1.1x dibanding mysql
+
+  [HIGH VOLUME — 1M records]
+  mysql           throughput=   9,988.0 ops/sec  read_avg=   286.5µs  p95=   263.0µs  p99=   553.0µs
+  mongodb         throughput=   6,930.0 ops/sec  read_avg=   387.8µs  p95=   562.0µs  p99=   994.0µs
+  cockroachdb     throughput=   1,726.3 ops/sec  read_avg=  1298.2µs  p95=  2393.0µs  p99=  3831.0µs
+
+  Ranking: mysql > mongodb > cockroachdb
+  mysql unggul 1.4x dibanding mongodb
+
+
+======================================================================
+5B. ANALISIS PENGARUH JUMLAH THREAD TERHADAP THROUGHPUT
+======================================================================
+
+── WORKLOAD_A (High Volume) ──
+  Database               T=1        T=4        T=8       T=16  Skala(1→16)
+  mysql                5,632     10,687     10,911     12,872  2.29x
+  cockroachdb            938      2,468      2,445      2,304  2.46x
+  mongodb              4,053      9,713      9,665      8,098  2.00x
+
+── WORKLOAD_B (High Volume) ──
+  Database               T=1        T=4        T=8       T=16  Skala(1→16)
+  mysql                5,710     13,943     16,488     16,273  2.85x
+  cockroachdb          1,358      3,030      3,018      2,946  2.17x
+  mongodb              4,943      8,532      9,999      9,733  1.97x
+
+── WORKLOAD_C (High Volume) ──
+  Database               T=1        T=4        T=8       T=16  Skala(1→16)
+  mysql                5,796     15,108     17,550     16,554  2.86x
+  cockroachdb          1,453      3,182      3,205      3,132  2.16x
+  mongodb              4,804      9,898      9,133     11,010  2.29x
+
+── WORKLOAD_D (High Volume) ──
+  Database               T=1        T=4        T=8       T=16  Skala(1→16)
+  mysql                5,833     14,626     16,337     12,634  2.17x
+  cockroachdb          1,426      3,133      3,123      3,076  2.16x
+  mongodb              4,641      9,569      9,294      7,771  1.67x
+
+── WORKLOAD_E (High Volume) ──
+  Database               T=1        T=4        T=8       T=16  Skala(1→16)
+  mysql                3,489      5,598      5,881      6,332  1.81x
+  cockroachdb            839      1,714      1,705      1,738  2.07x
+  mongodb              1,724      4,251      3,191      2,458  1.43x
+
+── WORKLOAD_F (High Volume) ──
+  Database               T=1        T=4        T=8       T=16  Skala(1→16)
+  mysql                3,895      9,988      8,610      9,906  2.54x
+  cockroachdb            774      1,726      1,684      1,674  2.16x
+  mongodb              2,898      6,930      5,923      6,759  2.33x
+
+
+======================================================================
+5C. ANALISIS LOW vs HIGH VOLUME (thread=4)
+======================================================================
+
+  Database        Workload       Low(ops/s)  High(ops/s)  Degradasi
+  mysql           workload_a        7,082.7     10,687.2 ↑    50.9%
+  cockroachdb     workload_a        1,066.8      2,468.3 ↑   131.4%
+  mongodb         workload_a        8,411.1      9,713.5 ↑    15.5%
+  mysql           workload_b       10,183.3     13,943.1 ↑    36.9%
+  cockroachdb     workload_b        1,786.1      3,029.9 ↑    69.6%
+  mongodb         workload_b        9,895.1      8,532.4 ↓    13.8%
+  mysql           workload_c       13,546.5     15,108.0 ↑    11.5%
+  cockroachdb     workload_c        2,719.0      3,181.8 ↑    17.0%
+  mongodb         workload_c       10,319.9      9,898.1 ↓     4.1%
+  mysql           workload_d       14,054.8     14,626.3 ↑     4.1%
+  cockroachdb     workload_d        3,072.4      3,133.2 ↑     2.0%
+  mongodb         workload_d        7,985.9      9,569.4 ↑    19.8%
+  mysql           workload_e        6,156.5      5,598.2 ↓     9.1%
+  cockroachdb     workload_e        1,544.9      1,713.7 ↑    10.9%
+  mongodb         workload_e        4,072.3      4,251.3 ↑     4.4%
+  mysql           workload_f        5,639.2      9,988.0 ↑    77.1%
+  cockroachdb     workload_f          813.0      1,726.3 ↑   112.3%
+  mongodb         workload_f        6,106.5      6,930.0 ↑    13.5%
+
+
+======================================================================
+5D. PERBANDINGAN DENGAN REF-1 (Pandey 2020: MySQL vs MongoDB)
+======================================================================
+
+REF-1 melaporkan bahwa pada workload read-heavy (B, C, D):
+- MySQL menunjukkan throughput lebih tinggi pada volume rendah
+- MongoDB lebih kompetitif pada volume tinggi
+
+HASIL PENELITIAN INI (thread=4):
+  WORKLOAD_B low : MySQL=10,183.3  MongoDB= 9,895.1  → MySQL unggul 1.03x
+  WORKLOAD_B high: MySQL=13,943.1  MongoDB= 8,532.4  → MySQL unggul 1.63x
+  WORKLOAD_C low : MySQL=13,546.5  MongoDB=10,319.9  → MySQL unggul 1.31x
+  WORKLOAD_C high: MySQL=15,108.0  MongoDB= 9,898.1  → MySQL unggul 1.53x
+  WORKLOAD_D low : MySQL=14,054.8  MongoDB= 7,985.9  → MySQL unggul 1.76x
+  WORKLOAD_D high: MySQL=14,626.3  MongoDB= 9,569.4  → MySQL unggul 1.53x
+
+INTERPRETASI vs REF-1:
+- Konsisten dengan REF-1: MySQL unggul pada workload read-heavy
+  di lingkungan resource-constrained
+- Perbedaan: pada high volume, MySQL masih unggul di penelitian ini
+  (berbeda dari REF-1 yang melaporkan MongoDB lebih kompetitif di
+  high volume) — kemungkinan karena perbedaan infrastruktur:
+  Docker dengan innodb_buffer_pool=2GB vs OpenStack VM tanpa batasan
+- Kesimpulan: tren umum konsisten, magnitude berbeda karena
+  perbedaan infrastruktur (Docker vs OpenStack VM)
+
+
+======================================================================
+5E. PERBANDINGAN DENGAN REF-2 (ScyllaDB 2024: CockroachDB benchmark)
+======================================================================
+
+REF-2 melaporkan CockroachDB pada AWS EC2 i3.4xlarge (122GB RAM):
+- Workload A: ~12,000 ops/sec
+- Workload B: ~18,000 ops/sec
+- Workload C: ~20,000 ops/sec
+
+HASIL PENELITIAN INI — CockroachDB di Docker (3GB RAM, thread=4):
+  WORKLOAD_A high:  2,468.3 ops/sec vs REF-2   12,000 ops/sec = 20.6% dari performa REF-2
+  WORKLOAD_B high:  3,029.9 ops/sec vs REF-2   18,000 ops/sec = 16.8% dari performa REF-2
+  WORKLOAD_C high:  3,181.8 ops/sec vs REF-2   20,000 ops/sec = 15.9% dari performa REF-2
+
+INTERPRETASI vs REF-2:
+- CockroachDB di Docker 3GB mencapai ~15-20% dari performa
+  enterprise hardware REF-2 — wajar mengingat perbedaan resource
+  40x lipat (3GB vs 122GB RAM)
+- Pola workload konsisten: Workload C > B > A untuk throughput,
+  sama dengan tren di REF-2
+- Ini mengkonfirmasi bahwa CockroachDB memiliki karakteristik
+  performa yang konsisten lintas environment, hanya magnitude
+  yang berbeda sesuai resource yang tersedia
+
+
+======================================================================
+5F. IMPLIKASI PRAKTIS: KAPAN PAKAI MYSQL, COCKROACHDB, MONGODB?
+======================================================================
+
+  MYSQL
+  Avg throughput (semua workload) :   10,551.1 ops/sec
+  Avg throughput (read-heavy)     :   13,577.0 ops/sec
+  Avg throughput (write-heavy)    :    7,525.3 ops/sec
+
+  COCKROACHDB
+  Avg throughput (semua workload) :    2,188.0 ops/sec
+  Avg throughput (read-heavy)     :    2,820.4 ops/sec
+  Avg throughput (write-heavy)    :    1,555.5 ops/sec
+
+  MONGODB
+  Avg throughput (semua workload) :    7,973.8 ops/sec
+  Avg throughput (read-heavy)     :    9,366.8 ops/sec
+  Avg throughput (write-heavy)    :    6,580.8 ops/sec
+
+REKOMENDASI PENGGUNAAN:
+
+MySQL 8.0:
+  ✓ Terbaik untuk workload read-heavy (B, C, D)
+  ✓ Throughput tertinggi di hampir semua skenario
+  ✓ Latency READ paling rendah dan konsisten
+  ✓ Cocok untuk: aplikasi web, CMS, e-commerce, OLTP tradisional
+  ✗ Kurang cocok untuk: distributed deployment, horizontal scaling
+
+CockroachDB 23.2:
+  ✓ Satu-satunya NewSQL dengan PostgreSQL-compatible interface
+  ✓ Dirancang untuk distributed & fault-tolerant deployment
+  ✓ Pola throughput konsisten lintas workload
+  ✗ Throughput terendah di lingkungan single-node resource-constrained
+  ✗ Latency UPDATE tertinggi di semua workload
+  ✓ Cocok untuk: sistem yang butuh HA, geo-distributed, ACID compliance
+  ✗ Kurang cocok untuk: single-node, resource-constrained environment
+
+MongoDB 7.0:
+  ✓ Performa kompetitif dengan MySQL di workload mixed
+  ✓ Latency READ sangat rendah dan konsisten
+  ✓ Fleksibilitas schema (schemaless)
+  ✓ Cocok untuk: aplikasi dengan data tidak terstruktur,
+    real-time analytics, content management
+  ✗ Kurang cocok untuk: transaksi kompleks multi-document ACID
+
+
+======================================================================
+STATISTIK RINGKASAN KESELURUHAN
+======================================================================
+
+Throughput Tertinggi per Database (semua kombinasi):
+  mysql          :   17,550.0 ops/sec (workload_c, high, threads=8)
+  cockroachdb    :    3,205.4 ops/sec (workload_c, high, threads=8)
+  mongodb        :   11,009.6 ops/sec (workload_c, high, threads=16)
+
+Throughput Rata-rata per Database (thread=4, high volume):
+  mysql          :   11,658.5 ops/sec
+  cockroachdb    :    2,542.2 ops/sec
+  mongodb        :    8,149.1 ops/sec
+
+P99 Latency READ Rata-rata (thread=4, high volume):
+  mysql          :      555.2 µs
+  cockroachdb    :    4,071.4 µs
+  mongodb        :      961.6 µs
+
+✅ Summary tersimpan di: analysis/summary_fase5.txt

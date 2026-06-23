@@ -1,0 +1,116 @@
+version: "3.9"
+
+networks:
+  bench-net:
+    driver: bridge
+
+volumes:
+  mysql-data:
+  cockroach-data:
+  mongo-data:
+
+services:
+
+  mysql:
+    image: mysql:8.0
+    container_name: bench-mysql
+    restart: unless-stopped
+    networks:
+      - bench-net
+    ports:
+      - "3306:3306"
+    environment:
+      MYSQL_ROOT_PASSWORD: rootpassword
+      MYSQL_DATABASE: ycsb
+      MYSQL_USER: ycsb
+      MYSQL_PASSWORD: ycsb
+    volumes:
+      - mysql-data:/var/lib/mysql
+      - ./config/mysql.cnf:/etc/mysql/conf.d/benchmark.cnf:ro
+    deploy:
+      resources:
+        limits:
+          memory: 3G
+          cpus: "2.0"
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-u", "root", "-prootpassword"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  cockroachdb:
+    image: cockroachdb/cockroach:v23.2.0
+    container_name: bench-cockroach
+    restart: unless-stopped
+    networks:
+      - bench-net
+    ports:
+      - "26257:26257"
+      - "8080:8080"
+    command: start-single-node --insecure --advertise-addr=cockroachdb
+    volumes:
+      - cockroach-data:/cockroach/cockroach-data
+    deploy:
+      resources:
+        limits:
+          memory: 3G
+          cpus: "2.0"
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8080/health?ready=1"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+
+  mongodb:
+    image: mongo:7.0
+    container_name: bench-mongo
+    restart: unless-stopped
+    networks:
+      - bench-net
+    ports:
+      - "27017:27017"
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: root
+      MONGO_INITDB_ROOT_PASSWORD: rootpassword
+      MONGO_INITDB_DATABASE: ycsb
+    volumes:
+      - mongo-data:/data/db
+      - ./config/mongod.conf:/etc/mongod.conf:ro
+    command: mongod --config /etc/mongod.conf
+    deploy:
+      resources:
+        limits:
+          memory: 3G
+          cpus: "2.0"
+    healthcheck:
+      test: ["CMD", "mongosh", "--quiet", "--eval", "db.adminCommand('ping').ok"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  ycsb:
+    build:
+      context: .
+      dockerfile: Dockerfile.ycsb
+    container_name: bench-ycsb
+    networks:
+      - bench-net
+    volumes:
+      - ./scripts:/scripts
+      - ./workloads:/workloads
+      - ./output:/output
+      - ./config:/config
+    working_dir: /ycsb
+    entrypoint: ["tail", "-f", "/dev/null"]
+    deploy:
+      resources:
+        limits:
+          memory: 1G
+          cpus: "2.0"
+    depends_on:
+      mysql:
+        condition: service_healthy
+      cockroachdb:
+        condition: service_healthy
+      mongodb:
+        condition: service_healthy

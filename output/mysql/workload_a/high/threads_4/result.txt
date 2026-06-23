@@ -1,0 +1,65 @@
+Running: /opt/java/openjdk/bin/java -cp /ycsb/jdbc-binding/conf:/ycsb/jdbc-binding/lib/commons-pool-1.5.4.jar:/ycsb/jdbc-binding/lib/openjpa-kernel-2.1.1.jar:/ycsb/jdbc-binding/lib/geronimo-jta_1.1_spec-1.1.1.jar:/ycsb/jdbc-binding/lib/commons-collections-3.2.1.jar:/ycsb/jdbc-binding/lib/openjpa-lib-2.1.1.jar:/ycsb/jdbc-binding/lib/commons-lang-2.4.jar:/ycsb/jdbc-binding/lib/openjpa-jdbc-2.1.1.jar:/ycsb/jdbc-binding/lib/jdbc-binding-0.17.0.jar:/ycsb/jdbc-binding/lib/geronimo-jms_1.1_spec-1.1.1.jar:/ycsb/jdbc-binding/lib/serp-1.13.1.jar:/ycsb/jdbc-binding/lib/postgresql-42.7.1.jar:/ycsb/jdbc-binding/lib/mysql-connector-j-8.0.33.jar:/ycsb/conf:/ycsb/lib/jackson-mapper-asl-1.9.4.jar:/ycsb/lib/HdrHistogram-2.1.4.jar:/ycsb/lib/htrace-core4-4.1.0-incubating.jar:/ycsb/lib/core-0.17.0.jar:/ycsb/lib/jackson-core-asl-1.9.4.jar site.ycsb.Client -db site.ycsb.db.JdbcDBClient -t -P /tmp/workload_current -P /config/mysql.properties -threads 4 -s
+Command line: -db site.ycsb.db.JdbcDBClient -t -P /tmp/workload_current -P /config/mysql.properties -threads 4 -s
+YCSB Client 0.17.0
+
+Loading workload...
+Starting test.
+Adding shard node URL: jdbc:mysql://mysql:3306/ycsb?useSSL=false&allowPublicKeyRetrieval=true&rewriteBatchedStatements=true
+Adding shard node URL: jdbc:mysql://mysql:3306/ycsb?useSSL=false&allowPublicKeyRetrieval=true&rewriteBatchedStatements=true
+Adding shard node URL: jdbc:mysql://mysql:3306/ycsb?useSSL=false&allowPublicKeyRetrieval=true&rewriteBatchedStatements=true
+Adding shard node URL: jdbc:mysql://mysql:3306/ycsb?useSSL=false&allowPublicKeyRetrieval=true&rewriteBatchedStatements=true
+2026-04-14 17:51:39:409 0 sec: 0 operations; est completion in 0 second 
+Using shards: 1, batchSize:1000, fetchSize: 10
+Using shards: 1, batchSize:1000, fetchSize: 10
+Using shards: 1, batchSize:1000, fetchSize: 10
+Using shards: 1, batchSize:1000, fetchSize: 10
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+2026-04-14 17:51:48:730 9 sec: 100000 operations; 10687.19 current ops/sec; [UPDATE-FAILED: Count=44895, Max=59039, Min=91, Avg=304.05, 90=226, 99=396, 99.9=47967, 99.99=55263] [READ: Count=4972, Max=58719, Min=112, Avg=411.89, 90=259, 99=668, 99.9=49087, 99.99=58719] [CLEANUP: Count=4, Max=10079, Min=218, Avg=2710.75, 90=10079, 99=10079, 99.9=10079, 99.99=10079] [READ-FAILED: Count=44882, Max=58911, Min=93, Avg=346.74, 90=230, 99=574, 99.9=49279, 99.99=55167] [UPDATE: Count=5251, Max=108735, Min=110, Avg=779.14, 90=336, 99=10415, 99.9=49983, 99.99=90239] 
+[OVERALL], RunTime(ms), 9357
+[OVERALL], Throughput(ops/sec), 10687.186063909372
+[TOTAL_GCS_Copy], Count, 152
+[TOTAL_GC_TIME_Copy], Time(ms), 76
+[TOTAL_GC_TIME_%_Copy], Time(%), 0.8122261408571123
+[TOTAL_GCS_MarkSweepCompact], Count, 0
+[TOTAL_GC_TIME_MarkSweepCompact], Time(ms), 0
+[TOTAL_GC_TIME_%_MarkSweepCompact], Time(%), 0.0
+[TOTAL_GCs], Count, 152
+[TOTAL_GC_TIME], Time(ms), 76
+[TOTAL_GC_TIME_%], Time(%), 0.8122261408571123
+[UPDATE-FAILED], Operations, 44895
+[UPDATE-FAILED], AverageLatency(us), 304.0450161487916
+[UPDATE-FAILED], MinLatency(us), 91
+[UPDATE-FAILED], MaxLatency(us), 59039
+[UPDATE-FAILED], 95thPercentileLatency(us), 254
+[UPDATE-FAILED], 99thPercentileLatency(us), 396
+[READ], Operations, 4972
+[READ], AverageLatency(us), 411.8919951729686
+[READ], MinLatency(us), 112
+[READ], MaxLatency(us), 58719
+[READ], 95thPercentileLatency(us), 302
+[READ], 99thPercentileLatency(us), 668
+[READ], Return=OK, 4972
+[READ], Return=NOT_FOUND, 44882
+[CLEANUP], Operations, 4
+[CLEANUP], AverageLatency(us), 2710.75
+[CLEANUP], MinLatency(us), 218
+[CLEANUP], MaxLatency(us), 10079
+[CLEANUP], 95thPercentileLatency(us), 10079
+[CLEANUP], 99thPercentileLatency(us), 10079
+[READ-FAILED], Operations, 44882
+[READ-FAILED], AverageLatency(us), 346.7418341428635
+[READ-FAILED], MinLatency(us), 93
+[READ-FAILED], MaxLatency(us), 58911
+[READ-FAILED], 95thPercentileLatency(us), 264
+[READ-FAILED], 99thPercentileLatency(us), 574
+[UPDATE], Operations, 5251
+[UPDATE], AverageLatency(us), 779.1443534564845
+[UPDATE], MinLatency(us), 110
+[UPDATE], MaxLatency(us), 108735
+[UPDATE], 95thPercentileLatency(us), 585
+[UPDATE], 99thPercentileLatency(us), 10415
+[UPDATE], Return=OK, 5251
+[UPDATE], Return=UNEXPECTED_STATE, 44895

@@ -1,0 +1,77 @@
+Running: /opt/java/openjdk/bin/java -cp /ycsb/jdbc-binding/conf:/ycsb/jdbc-binding/lib/commons-pool-1.5.4.jar:/ycsb/jdbc-binding/lib/openjpa-kernel-2.1.1.jar:/ycsb/jdbc-binding/lib/geronimo-jta_1.1_spec-1.1.1.jar:/ycsb/jdbc-binding/lib/commons-collections-3.2.1.jar:/ycsb/jdbc-binding/lib/openjpa-lib-2.1.1.jar:/ycsb/jdbc-binding/lib/commons-lang-2.4.jar:/ycsb/jdbc-binding/lib/openjpa-jdbc-2.1.1.jar:/ycsb/jdbc-binding/lib/jdbc-binding-0.17.0.jar:/ycsb/jdbc-binding/lib/geronimo-jms_1.1_spec-1.1.1.jar:/ycsb/jdbc-binding/lib/serp-1.13.1.jar:/ycsb/jdbc-binding/lib/postgresql-42.7.1.jar:/ycsb/jdbc-binding/lib/mysql-connector-j-8.0.33.jar:/ycsb/conf:/ycsb/lib/jackson-mapper-asl-1.9.4.jar:/ycsb/lib/HdrHistogram-2.1.4.jar:/ycsb/lib/htrace-core4-4.1.0-incubating.jar:/ycsb/lib/core-0.17.0.jar:/ycsb/lib/jackson-core-asl-1.9.4.jar site.ycsb.Client -db site.ycsb.db.JdbcDBClient -t -P /tmp/workload_current -P /config/mysql.properties -threads 8 -s
+Command line: -db site.ycsb.db.JdbcDBClient -t -P /tmp/workload_current -P /config/mysql.properties -threads 8 -s
+YCSB Client 0.17.0
+
+Loading workload...
+Starting test.
+Adding shard node URL: jdbc:mysql://mysql:3306/ycsb?useSSL=false&allowPublicKeyRetrieval=true&rewriteBatchedStatements=true
+Adding shard node URL: jdbc:mysql://mysql:3306/ycsb?useSSL=false&allowPublicKeyRetrieval=true&rewriteBatchedStatements=true
+Adding shard node URL: jdbc:mysql://mysql:3306/ycsb?useSSL=false&allowPublicKeyRetrieval=true&rewriteBatchedStatements=true
+Adding shard node URL: jdbc:mysql://mysql:3306/ycsb?useSSL=false&allowPublicKeyRetrieval=true&rewriteBatchedStatements=true
+Adding shard node URL: jdbc:mysql://mysql:3306/ycsb?useSSL=false&allowPublicKeyRetrieval=true&rewriteBatchedStatements=true
+Adding shard node URL: jdbc:mysql://mysql:3306/ycsb?useSSL=false&allowPublicKeyRetrieval=true&rewriteBatchedStatements=true
+Adding shard node URL: jdbc:mysql://mysql:3306/ycsb?useSSL=false&allowPublicKeyRetrieval=true&rewriteBatchedStatements=true
+Adding shard node URL: jdbc:mysql://mysql:3306/ycsb?useSSL=false&allowPublicKeyRetrieval=true&rewriteBatchedStatements=true
+2026-04-14 17:52:31:505 0 sec: 0 operations; est completion in 0 second 
+Using shards: 1, batchSize:1000, fetchSize: 10
+Using shards: 1, batchSize:1000, fetchSize: 10
+Using shards: 1, batchSize:1000, fetchSize: 10
+Using shards: 1, batchSize:1000, fetchSize: 10
+Using shards: 1, batchSize:1000, fetchSize: 10
+Using shards: 1, batchSize:1000, fetchSize: 10
+Using shards: 1, batchSize:1000, fetchSize: 10
+Using shards: 1, batchSize:1000, fetchSize: 10
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+2026-04-14 17:52:37:539 6 sec: 100000 operations; 16488.05 current ops/sec; [READ: Count=9797, Max=65919, Min=110, Avg=489.64, 90=305, 99=1058, 99.9=60895, 99.99=65727] [UPDATE-FAILED: Count=4483, Max=64607, Min=106, Avg=559.01, 90=318, 99=1441, 99.9=61183, 99.99=64607] [CLEANUP: Count=8, Max=11247, Min=209, Avg=1664.12, 90=475, 99=11247, 99.9=11247, 99.99=11247] [READ-FAILED: Count=85213, Max=71295, Min=95, Avg=419.9, 90=279, 99=1060, 99.9=59231, 99.99=65439] [UPDATE: Count=507, Max=63775, Min=143, Avg=2135.45, 90=2585, 99=58527, 99.9=61951, 99.99=63775] 
+[OVERALL], RunTime(ms), 6065
+[OVERALL], Throughput(ops/sec), 16488.046166529268
+[TOTAL_GCS_Copy], Count, 237
+[TOTAL_GC_TIME_Copy], Time(ms), 120
+[TOTAL_GC_TIME_%_Copy], Time(%), 1.9785655399835118
+[TOTAL_GCS_MarkSweepCompact], Count, 0
+[TOTAL_GC_TIME_MarkSweepCompact], Time(ms), 0
+[TOTAL_GC_TIME_%_MarkSweepCompact], Time(%), 0.0
+[TOTAL_GCs], Count, 237
+[TOTAL_GC_TIME], Time(ms), 120
+[TOTAL_GC_TIME_%], Time(%), 1.9785655399835118
+[READ], Operations, 9797
+[READ], AverageLatency(us), 489.639991834235
+[READ], MinLatency(us), 110
+[READ], MaxLatency(us), 65919
+[READ], 95thPercentileLatency(us), 444
+[READ], 99thPercentileLatency(us), 1058
+[READ], Return=OK, 9797
+[READ], Return=NOT_FOUND, 85213
+[UPDATE-FAILED], Operations, 4483
+[UPDATE-FAILED], AverageLatency(us), 559.0082534017399
+[UPDATE-FAILED], MinLatency(us), 106
+[UPDATE-FAILED], MaxLatency(us), 64607
+[UPDATE-FAILED], 95thPercentileLatency(us), 456
+[UPDATE-FAILED], 99thPercentileLatency(us), 1441
+[CLEANUP], Operations, 8
+[CLEANUP], AverageLatency(us), 1664.125
+[CLEANUP], MinLatency(us), 209
+[CLEANUP], MaxLatency(us), 11247
+[CLEANUP], 95thPercentileLatency(us), 11247
+[CLEANUP], 99thPercentileLatency(us), 11247
+[READ-FAILED], Operations, 85213
+[READ-FAILED], AverageLatency(us), 419.9035475807682
+[READ-FAILED], MinLatency(us), 95
+[READ-FAILED], MaxLatency(us), 71295
+[READ-FAILED], 95thPercentileLatency(us), 420
+[READ-FAILED], 99thPercentileLatency(us), 1060
+[UPDATE], Operations, 507
+[UPDATE], AverageLatency(us), 2135.449704142012
+[UPDATE], MinLatency(us), 143
+[UPDATE], MaxLatency(us), 63775
+[UPDATE], 95thPercentileLatency(us), 5367
+[UPDATE], 99thPercentileLatency(us), 58527
+[UPDATE], Return=OK, 507
+[UPDATE], Return=UNEXPECTED_STATE, 4483

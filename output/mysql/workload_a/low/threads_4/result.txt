@@ -1,0 +1,52 @@
+Running: /opt/java/openjdk/bin/java -cp /ycsb/jdbc-binding/conf:/ycsb/jdbc-binding/lib/commons-pool-1.5.4.jar:/ycsb/jdbc-binding/lib/openjpa-kernel-2.1.1.jar:/ycsb/jdbc-binding/lib/geronimo-jta_1.1_spec-1.1.1.jar:/ycsb/jdbc-binding/lib/commons-collections-3.2.1.jar:/ycsb/jdbc-binding/lib/openjpa-lib-2.1.1.jar:/ycsb/jdbc-binding/lib/commons-lang-2.4.jar:/ycsb/jdbc-binding/lib/openjpa-jdbc-2.1.1.jar:/ycsb/jdbc-binding/lib/jdbc-binding-0.17.0.jar:/ycsb/jdbc-binding/lib/geronimo-jms_1.1_spec-1.1.1.jar:/ycsb/jdbc-binding/lib/serp-1.13.1.jar:/ycsb/jdbc-binding/lib/postgresql-42.7.1.jar:/ycsb/jdbc-binding/lib/mysql-connector-j-8.0.33.jar:/ycsb/conf:/ycsb/lib/jackson-mapper-asl-1.9.4.jar:/ycsb/lib/HdrHistogram-2.1.4.jar:/ycsb/lib/htrace-core4-4.1.0-incubating.jar:/ycsb/lib/core-0.17.0.jar:/ycsb/lib/jackson-core-asl-1.9.4.jar site.ycsb.Client -db site.ycsb.db.JdbcDBClient -t -P /tmp/workload_current -P /config/mysql.properties -threads 4 -s
+Command line: -db site.ycsb.db.JdbcDBClient -t -P /tmp/workload_current -P /config/mysql.properties -threads 4 -s
+YCSB Client 0.17.0
+
+Loading workload...
+Starting test.
+Adding shard node URL: jdbc:mysql://mysql:3306/ycsb?useSSL=false&allowPublicKeyRetrieval=true&rewriteBatchedStatements=true
+Adding shard node URL: jdbc:mysql://mysql:3306/ycsb?useSSL=false&allowPublicKeyRetrieval=true&rewriteBatchedStatements=true
+Adding shard node URL: jdbc:mysql://mysql:3306/ycsb?useSSL=false&allowPublicKeyRetrieval=true&rewriteBatchedStatements=true
+Adding shard node URL: jdbc:mysql://mysql:3306/ycsb?useSSL=false&allowPublicKeyRetrieval=true&rewriteBatchedStatements=true
+2026-04-14 17:45:55:394 0 sec: 0 operations; est completion in 0 second 
+Using shards: 1, batchSize:1000, fetchSize: 10
+Using shards: 1, batchSize:1000, fetchSize: 10
+Using shards: 1, batchSize:1000, fetchSize: 10
+Using shards: 1, batchSize:1000, fetchSize: 10
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+2026-04-14 17:46:07:177 11 sec: 83910 operations; 7101.39 current ops/sec; est completion in 3 second [READ: Count=42008, Max=55711, Min=104, Avg=330.39, 90=239, 99=560, 99.9=50559, 99.99=54783] [UPDATE: Count=41910, Max=150911, Min=108, Avg=584.9, 90=305, 99=5735, 99.9=56191, 99.99=114239] 
+2026-04-14 17:46:09:479 14 sec: 100000 operations; 6986.54 current ops/sec; [READ: Count=8092, Max=59839, Min=120, Avg=357.33, 90=239, 99=521, 99.9=49023, 99.99=53983] [CLEANUP: Count=4, Max=10951, Min=226, Avg=2932, 90=10951, 99=10951, 99.9=10951, 99.99=10951] [UPDATE: Count=7990, Max=125631, Min=130, Avg=654.74, 90=253, 99=7683, 99.9=77823, 99.99=114687] 
+[OVERALL], RunTime(ms), 14119
+[OVERALL], Throughput(ops/sec), 7082.654578936185
+[TOTAL_GCS_Copy], Count, 156
+[TOTAL_GC_TIME_Copy], Time(ms), 80
+[TOTAL_GC_TIME_%_Copy], Time(%), 0.5666123663148949
+[TOTAL_GCS_MarkSweepCompact], Count, 0
+[TOTAL_GC_TIME_MarkSweepCompact], Time(ms), 0
+[TOTAL_GC_TIME_%_MarkSweepCompact], Time(%), 0.0
+[TOTAL_GCs], Count, 156
+[TOTAL_GC_TIME], Time(ms), 80
+[TOTAL_GC_TIME_%], Time(%), 0.5666123663148949
+[READ], Operations, 50100
+[READ], AverageLatency(us), 334.7382035928144
+[READ], MinLatency(us), 104
+[READ], MaxLatency(us), 59839
+[READ], 95thPercentileLatency(us), 272
+[READ], 99thPercentileLatency(us), 560
+[READ], Return=OK, 50100
+[CLEANUP], Operations, 4
+[CLEANUP], AverageLatency(us), 2932.0
+[CLEANUP], MinLatency(us), 226
+[CLEANUP], MaxLatency(us), 10951
+[CLEANUP], 95thPercentileLatency(us), 10951
+[CLEANUP], 99thPercentileLatency(us), 10951
+[UPDATE], Operations, 49900
+[UPDATE], AverageLatency(us), 596.0874148296593
+[UPDATE], MinLatency(us), 108
+[UPDATE], MaxLatency(us), 150911
+[UPDATE], 95thPercentileLatency(us), 356
+[UPDATE], 99thPercentileLatency(us), 5943
+[UPDATE], Return=OK, 49900

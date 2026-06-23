@@ -1,0 +1,21 @@
+# Python virtual environment
+analysis_env/
+
+# Node modules
+node_modules/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Docker swap files
+*.vhdx
+
+# Jupyter
+.ipynb_checkpoints/

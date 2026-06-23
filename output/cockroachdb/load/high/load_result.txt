@@ -1,0 +1,87 @@
+Running: /opt/java/openjdk/bin/java -cp /ycsb/jdbc-binding/conf:/ycsb/jdbc-binding/lib/commons-pool-1.5.4.jar:/ycsb/jdbc-binding/lib/openjpa-kernel-2.1.1.jar:/ycsb/jdbc-binding/lib/geronimo-jta_1.1_spec-1.1.1.jar:/ycsb/jdbc-binding/lib/commons-collections-3.2.1.jar:/ycsb/jdbc-binding/lib/openjpa-lib-2.1.1.jar:/ycsb/jdbc-binding/lib/commons-lang-2.4.jar:/ycsb/jdbc-binding/lib/openjpa-jdbc-2.1.1.jar:/ycsb/jdbc-binding/lib/jdbc-binding-0.17.0.jar:/ycsb/jdbc-binding/lib/geronimo-jms_1.1_spec-1.1.1.jar:/ycsb/jdbc-binding/lib/serp-1.13.1.jar:/ycsb/jdbc-binding/lib/postgresql-42.7.1.jar:/ycsb/jdbc-binding/lib/mysql-connector-j-8.0.33.jar:/ycsb/conf:/ycsb/lib/jackson-mapper-asl-1.9.4.jar:/ycsb/lib/HdrHistogram-2.1.4.jar:/ycsb/lib/htrace-core4-4.1.0-incubating.jar:/ycsb/lib/core-0.17.0.jar:/ycsb/lib/jackson-core-asl-1.9.4.jar site.ycsb.Client -db site.ycsb.db.JdbcDBClient -load -P /tmp/workload_load -P /config/cockroachdb.properties -threads 8 -s
+Command line: -db site.ycsb.db.JdbcDBClient -load -P /tmp/workload_load -P /config/cockroachdb.properties -threads 8 -s
+YCSB Client 0.17.0
+
+Loading workload...
+Starting test.
+Adding shard node URL: jdbc:postgresql://cockroachdb:26257/ycsb?sslmode=disable
+Adding shard node URL: jdbc:postgresql://cockroachdb:26257/ycsb?sslmode=disable
+Adding shard node URL: jdbc:postgresql://cockroachdb:26257/ycsb?sslmode=disable
+Adding shard node URL: jdbc:postgresql://cockroachdb:26257/ycsb?sslmode=disable
+Adding shard node URL: jdbc:postgresql://cockroachdb:26257/ycsb?sslmode=disable
+Adding shard node URL: jdbc:postgresql://cockroachdb:26257/ycsb?sslmode=disable
+Adding shard node URL: jdbc:postgresql://cockroachdb:26257/ycsb?sslmode=disable
+Adding shard node URL: jdbc:postgresql://cockroachdb:26257/ycsb?sslmode=disable
+2026-04-14 18:31:36:444 0 sec: 0 operations; est completion in 0 second 
+Using shards: 1, batchSize:1000, fetchSize: 10
+Using shards: 1, batchSize:1000, fetchSize: 10
+Using shards: 1, batchSize:1000, fetchSize: 10
+Using shards: 1, batchSize:1000, fetchSize: 10
+Using shards: 1, batchSize:1000, fetchSize: 10
+Using shards: 1, batchSize:1000, fetchSize: 10
+Using shards: 1, batchSize:1000, fetchSize: 10
+Using shards: 1, batchSize:1000, fetchSize: 10
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+Error in processing insert to table: usertablejava.sql.BatchUpdateException: Batch entry 0 INSERT INTO usertable (YCSB_KEY,field1,field0,field7,field6,field9,field8,field3,field2,field5,field4) VALUES('user7697331399106995587',':$(1 z&Ma&(j1Qg;2&>''t#.`0*28*,(#(<T/?6v3Z% (.$Gc<A!) h; 2=Mo1?r7Oy6<x>9 =B!$ |2<(5;4*#4 "f<:h#_{.D7$','3,b/S+.4|6X7%K''=-&0Zs&<<#)r;;.%6: 6>=C!4:l+&x:Xk9Y;80(?+|''@#4/l7- 6]15]k1M7="b>M#-5b=#(8&&7Ug.E''."2$','>Hu+C)?9n.,f+>n?R{)N?9Q#*@38H!:^59M)''_)5Iw-Vw''Pw+3(16~:"~: &$Z?,D)".f#=:;M}2"4=T5%H90/*8P/4Km''724[3',')$d/X!"[?-[/)5`>,.''0$8Y39])=<&3Ca+_g,%$=''p=-x;V+>,:132*[a6F;-Vy*G1=Mk#?n>6*9F{4I;%My=!29/,1Mm:%.)\?','>G%%5.4!(= 69+8$-2"1r:$$(S?<J*3&,&l8Z=4Sw>9(8Z{(K=9*`3#r2)*-:,1@}0R=<*"$W)8Ey9/h''W3(405#&8I%4^-3<t#','8/(0; ;D3 C56:>9Qu+Q3M32&x?M157f31*,Z# ;x9,p.&t+Xw*;|79$$003Q3(!`+X''(T;<4`2&x 328M} >45<$''0n+Us/O)(','<Y*Pi)R#4.z+&(9^g(&4(\?;=x?9 $I3=*z-B;4.h8,`''O#.Gs..r <$,;23?$$&v/?h6Ym2P%9Fa5"r?Jm>560Em2U}"Hy 8>-','%Zu*^71#0$F}3S}/+b3Z5$-p.G;Xw9C=4; <I/ +2=)`+.h$2 4Ns%?r>Bg3:40Ly-Dc.5b26`>R''(Y3$C7#W))  -?j2.0(P!0','!"f"@q06f+6"7 n*@%#$r#T/:N10443E{*''f%''z3A-5+v+-47>j/G-1D%)Y''$Ti&R=#>60"r9Ai#A{(!d?""6S/(7v>X?18 ??p''',' ;8$6`0Yy2-t4K!4:.#Tq7F#&X'')@!:,n>0<=A}""p$Ru3.j5W//635689&:;$<#()Dc2U? 0*$#v%Gk3(67^?$"r<:|7?l&N)9') was aborted: ERROR: duplicate key value violates unique constraint "usertable_pkey"
+  Detail: Key (ycsb_key)=('user7697331399106995587') already exists.  Call getNextException to see other errors in the batch.
+Error in processing insert to table: usertablejava.sql.BatchUpdateException: Batch entry 0 INSERT INTO usertable (YCSB_KEY,field1,field0,field7,field6,field9,field8,field3,field2,field5,field4) VALUES('user3232700585171816769',' ,h7H+<X3<%4+G-4/*+Ga"6~"Dg?=*6]g>L1 [g>\c8M1,@/5<~;V{''*6<* 7!<8F?6N;%Y/5I=)*6>C1%P/1I= Fe''1r&Am,4.%','%Mu/0v(!v",2!Fg2Xi<86<>v''^c;400V'',G)+"*!0&1 l"G7.Jq?X-):|>12/,&$N-?C}+Lo+P98Kk,;v.Fy&Xk:Jw?$>%''"/Y?','$U%4]y0$6(\k )40Ua>Z;$0l.D5-%,2/f75(0Qy2[m>''|;Jw-$~.,l/_14Ww0E#(+p)Kw3 0(Qe?R1#_}:K= [2\{&<&5^q7^#$','+@e;#|99v+Qi.)j?Wc2;`:D3%Q==#,;No+&d#T-$;*2Bw:?"5*v"Wi;^y>''f,:(9)0-Wg#>r"\-$B?$;4,&445p6Cc,\?6j1@o&','>?~2U%*^w;#:%K/0]o#W;5!~;Ok?0|0"$!(~)76%8h/^c"(l''B%%P9(''*9S/+''l/H=1A9 Me''*|2!0=X+,/v93l>Rc<^+9Pa#_i"','0>:0;6$M''9^+3)r;Ku=''89?h(2.5:z*Kc.Yw46<02$/5z:9b2W+<Na=:b.L{&<`''X%6?n*R1*X)(''2<T7)$87Z7%<b&1~?Lo &.8','8N}+6$=Iw##d89n::`,;v#":0Ue+Z/+Um+?24A58=z,\s&Y5+#8<G!5,r>Fs::j>4t:Y--V- _1 D-*%v;Ns48&!66-<.4Z3%''z2','=S''05`**$$Ak79>)Eu%Po"?2+X!4Li5+z;"x$;l;8~7+ 4((/T11>>+7j2Xg<Ba.Tc"3z3Q!)<p.Kg+&4$Ka/T-96"*Tc.O70\%1','3B5%\+$J))\o'' 8%0,.Hg/",9R-!845D==.0#,:5-f$K{&/.'']=-Kg(Hy7Pw)X- Py(-h+T9''%d"+80:r#8p8V/-9x4Xa7Rc3-x2','4Jc;J{.=v7.r-S7)Q96P%<T-"1j''+h>@)$Y7:R7(;,=C%-3.7Yi:8>4100''v$.,-]{&/((/h776!Zc4?,-_7''J1,Dw1Ke''Mu Ku/') was aborted: ERROR: duplicate key value violates unique constraint "usertable_pkey"
+  Detail: Key (ycsb_key)=('user3232700585171816769') already exists.  Call getNextException to see other errors in the batch.
+Error in processing insert to table: usertablejava.sql.BatchUpdateException: Batch entry 0 INSERT INTO usertable (YCSB_KEY,field1,field0,field7,field6,field9,field8,field3,field2,field5,field4) VALUES('user4052466453699787802','<X38&p3?8 Y/11(<G#./.$A=:Rs3R? (d*$034 -0"+, 8X#;V''1).+K+)I/2P;-=6>R}*%~*''p#\5;Wu/-4/Wq3&x&8t''E/:3"1','3Q!-T'';8(4=v&Yk"<d;V--1d,Vy;*l5?6<Ke?^a''@+21b/:<-2n2Iw66l?D)?Lm260%_k#"f''^!-,>"F-4",(K;$B)&5n''&2''T=!','$U)5W/><"-A9#B?0V;03>%%f%<r?(p39>(Lw1(r?/:/O=<I{,#p/58/<p*L7''N}#8<"]%80612t6=d8:(8K5"7`.[?8?2-0`0Z}>','"W%53h%Uu>3x%Nk&.b6Tw?Fq ]s&)*)C7=''n+Kq#6f8]+(!j6''. :8-\;<Is:Pk:Ay.$2 )t0Si7%l/Xk"7f,4&=\}4H''!=z6Fq+','<5p6!~''_e>Y+:)< ]9<:8<J{4Ye/''"#A=)=f8V?1W/,<x#;.3(6(,&?Y};!z8261-6:58)O)1),9,n)+04%2*?v7Mw.Ou7F!:_c?','4<r;B5 &x&3f( "0%:$^y6:,:R!)@{,$x''K).''~/B1X==\!4&b.Oi6(~22p3@''9''0"D7,92842,L''%)n33f#>r:[k*Dk+Vu!.t.',':S5 @s?)6 ''<!::1@;=: );~#,h*\;)Lq>)r>U}.:l9^w6)b![/-=.>P!-Ek/6n>9j1E}:Xq&(6(Ws"J=8#x''Q# <$4M3,;~%^/(','6Z;4v>^e:Cg+]a.C=4^s75$>W''9.(//v.Ue9/h;;8(^#=!p"7,1_? '',,Fi,Ss+Iy?_-!Ti$U=4Gm5[))Te"_;<Uk2Pe2Re$C/,','3O{#V!07|2Uw2I#![m%M+=!p"V#%\w44j2J) Ji&T- Di;/z+-l"Iu%Io''=4"P;$Uw)^/<Di-=*1]e=N1-@/7;l#A{-7v+=l4.b;','3#( $(5Iw7*z;!z"O}#Sc2Fs,@1(<r(X#%H98:v"2x3D''@178,!K72V}>?>9165,z#<x6Wi.0x:(&-Zw?!&>Y%=Y#?1l?K%!Fq*') was aborted: ERROR: duplicate key value violates unique constraint "usertable_pkey"
+  Detail: Key (ycsb_key)=('user4052466453699787802') already exists.  Call getNextException to see other errors in the batch.
+Error in processing insert to table: usertablejava.sql.BatchUpdateException: Batch entry 0 INSERT INTO usertable (YCSB_KEY,field1,field0,field7,field6,field9,field8,field3,field2,field5,field4) VALUES('user1820151046732198393','+8x"Xm*6*$Ty==,!Rs7*t")|&)6="v =64%d!By7"0?*d''_%";*!Fm3+ %$>(4`3Oy&>$0;,>Cw.W;8S{;6h''/68L96#|#Fc)[?0','''+p3..!)p76f>X{.9*96`28f+D9%Jm1#$-Hg)$")K{! ,%@}!@1$J9?!*!\%#^/Te?1"<-|6C%-=b,^#!_1+\#9>n3!881"3?|7',';J9)9l.(n3/4+^=$3<&F%4Gu.8l;S1$;:1F=4Mg3E-/A7(\w8Y"Z/&?"0G3:"p/4>,%v?%x84&%A7.)28#"(I}74r7Ha''Wc?Ty&','*-.,B71!>15| $8!Wm3(~.6(0Ks''[7:82)?t*/()=>.C/8Zm :,$\70U+=M=:_u#Ai$%z"Aq-#t6/|4I+1D%/Iy23z< p2+2*1 ,','&Ku*]s(Z10Rc0B1%<v8K78Ce%2v#0<:Cw#O=4^7-Zc1]k?/"._q+F!(N}7X3%Y''4]{4)~;:<5&x''"4+\k:Eq/8()(4<">$Wg7 <!',')/",0j!W75I7"L!=Ha"%><K33J; A/''Zc6''d)Ye#P=2G-0F1 %4=K!7@-$C1(Gg6Ue0=$-Jc:@m" ">!  >~2Qc&_q!(d*@/?\;1','!Z?!8*?12=M-''O%07n5&41(t*!* ""7B%(M{?0~''Z#>(b3T1%Sa''78$Fc?2$2Kw&< >F+$7v4Y75.:5z2<0?%t7.p;[o>I+$.4%','74`&"j?^q6%h7]o6@+<3(!7<?T%13(.#.!946$r>:"-: 5[?#741Ho%24<Aq<Sc"-l/7.)3`*#*=?$1[+9*,<Qi/+",Us.Z-=(p;','.''$4^m?@3$X/&,,):>:;>5%$-@)102#Mk/W1.\#\/1B!8)v8Yg2 >0Y%$Yu8W+!5|<>&)C;/"~>E%?Km??4>)n&Va50:,549K/=','<(<,(l><  . *[95''8#&69_!(H7,Q=>]i;[15-d/$093r3$t .v:*`<Y}*-l"''& >>!4x&F-;7t67t:''"9Am<T-%,<*J5!W3:Q3-') was aborted: ERROR: duplicate key value violates unique constraint "usertable_pkey"
+  Detail: Key (ycsb_key)=('user1820151046732198393') already exists.  Call getNextException to see other errors in the batch.
+Error inserting, not retrying any more. number of attempts: 1Insertion Retry Limit: 0
+Error in processing insert to table: usertablejava.sql.BatchUpdateException: Batch entry 0 INSERT INTO usertable (YCSB_KEY,field1,field0,field7,field6,field9,field8,field3,field2,field5,field4) VALUES('user8517097267634966620','/_+!X58X?-Mo1*< _i1E{+_+9Di&(p-2< O902`&Na,58%@g5Rw7L% 3x"Pk-*`.\w"5<<+r-V+=G#?.v7I/-H?$3h1 n''0n6;r>',',2r#*64!2%+p=,b#4*:; 1La#!&))*/D)1/f+Kk3L?''Hk.=2!8 0?r8E3$%j''Ps:;x#-~2V;''; $$h3N9 Po$<"(Vq6+*4)h''K''5','![91"|=Nm;Ki8- ,!t?Jg''Hk-^*4"7Ls71<&**04~:6v77*:^10J;5(v6(";D5 .~$Nc:9h=Y/1Q}+]q3\5/T}?I1''&2$=b,;,-',',?~>$".Tm"M''4+41#v:-v/4l-S9%[#!?0-)"5(,(Ma:>`''I7>B#=+l7H=050"L-)C{7Tc.[i)]?8S!+Zg6R{0U3-Rc9" );t5=$8','2Ku"^g75v.@3.Aw/!p":05]m?F+!H7++*1P3 :x2?`'').(J3Gw.N?:P7<^g4$(8?&0T-9Pu,=d&$t>4(1Jw<A}2#n)Uw6@-/+"$','"7x+.t<<"(#`?J?=9t-Q;%)n''5p;;b1S%,,2"**!Ye>Go6Eg+G7(36=Gs#F1%3`7F31>6(6n::l>7:7/*)3h&[3)Aa:%>54h"B}#','!Vg.9.5?*0 v&Iu''6>$\''4C=-Oq3Tc0S!4]''380 /:#*8,!<:V+%>&9Ua?-z%64 .|#Kk"U=$_c;+v086$7f-[50F+$]99?4 Wi:','!E51382\=)H!!^#%''02\y'' $/Jy/$ )0 5H+6J-0Ci''",<)29]!)Mi:%&-N719&)Ig3 "9@s*"n7P}1_/8!f+Dc>$r:$`?8b.Xe.','6\e2>0!H51-*%><<0"8R9<Cg;@50Wi":t&Ks7+r&Y=!Y%%!>9Ve#[{# $%!h4Y! ;l:E5)\m2''.  **$20O1)Gi.Dg>%0=)&)Rq;','?Ws;8(==r.T%?7()62($8 3*>E{3/b3S? #0=N5,H56H+0O}&2<9O11R5%]o!.t#Rq<T;=8$3Ku7%~"=0(L-9Mq.#l4<>5&p$U''0') was aborted: ERROR: duplicate key value violates unique constraint "usertable_pkey"
+  Detail: Key (ycsb_key)=('user8517097267634966620') already exists.  Call getNextException to see other errors in the batch.
+Error inserting, not retrying any more. number of attempts: 1Insertion Retry Limit: 0
+Error inserting, not retrying any more. number of attempts: 1Insertion Retry Limit: 0
+Error inserting, not retrying any more. number of attempts: 1Insertion Retry Limit: 0
+Error in processing insert to table: usertablejava.sql.BatchUpdateException: Batch entry 0 INSERT INTO usertable (YCSB_KEY,field1,field0,field7,field6,field9,field8,field3,field2,field5,field4) VALUES('user6284781860667377211','(A5$P+5F-$&b&Ga/",;(6=!*>.z31,,K?,%89[m7J!%*`?4h2^;8T3:M%4#:+(~'') 02b2[}2=d?8h!*28]9=D!11<&<249*:8d;','2_7=4f:?r/<>0Ma>+f;0n30 )<r?)>%4d&"$88(<J% D{3Do8Ys>7~+#j.S=!P=4@u3Zm"Ms''+l6]%>2j7245Q!4@e-D1="h6>0-',',Ay"> >E3=E/%>f''''4+Do37z4No"%:?@a&M99(*-[/:/v;,v!Yy6)64(n2#b48n704)K!)4f6Vq3$6--v68`6?x>Vk6K=(N)0F}>','2!p''!.-$r6 (--j7M;5R!-Dy8=:5Ym)Oe:5,$ t3T;/]a''7f1&<8K%<82)C''-P!-U74 n.3`;\-<H?8Ti6-p$0:$'':"8|6E1# "8','>Y2Q/=#&-2z7>&4<< @#13v(F15/&;* %3"&>l7N=.\21l3$x+U1*K-5T?0H!4@3Y?44h"^c''(p,#z*\o92216(7C'' ;2</8=','>+t>]e%9<<A3.=48]w908 )<99$8;|#+ (Q'' =x.065N7,Ta8W%9Cq6Fm38p3Zo;<,0:`2Kk "n"4t9C)<1("R-4Vg.8&$/.0[!)','"''(1]u=Ym3J%:D%$)(>%l>.$3&60G/)@!00x''Ys+(j;6 =@g6Z)$P}9Sm&(d3Y?!)4&=v''.,"% 10r?)40@88n:,4&X%)[1.F{"','&Yc:"h3E/0Mg=O=%8"3Z/87$+6(8\o)E)1Ay;4v"20* 48H;)By&>z55t2Gi:Xg2=|318(9464b30*83v?&~&#,<3v:Ns"7>1J''%',')6 -"6326%>p>"n&Mu*428Nq,Oy&1"5:n.D-452(%r$?x75:,@--0<%V9!4b+3,-9n/Jm+M#:@/=)(%5`7!.7\''9&& 6,%"p=Dw>','+Sc2#&>0:!.z&I'')Mk#Yc+G;8+*$]g&5(,#v#Z%9Dk%2"0) ;;d* |1_q''Ko"=.44d2O1<P9>&,1L1?Xc''0"-<r.M''0)*)U{9.r''') was aborted: ERROR: duplicate key value violates unique constraint "usertable_pkey"
+  Detail: Key (ycsb_key)=('user6284781860667377211') already exists.  Call getNextException to see other errors in the batch.
+Error inserting, not retrying any more. number of attempts: 1Insertion Retry Limit: 0
+Error in processing insert to table: usertablejava.sql.BatchUpdateException: Batch entry 0 INSERT INTO usertable (YCSB_KEY,field1,field0,field7,field6,field9,field8,field3,field2,field5,field4) VALUES('user1000385178204227360','>3z#&b(<`?*j''+x:2.''''n.N9(Om>E)'')<4.|(Za;Q9?$f&Xs6[;=*81Pu+D%?8 8''&,Yy2Ls$>x6Wa6K/0:t7I9(T!;@?!Ya3<|>','2Vk#4h;[m71p.R-97j7[m7\)3^)5R532v3\m3Bq70,<0(0Fy*[}:+z#1&4Kk*:p2Co24b#Jy%I75+d&L%!L+''[k::h>Uw''&.:S30','$G1!Zu6(81>l=8t?_''/B!!4t3Uo6$4&> %8|?=,=Ia!Iq"Tc4885(":8|2X7?9*,Q34[;-)h?2~2>|*Ti7C+9/b''G+>60- t;Ew.','9!&<(z?X}322?[o./b>N-!B%.4f>:p?:x6"b-,n>$6#W7)7z%2d*G%-[y+*b6%j:+r!V-(Pq=9~3_37R!(Ee5I/<X503"5F#(@?4','+1h?L56D#8Di%$r'']),=t&X/3/*0By0,b",,9#04:d''Jw*)8<@''4.v>@o:+"''K}?,d5\o:%p25r3Xm0..,):/7b#B).5$<?x0]g"','2^o;]y(Eg+5&9M#9& 78l+H+6Q"+.0]e7Mm:Jq;R=2Es;)j850=G}?@{:H#,K''080''Dg/^/09.5#* 1x/622Ss''K).Bm3/x66" ','9Ek/@o:G;([#$8x?''0,.61B3 0~/*><(&$"(018 4<('' !U)7/8,):0[k&)2#Ou?''`=1d3]''=Lq"Q7$#p*X? ''>!6p4161Mw-9,!',',7"-C75]c/Ka(S;8(j=/d/[e1, (H3<Eo.."?%09\g(^;5\{&(>%R/6Qs29.;?><1:2.z/*z+Tu:[a;8,=**(@14@9>K!(_a$#h/','=]g+*j:G-=.*<[90E{5Ha''R#>6<(8>-Ck7+,7X3!9d6@c>#z).(<&6:(88''|8Bc.1.;72,1"5!t'': ''R/$;$)14 Tm?''6)<n==4=','$6*$$h2Z11E?;\?<).9,|.Au1T{.5l#H?$Rk,;r7@-,8p>;r3E3<+z0L+ Vi''Bo&;|5V*Qw-Ns2C;*6n*J=?M%,0*:Q}>=:9''|''') was aborted: ERROR: duplicate key value violates unique constraint "usertable_pkey"
+  Detail: Key (ycsb_key)=('user1000385178204227360') already exists.  Call getNextException to see other errors in the batch.
+Error inserting, not retrying any more. number of attempts: 1Insertion Retry Limit: 0
+Error inserting, not retrying any more. number of attempts: 1Insertion Retry Limit: 0
+Error in processing insert to table: usertablejava.sql.BatchUpdateException: Batch entry 0 INSERT INTO usertable (YCSB_KEY,field1,field0,field7,field6,field9,field8,field3,field2,field5,field4) VALUES('user5465015992139406178','8X%<2 (5>-[7<+f.!0+)t/Z;8Z75U)#3h#=h 4($Z''80$5Wi2)< L7(_=!6.3Ro;Lq(Co/A=V?!Js2?`"Jg4:p+];:U;!%"16"9','4,`+^/9 ,8.,&Zk/N''&C''<Cg''&~3B4Hs6Rw3?,4:0;D+<''$-<`?O3,Ae6&>5A{;*n84,%+2/?6 ;0970,R?210-/*5*l''N+;Ua3','!($1\= M34\/%Cc2>$!S!-Ue Hy.Lo(&"4Ly*Eq?Gu>T/!"`3$p''@m03f''^a& l3A{4]#9O-<P5048.R7$=v1&4 2r>60-6`/Qa2','"6$-O7"Po&"l9@54Rs:@};Gq- v''6v65$,H/!!8$Cm:R=4&.'',>4Ou3-64Jc>8l&D%''4l*#.<,45&h8W%,Zg:#~/Tk*Vs6-p:Ba/','3?t2J==X11?f>#$,0,,3$!J9#)<<?l=V?9A92?t2B15:r#:f)6")!|7<~>(" Hi*N}5Y#,Tq0*d/>6$08=J;?Fq&24?*~2;n$So+','2(>$A{#3l7-f7*00Uo#44<N?#,b6Nc-Uu?)8&Q-0K5:Kw3*z''Qu3M!7@+!)~62r73n/X!! $;''$,-f"96=6**I;1Xu&8z+U5"''6%','3O55(t:+.!G-%Ik;: !4d6*( ^g*Qu$2>=Xw!Jk??(0S?,3<>%($&x4Kg*Qm9Ve?[)&Wu?%d/ ~;&h!T/)(% n*Y5"2z+*,?!v7','2&~"Wi%=`"Aa5%t?Fg:/~/5f2Pi"-:.7$<&>+Kw>Qi5^=9.t6F/)Yy8E)8"j/Z-<= %D#4Q#1\c23~#_m/E;-70=&j&Hm*>v== 4','><65!|&Ri/G! Dq*=*+So6I3+@3<_92[;%$("Cq&U72(~"$:=^}3O?,D/1..1Ce''T{6&f*Ge Lg6/`+@%0&f*.|37$&As7:`8Ss*',';*z2L?;B''=3j)A=($n,;n#Q%?K9!F#3/8 H}$]k?[=:2f3.f?W19''l#''"=9l=P9<W1&8:<$z*,"5Re/Gy7=(6Ke#H})]"P#&Q5(') was aborted: ERROR: duplicate key value violates unique constraint "usertable_pkey"
+  Detail: Key (ycsb_key)=('user5465015992139406178') already exists.  Call getNextException to see other errors in the batch.
+Error inserting, not retrying any more. number of attempts: 1Insertion Retry Limit: 0
+2026-04-14 18:31:36:933 0 sec: 7992 operations; 15193.92 current ops/sec; est completion in 1 minute [CLEANUP: Count=8, Max=531, Min=89, Avg=222.12, 90=423, 99=531, 99.9=531, 99.99=531] [INSERT: Count=7992, Max=70143, Min=3, Avg=192.09, 90=62, 99=2237, 99.9=55647, 99.99=70079] [INSERT-FAILED: Count=8, Max=79615, Min=71744, Avg=75688, 90=79167, 99=79615, 99.9=79615, 99.99=79615] 
+[OVERALL], RunTime(ms), 526
+[OVERALL], Throughput(ops/sec), 15193.916349809886
+[TOTAL_GCS_Copy], Count, 22
+[TOTAL_GC_TIME_Copy], Time(ms), 57
+[TOTAL_GC_TIME_%_Copy], Time(%), 10.836501901140684
+[TOTAL_GCS_MarkSweepCompact], Count, 1
+[TOTAL_GC_TIME_MarkSweepCompact], Time(ms), 10
+[TOTAL_GC_TIME_%_MarkSweepCompact], Time(%), 1.9011406844106464
+[TOTAL_GCs], Count, 23
+[TOTAL_GC_TIME], Time(ms), 67
+[TOTAL_GC_TIME_%], Time(%), 12.737642585551331
+[CLEANUP], Operations, 8
+[CLEANUP], AverageLatency(us), 222.125
+[CLEANUP], MinLatency(us), 89
+[CLEANUP], MaxLatency(us), 531
+[CLEANUP], 95thPercentileLatency(us), 531
+[CLEANUP], 99thPercentileLatency(us), 531
+[INSERT], Operations, 7992
+[INSERT], AverageLatency(us), 192.09296796796798
+[INSERT], MinLatency(us), 3
+[INSERT], MaxLatency(us), 70143
+[INSERT], 95thPercentileLatency(us), 130
+[INSERT], 99thPercentileLatency(us), 2237
+[INSERT], Return=BATCHED_OK, 7992
+[INSERT], Return=ERROR, 8
+[INSERT-FAILED], Operations, 8
+[INSERT-FAILED], AverageLatency(us), 75688.0
+[INSERT-FAILED], MinLatency(us), 71744
+[INSERT-FAILED], MaxLatency(us), 79615
+[INSERT-FAILED], 95thPercentileLatency(us), 79615
+[INSERT-FAILED], 99thPercentileLatency(us), 79615

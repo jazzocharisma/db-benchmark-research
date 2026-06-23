@@ -1,0 +1,80 @@
+Running: /opt/java/openjdk/bin/java -cp /ycsb/jdbc-binding/conf:/ycsb/jdbc-binding/lib/commons-pool-1.5.4.jar:/ycsb/jdbc-binding/lib/openjpa-kernel-2.1.1.jar:/ycsb/jdbc-binding/lib/geronimo-jta_1.1_spec-1.1.1.jar:/ycsb/jdbc-binding/lib/commons-collections-3.2.1.jar:/ycsb/jdbc-binding/lib/openjpa-lib-2.1.1.jar:/ycsb/jdbc-binding/lib/commons-lang-2.4.jar:/ycsb/jdbc-binding/lib/openjpa-jdbc-2.1.1.jar:/ycsb/jdbc-binding/lib/jdbc-binding-0.17.0.jar:/ycsb/jdbc-binding/lib/geronimo-jms_1.1_spec-1.1.1.jar:/ycsb/jdbc-binding/lib/serp-1.13.1.jar:/ycsb/jdbc-binding/lib/postgresql-42.7.1.jar:/ycsb/jdbc-binding/lib/mysql-connector-j-8.0.33.jar:/ycsb/conf:/ycsb/lib/jackson-mapper-asl-1.9.4.jar:/ycsb/lib/HdrHistogram-2.1.4.jar:/ycsb/lib/htrace-core4-4.1.0-incubating.jar:/ycsb/lib/core-0.17.0.jar:/ycsb/lib/jackson-core-asl-1.9.4.jar site.ycsb.Client -db site.ycsb.db.JdbcDBClient -t -P /tmp/workload_current -P /config/cockroachdb.properties -threads 8 -s
+Command line: -db site.ycsb.db.JdbcDBClient -t -P /tmp/workload_current -P /config/cockroachdb.properties -threads 8 -s
+YCSB Client 0.17.0
+
+Loading workload...
+Starting test.
+Adding shard node URL: jdbc:postgresql://cockroachdb:26257/ycsb?sslmode=disable
+Adding shard node URL: jdbc:postgresql://cockroachdb:26257/ycsb?sslmode=disable
+Adding shard node URL: jdbc:postgresql://cockroachdb:26257/ycsb?sslmode=disable
+Adding shard node URL: jdbc:postgresql://cockroachdb:26257/ycsb?sslmode=disable
+Adding shard node URL: jdbc:postgresql://cockroachdb:26257/ycsb?sslmode=disable
+Adding shard node URL: jdbc:postgresql://cockroachdb:26257/ycsb?sslmode=disable
+Adding shard node URL: jdbc:postgresql://cockroachdb:26257/ycsb?sslmode=disable
+Adding shard node URL: jdbc:postgresql://cockroachdb:26257/ycsb?sslmode=disable
+2026-04-14 18:34:04:656 0 sec: 0 operations; est completion in 0 second 
+Using shards: 1, batchSize:1000, fetchSize: 10
+Using shards: 1, batchSize:1000, fetchSize: 10
+Using shards: 1, batchSize:1000, fetchSize: 10
+Using shards: 1, batchSize:1000, fetchSize: 10
+Using shards: 1, batchSize:1000, fetchSize: 10
+Using shards: 1, batchSize:1000, fetchSize: 10
+Using shards: 1, batchSize:1000, fetchSize: 10
+Using shards: 1, batchSize:1000, fetchSize: 10
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+2026-04-14 18:34:14:623 10 sec: 24950 operations; 2495 current ops/sec; est completion in 31 seconds [UPDATE-FAILED: Count=11326, Max=15999, Min=693, Avg=3084.96, 90=5535, 99=8639, 99.9=13079, 99.99=15103] [READ: Count=1258, Max=14127, Min=535, Avg=2888.62, 90=5247, 99=7951, 99.9=12543, 99.99=14127] [READ-FAILED: Count=11129, Max=22271, Min=508, Avg=2843.06, 90=5219, 99=7987, 99.9=13767, 99.99=15983] [UPDATE: Count=1249, Max=33375, Min=2144, Avg=6359.71, 90=8455, 99=13599, 99.9=22831, 99.99=33375] 
+2026-04-14 18:34:26:455 21 sec: 50865 operations; 2190.06 current ops/sec; est completion in 22 seconds [UPDATE-FAILED: Count=11739, Max=20511, Min=697, Avg=3021.59, 90=5415, 99=7735, 99.9=11775, 99.99=14391] [READ: Count=1341, Max=26863, Min=540, Avg=2773.4, 90=5123, 99=7643, 99.9=14879, 99.99=26863] [READ-FAILED: Count=11454, Max=26239, Min=490, Avg=2787.59, 90=5191, 99=7835, 99.9=12983, 99.99=22415] [UPDATE: Count=1373, Max=36095, Min=2362, Avg=6343.52, 90=8439, 99=16623, 99.9=33663, 99.99=36095] 
+2026-04-14 18:34:36:455 31 sec: 76640 operations; 2577.5 current ops/sec; est completion in 10 seconds [UPDATE-FAILED: Count=11698, Max=22031, Min=682, Avg=3057.19, 90=5471, 99=8911, 99.9=13903, 99.99=21071] [READ: Count=1342, Max=13399, Min=537, Avg=2848.35, 90=5279, 99=8679, 99.9=12335, 99.99=13399] [READ-FAILED: Count=11475, Max=20239, Min=512, Avg=2818.58, 90=5247, 99=8591, 99.9=13807, 99.99=18591] [UPDATE: Count=1260, Max=20863, Min=2414, Avg=6321.39, 90=8775, 99=15471, 99.9=19215, 99.99=20863] 
+2026-04-14 18:34:45:514 40 sec: 100000 operations; 2578.65 current ops/sec; [UPDATE-FAILED: Count=10474, Max=18575, Min=685, Avg=2999.42, 90=5463, 99=8799, 99.9=12663, 99.99=15719] [READ: Count=1198, Max=13535, Min=546, Avg=2777.69, 90=5191, 99=8647, 99.9=12903, 99.99=13535] [CLEANUP: Count=8, Max=539, Min=161, Avg=258.38, 90=294, 99=539, 99.9=539, 99.99=539] [READ-FAILED: Count=10472, Max=19999, Min=499, Avg=2773.86, 90=5207, 99=8463, 99.9=13535, 99.99=16543] [UPDATE: Count=1212, Max=21343, Min=2134, Avg=6138.18, 90=8527, 99=13631, 99.9=18271, 99.99=21343] 
+[OVERALL], RunTime(ms), 40892
+[OVERALL], Throughput(ops/sec), 2445.4661058397733
+[TOTAL_GCS_Copy], Count, 34
+[TOTAL_GC_TIME_Copy], Time(ms), 33
+[TOTAL_GC_TIME_%_Copy], Time(%), 0.08070038149271251
+[TOTAL_GCS_MarkSweepCompact], Count, 0
+[TOTAL_GC_TIME_MarkSweepCompact], Time(ms), 0
+[TOTAL_GC_TIME_%_MarkSweepCompact], Time(%), 0.0
+[TOTAL_GCs], Count, 34
+[TOTAL_GC_TIME], Time(ms), 33
+[TOTAL_GC_TIME_%], Time(%), 0.08070038149271251
+[UPDATE-FAILED], Operations, 45237
+[UPDATE-FAILED], AverageLatency(us), 3041.528726484957
+[UPDATE-FAILED], MinLatency(us), 682
+[UPDATE-FAILED], MaxLatency(us), 22031
+[UPDATE-FAILED], 95thPercentileLatency(us), 6271
+[UPDATE-FAILED], 99thPercentileLatency(us), 8551
+[READ], Operations, 5139
+[READ], AverageLatency(us), 2822.1774664331583
+[READ], MinLatency(us), 535
+[READ], MaxLatency(us), 26863
+[READ], 95thPercentileLatency(us), 5883
+[READ], 99thPercentileLatency(us), 8263
+[READ], Return=OK, 5139
+[READ], Return=NOT_FOUND, 44530
+[CLEANUP], Operations, 8
+[CLEANUP], AverageLatency(us), 258.375
+[CLEANUP], MinLatency(us), 161
+[CLEANUP], MaxLatency(us), 539
+[CLEANUP], 95thPercentileLatency(us), 539
+[CLEANUP], 99thPercentileLatency(us), 539
+[READ-FAILED], Operations, 44530
+[READ-FAILED], AverageLatency(us), 2806.2064450931957
+[READ-FAILED], MinLatency(us), 490
+[READ-FAILED], MaxLatency(us), 26239
+[READ-FAILED], 95thPercentileLatency(us), 6019
+[READ-FAILED], 99thPercentileLatency(us), 8231
+[UPDATE], Operations, 5094
+[UPDATE], AverageLatency(us), 6293.15861798194
+[UPDATE], MinLatency(us), 2134
+[UPDATE], MaxLatency(us), 36095
+[UPDATE], 95thPercentileLatency(us), 9823
+[UPDATE], 99thPercentileLatency(us), 14583
+[UPDATE], Return=OK, 5094
+[UPDATE], Return=UNEXPECTED_STATE, 45237
