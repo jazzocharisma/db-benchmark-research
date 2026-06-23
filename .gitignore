@@ -19,3 +19,10 @@ Thumbs.db
 
 # Jupyter
 .ipynb_checkpoints/
+
+# Large log files
+output/log_*.txt
+output/benchmark_log.txt
+
+# Large output files (>50MB)
+output/**/*.txt
