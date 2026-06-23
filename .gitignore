@@ -1,28 +1,26 @@
-# Python virtual environment
+# Virtual environment
 analysis_env/
 
 # Node modules
 node_modules/
 
+# Large log files
+output/log_*.txt
+output/benchmark_log.txt
+
+# Raw output folder (terlalu besar, bisa digenerate ulang)
+output/mysql/
+output/cockroachdb/
+output/mongodb/
+
 # Python cache
 __pycache__/
 *.pyc
 *.pyo
-*.pyd
 
 # OS files
 .DS_Store
 Thumbs.db
 
-# Docker swap files
+# Docker swap
 *.vhdx
-
-# Jupyter
-.ipynb_checkpoints/
-
-# Large log files
-output/log_*.txt
-output/benchmark_log.txt
-
-# Large output files (>50MB)
-output/**/*.txt
